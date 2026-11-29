@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-27T12:02:17.282Z",
+  "generated_at": "2026-11-29T12:02:22.716Z",
   "source": "production-public-api",
-  "package_count": 2429,
+  "package_count": 2426,
   "packages": [
     {
       "package_id": "000e202d-5c3d-438c-8761-ba20502b8b7a",
@@ -26603,37 +26603,6 @@
       ]
     },
     {
-      "package_id": "2cfe0243-bd29-4402-9ec5-bad596a8f4ce",
-      "name": "Singapore 50 GB",
-      "country_code": "SG",
-      "region": "SG",
-      "coverage_country_codes": [
-        "SG"
-      ],
-      "coverage_flags": "🇸🇬",
-      "data_gb": 50,
-      "validity_days": 30,
-      "price": 2700,
-      "networks": [],
-      "network_technologies": [
-        "4G"
-      ],
-      "speed": "",
-      "speed_note": "Full data speeds - no daily limits, no throttling",
-      "fup_policy": "",
-      "hotspot_supported": true,
-      "activation_policy": "first_data_usage",
-      "topup_available": false,
-      "ip_export": [],
-      "plan_type": "FIXED_VOLUME",
-      "daily_gb": null,
-      "daily_term_mode": null,
-      "daily_throttle_label": null,
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": []
-    },
-    {
       "package_id": "2d03c3b5-68d5-45e2-8198-d0c0285b4f28",
       "name": "Sierra Leone 20GB 30Days",
       "country_code": "SL",
@@ -31326,37 +31295,6 @@
       ]
     },
     {
-      "package_id": "3683f5da-5bfb-4a21-836b-8da5f6e8754b",
-      "name": "Singapore 30 GB",
-      "country_code": "SG",
-      "region": "SG",
-      "coverage_country_codes": [
-        "SG"
-      ],
-      "coverage_flags": "🇸🇬",
-      "data_gb": 30,
-      "validity_days": 30,
-      "price": 1900,
-      "networks": [],
-      "network_technologies": [
-        "4G"
-      ],
-      "speed": "",
-      "speed_note": "Full data speeds - no daily limits, no throttling",
-      "fup_policy": "",
-      "hotspot_supported": true,
-      "activation_policy": "first_data_usage",
-      "topup_available": false,
-      "ip_export": [],
-      "plan_type": "FIXED_VOLUME",
-      "daily_gb": null,
-      "daily_term_mode": null,
-      "daily_throttle_label": null,
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": []
-    },
-    {
       "package_id": "36859972-a0e9-4f9a-8796-879b5affcbce",
       "name": "Spain 20GB 30Days",
       "country_code": "ES",
@@ -34753,40 +34691,6 @@
           "price": 5100
         }
       ]
-    },
-    {
-      "package_id": "3d7775dc-78a4-4019-a87c-5b7dab97a8bb",
-      "name": "Singapore Malaysia Thailand 3 GB",
-      "country_code": "MY",
-      "region": "MY, SG, TH",
-      "coverage_country_codes": [
-        "MY",
-        "SG",
-        "TH"
-      ],
-      "coverage_flags": "🇲🇾 🇸🇬 🇹🇭",
-      "data_gb": 3,
-      "validity_days": 7,
-      "price": 550,
-      "networks": [],
-      "network_technologies": [
-        "4G",
-        "5G"
-      ],
-      "speed": "",
-      "speed_note": "Full data speeds - no daily limits, no throttling",
-      "fup_policy": "",
-      "hotspot_supported": true,
-      "activation_policy": "first_data_usage",
-      "topup_available": false,
-      "ip_export": [],
-      "plan_type": "FIXED_VOLUME",
-      "daily_gb": null,
-      "daily_term_mode": null,
-      "daily_throttle_label": null,
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": []
     },
     {
       "package_id": "3d7dedcf-852c-496a-a4b2-e830e74ef198",
@@ -50760,37 +50664,6 @@
       "sellable_days": []
     },
     {
-      "package_id": "5b8b528d-54a1-475b-9de0-21bab680bc6c",
-      "name": "Singapore 10 GB",
-      "country_code": "SG",
-      "region": "SG",
-      "coverage_country_codes": [
-        "SG"
-      ],
-      "coverage_flags": "🇸🇬",
-      "data_gb": 10,
-      "validity_days": 15,
-      "price": 900,
-      "networks": [],
-      "network_technologies": [
-        "4G"
-      ],
-      "speed": "",
-      "speed_note": "Full data speeds - no daily limits, no throttling",
-      "fup_policy": "",
-      "hotspot_supported": true,
-      "activation_policy": "first_data_usage",
-      "topup_available": false,
-      "ip_export": [],
-      "plan_type": "FIXED_VOLUME",
-      "daily_gb": null,
-      "daily_term_mode": null,
-      "daily_throttle_label": null,
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": []
-    },
-    {
       "package_id": "5b9536a1-0f3e-4297-a2af-29ec6863a99b",
       "name": "Malta 5GB 30Days",
       "country_code": "MT",
@@ -57922,40 +57795,6 @@
       "sellable_days": []
     },
     {
-      "package_id": "6a52b7df-8e89-4c97-b71e-3cee166d2cba",
-      "name": "Singapore Malaysia Thailand 20 GB",
-      "country_code": "MY",
-      "region": "MY, SG, TH",
-      "coverage_country_codes": [
-        "MY",
-        "SG",
-        "TH"
-      ],
-      "coverage_flags": "🇲🇾 🇸🇬 🇹🇭",
-      "data_gb": 20,
-      "validity_days": 30,
-      "price": 1900,
-      "networks": [],
-      "network_technologies": [
-        "4G",
-        "5G"
-      ],
-      "speed": "",
-      "speed_note": "Full data speeds - no daily limits, no throttling",
-      "fup_policy": "",
-      "hotspot_supported": true,
-      "activation_policy": "first_data_usage",
-      "topup_available": false,
-      "ip_export": [],
-      "plan_type": "FIXED_VOLUME",
-      "daily_gb": null,
-      "daily_term_mode": null,
-      "daily_throttle_label": null,
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": []
-    },
-    {
       "package_id": "6a57187f-0e52-4b9b-a5f6-203258692e74",
       "name": "Mauritius 3GB 30Days",
       "country_code": "MU",
@@ -58642,6 +58481,46 @@
           "price": 3450
         }
       ]
+    },
+    {
+      "package_id": "6b20b03a-b229-4b98-a3f9-fefbfaf6a2c4",
+      "name": "Singapore 5GB 30Days",
+      "country_code": "SG",
+      "region": "SG",
+      "coverage_country_codes": [
+        "SG"
+      ],
+      "coverage_flags": "🇸🇬",
+      "data_gb": 5,
+      "validity_days": 30,
+      "price": 550,
+      "networks": [
+        {
+          "operator": "M1",
+          "type": "5G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G",
+        "5G"
+      ],
+      "speed": "3G/4G/5G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "HK"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
     },
     {
       "package_id": "6b40c964-3b6c-46e4-a398-4a2a268a9da7",
@@ -66911,6 +66790,181 @@
       ]
     },
     {
+      "package_id": "7931a911-68cf-476e-bde3-081ec50bc203",
+      "name": "Asia-20 20GB 90 Days",
+      "country_code": "AS-20",
+      "region": "MO,HK,IL,IN,JP,KR,CN,NZ,MY,KW,SA,AU,TH,SG,VN,PH,ID,PK,KH,LK",
+      "coverage_country_codes": [
+        "MO",
+        "HK",
+        "IL",
+        "IN",
+        "JP",
+        "KR",
+        "CN",
+        "NZ",
+        "MY",
+        "KW",
+        "SA",
+        "AU",
+        "TH",
+        "SG",
+        "VN",
+        "PH",
+        "ID",
+        "PK",
+        "KH",
+        "LK"
+      ],
+      "coverage_flags": "🇲🇴 🇭🇰 🇮🇱 🇮🇳 🇯🇵 🇰🇷 🇨🇳 🇳🇿 🇲🇾 🇰🇼 🇸🇦 🇦🇺 🇹🇭 🇸🇬 🇻🇳 🇵🇭 🇮🇩 🇵🇰 🇰🇭 🇱🇰",
+      "data_gb": 20,
+      "validity_days": 90,
+      "price": 5150,
+      "networks": [
+        {
+          "operator": "Optus",
+          "type": "5G"
+        },
+        {
+          "operator": "Telstra",
+          "type": "4G"
+        },
+        {
+          "operator": "Metfone",
+          "type": "4G"
+        },
+        {
+          "operator": "China Unicom",
+          "type": "5G"
+        },
+        {
+          "operator": "China Telecom",
+          "type": "5G"
+        },
+        {
+          "operator": "csl",
+          "type": "4G"
+        },
+        {
+          "operator": "Jio",
+          "type": "4G"
+        },
+        {
+          "operator": "Vodafone",
+          "type": "4G"
+        },
+        {
+          "operator": "IDEA",
+          "type": "4G"
+        },
+        {
+          "operator": "AirTel",
+          "type": "4G"
+        },
+        {
+          "operator": "Telkomsel",
+          "type": "5G"
+        },
+        {
+          "operator": "Pelephone",
+          "type": "5G"
+        },
+        {
+          "operator": "KDDI/au",
+          "type": "5G"
+        },
+        {
+          "operator": "STC",
+          "type": "5G"
+        },
+        {
+          "operator": "CTM",
+          "type": "5G"
+        },
+        {
+          "operator": "Maxis",
+          "type": "5G"
+        },
+        {
+          "operator": "CelcomDigi",
+          "type": "5G"
+        },
+        {
+          "operator": "U Mobile",
+          "type": "5G"
+        },
+        {
+          "operator": "Spark",
+          "type": "4G"
+        },
+        {
+          "operator": "Telenor",
+          "type": "3G"
+        },
+        {
+          "operator": "Globe",
+          "type": "5G"
+        },
+        {
+          "operator": "Mobily",
+          "type": "5G"
+        },
+        {
+          "operator": "M1",
+          "type": "5G"
+        },
+        {
+          "operator": "SKTelecom",
+          "type": "5G"
+        },
+        {
+          "operator": "Hutch",
+          "type": "4G"
+        },
+        {
+          "operator": "DTAC",
+          "type": "5G"
+        },
+        {
+          "operator": "TrueMove H",
+          "type": "5G"
+        },
+        {
+          "operator": "MobiFone",
+          "type": "4G"
+        },
+        {
+          "operator": "Viettel Mobile",
+          "type": "5G"
+        },
+        {
+          "operator": "Vietnamobile",
+          "type": "4G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G",
+        "5G"
+      ],
+      "speed": "3G/4G/5G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "HK"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
       "package_id": "793c8c25-36bd-4072-85ae-143f04a8d4aa",
       "name": "Belgium 20GB 30Days",
       "country_code": "BE",
@@ -71084,40 +71138,6 @@
       "ip_export": [
         "SG"
       ],
-      "plan_type": "FIXED_VOLUME",
-      "daily_gb": null,
-      "daily_term_mode": null,
-      "daily_throttle_label": null,
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": []
-    },
-    {
-      "package_id": "7fe05c79-d171-4cc5-8f76-e568bd03d7a1",
-      "name": "Singapore Malaysia Thailand 10 GB",
-      "country_code": "MY",
-      "region": "MY, SG, TH",
-      "coverage_country_codes": [
-        "MY",
-        "SG",
-        "TH"
-      ],
-      "coverage_flags": "🇲🇾 🇸🇬 🇹🇭",
-      "data_gb": 10,
-      "validity_days": 30,
-      "price": 1200,
-      "networks": [],
-      "network_technologies": [
-        "4G",
-        "5G"
-      ],
-      "speed": "",
-      "speed_note": "Full data speeds - no daily limits, no throttling",
-      "fup_policy": "",
-      "hotspot_supported": true,
-      "activation_policy": "first_data_usage",
-      "topup_available": false,
-      "ip_export": [],
       "plan_type": "FIXED_VOLUME",
       "daily_gb": null,
       "daily_term_mode": null,
@@ -89501,37 +89521,6 @@
       "sellable_days": []
     },
     {
-      "package_id": "9f452e8b-8f6f-48a5-a8aa-0e29689a9505",
-      "name": "Singapore 5 GB",
-      "country_code": "SG",
-      "region": "SG",
-      "coverage_country_codes": [
-        "SG"
-      ],
-      "coverage_flags": "🇸🇬",
-      "data_gb": 5,
-      "validity_days": 15,
-      "price": 550,
-      "networks": [],
-      "network_technologies": [
-        "4G"
-      ],
-      "speed": "",
-      "speed_note": "Full data speeds - no daily limits, no throttling",
-      "fup_policy": "",
-      "hotspot_supported": true,
-      "activation_policy": "first_data_usage",
-      "topup_available": false,
-      "ip_export": [],
-      "plan_type": "FIXED_VOLUME",
-      "daily_gb": null,
-      "daily_term_mode": null,
-      "daily_throttle_label": null,
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": []
-    },
-    {
       "package_id": "9f5c8a9f-e5f3-4d05-9ef3-6cdb440428fa",
       "name": "Estonia 50GB 180Days",
       "country_code": "EE",
@@ -107781,6 +107770,46 @@
       "sellable_days": []
     },
     {
+      "package_id": "bdf18c58-afb9-49c4-9521-83739831fb76",
+      "name": "Singapore 50GB 30Days",
+      "country_code": "SG",
+      "region": "SG",
+      "coverage_country_codes": [
+        "SG"
+      ],
+      "coverage_flags": "🇸🇬",
+      "data_gb": 50,
+      "validity_days": 30,
+      "price": 2800,
+      "networks": [
+        {
+          "operator": "M1",
+          "type": "5G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G",
+        "5G"
+      ],
+      "speed": "3G/4G/5G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "HK"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
       "package_id": "bdf4bab1-113f-452e-9a3b-aceef64032e0",
       "name": "Nepal 3GB 15Days",
       "country_code": "NP",
@@ -125976,6 +126005,68 @@
           "price": 6100
         }
       ]
+    },
+    {
+      "package_id": "dc0a625a-d4fd-4764-812f-09fa7a5afb09",
+      "name": "Singapore & Malaysia & Thailand 3GB 15Days",
+      "country_code": "SGMYTH-3",
+      "region": "TH,SG,MY",
+      "coverage_country_codes": [
+        "TH",
+        "SG",
+        "MY"
+      ],
+      "coverage_flags": "🇹🇭 🇸🇬 🇲🇾",
+      "data_gb": 3,
+      "validity_days": 15,
+      "price": 650,
+      "networks": [
+        {
+          "operator": "Maxis",
+          "type": "5G"
+        },
+        {
+          "operator": "CelcomDigi",
+          "type": "5G"
+        },
+        {
+          "operator": "U Mobile",
+          "type": "5G"
+        },
+        {
+          "operator": "M1",
+          "type": "5G"
+        },
+        {
+          "operator": "DTAC",
+          "type": "5G"
+        },
+        {
+          "operator": "TrueMove H",
+          "type": "5G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G",
+        "5G"
+      ],
+      "speed": "3G/4G/5G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "HK"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
     },
     {
       "package_id": "dc17e4a9-9f1b-4f77-b795-4e6498ab7ba4",
@@ -150167,13 +150258,13 @@
           "fb916a98-ded1-4fd9-909a-428d97a1c3a4"
         ],
         "regional": [
-          "3d7775dc-78a4-4019-a87c-5b7dab97a8bb",
           "eabef945-c1d7-4c2c-9cfd-249a8c14e139",
-          "7fe05c79-d171-4cc5-8f76-e568bd03d7a1",
           "98dd8e2e-d70d-4877-a407-47a737378456",
-          "6a52b7df-8e89-4c97-b71e-3cee166d2cba",
           "8f6cb6d4-8511-4fff-ad18-f8aaa4a59570",
           "eda6ef5b-f94c-42f8-9a4f-f3ab6d219531",
+          "af1e1299-764b-4511-ba3c-d389416d42d3",
+          "62938247-97f2-45d5-a2bd-d59b63aa70a6",
+          "7931a911-68cf-476e-bde3-081ec50bc203",
           "5f65aa4d-715e-4889-b516-0d905e170f50"
         ],
         "daily": [
@@ -151017,20 +151108,18 @@
         "local": [
           "bef1e378-6a83-4c13-a285-0940755e61de",
           "4c420d93-f3c9-4e52-8da0-fcf4142ec3f2",
-          "9f452e8b-8f6f-48a5-a8aa-0e29689a9505",
-          "5b8b528d-54a1-475b-9de0-21bab680bc6c",
+          "6b20b03a-b229-4b98-a3f9-fefbfaf6a2c4",
           "6cdc776f-19cb-4611-95ab-dfc260e0cdc6",
           "835dd86c-8b1c-493b-be73-670a23baf106",
-          "3683f5da-5bfb-4a21-836b-8da5f6e8754b",
-          "2cfe0243-bd29-4402-9ec5-bad596a8f4ce"
+          "bdf18c58-afb9-49c4-9521-83739831fb76"
         ],
         "regional": [
           "34aa461f-5adf-4b55-8ffd-53f7d8a7eade",
-          "3d7775dc-78a4-4019-a87c-5b7dab97a8bb",
+          "dc0a625a-d4fd-4764-812f-09fa7a5afb09",
           "eabef945-c1d7-4c2c-9cfd-249a8c14e139",
-          "7fe05c79-d171-4cc5-8f76-e568bd03d7a1",
+          "62938247-97f2-45d5-a2bd-d59b63aa70a6",
           "98dd8e2e-d70d-4877-a407-47a737378456",
-          "6a52b7df-8e89-4c97-b71e-3cee166d2cba",
+          "7931a911-68cf-476e-bde3-081ec50bc203",
           "8f6cb6d4-8511-4fff-ad18-f8aaa4a59570",
           "5f65aa4d-715e-4889-b516-0d905e170f50"
         ],
@@ -151046,7 +151135,7 @@
           "ab37cc54-8a95-4c70-8b2b-456adc670ce8",
           "72a86e39-584f-482a-895c-fed9be5fda0a"
         ],
-        "best": "5b8b528d-54a1-475b-9de0-21bab680bc6c"
+        "best": "6cdc776f-19cb-4611-95ab-dfc260e0cdc6"
       },
       "SI": {
         "local": [
@@ -151344,11 +151433,11 @@
         ],
         "regional": [
           "eda6ef5b-f94c-42f8-9a4f-f3ab6d219531",
-          "3d7775dc-78a4-4019-a87c-5b7dab97a8bb",
+          "af1e1299-764b-4511-ba3c-d389416d42d3",
           "eabef945-c1d7-4c2c-9cfd-249a8c14e139",
-          "7fe05c79-d171-4cc5-8f76-e568bd03d7a1",
+          "62938247-97f2-45d5-a2bd-d59b63aa70a6",
           "98dd8e2e-d70d-4877-a407-47a737378456",
-          "6a52b7df-8e89-4c97-b71e-3cee166d2cba",
+          "7931a911-68cf-476e-bde3-081ec50bc203",
           "8f6cb6d4-8511-4fff-ad18-f8aaa4a59570",
           "5f65aa4d-715e-4889-b516-0d905e170f50"
         ],

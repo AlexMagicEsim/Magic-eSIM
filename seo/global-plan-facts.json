@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "updated": "2026-11-27",
+ "updated": "2026-11-29",
  "source": "production-public-api?market=global",
  "countries": {
   "AD": {
@@ -7501,15 +7501,23 @@
     "ID",
     "KR",
     "VN",
-    "BD",
     "HK",
     "IN",
     "JP",
     "KH",
-    "LA",
     "MO",
     "PH",
-    "TW"
+    "BD",
+    "LA",
+    "TW",
+    "AU",
+    "CN",
+    "IL",
+    "KW",
+    "LK",
+    "NZ",
+    "PK",
+    "SA"
    ],
    "daily": {
     "gb_per_day": [
@@ -9128,7 +9136,6 @@
      5,
      10,
      20,
-     30,
      50
     ],
     "days": [
@@ -9142,7 +9149,21 @@
     "TH",
     "ID",
     "KR",
-    "VN"
+    "VN",
+    "AU",
+    "CN",
+    "HK",
+    "IL",
+    "IN",
+    "JP",
+    "KH",
+    "KW",
+    "LK",
+    "MO",
+    "NZ",
+    "PH",
+    "PK",
+    "SA"
    ],
    "daily": {
     "gb_per_day": [
@@ -9806,15 +9827,23 @@
     "ID",
     "KR",
     "VN",
-    "BD",
     "HK",
     "IN",
     "JP",
     "KH",
-    "LA",
     "MO",
     "PH",
-    "TW"
+    "BD",
+    "LA",
+    "TW",
+    "AU",
+    "CN",
+    "IL",
+    "KW",
+    "LK",
+    "NZ",
+    "PK",
+    "SA"
    ],
    "daily": {
     "gb_per_day": [
@@ -11892,14 +11921,18 @@
      ],
      "days": [
       30,
+      90,
       180
      ],
      "shown_on": [
       "IN",
       "KW",
       "LK",
+      "MY",
       "PK",
-      "SA"
+      "SA",
+      "SG",
+      "TH"
      ]
     },
     {
@@ -12068,6 +12101,7 @@
       "VN"
      ],
      "gb": [
+      3,
       5,
       10,
       20,
@@ -12075,6 +12109,7 @@
       60
      ],
      "days": [
+      7,
       15,
       30,
       60
