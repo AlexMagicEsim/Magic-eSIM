@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T05:47:21.090Z",
+  "generated_at": "2026-12-02T12:01:41.059Z",
   "source": "production-public-api",
-  "package_count": 2428,
+  "package_count": 2515,
   "packages": [
     {
       "package_id": "000e202d-5c3d-438c-8761-ba20502b8b7a",
@@ -37,6 +37,44 @@
         "UK",
         "NO"
       ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
+      "package_id": "0010f663-ee62-495f-989b-3fbefe130366",
+      "name": "Aruba 2GB 15Days",
+      "country_code": "AW",
+      "region": "AW",
+      "coverage_country_codes": [
+        "AW"
+      ],
+      "coverage_flags": "🇦🇼",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 2750,
+      "networks": [
+        {
+          "operator": "SETAR",
+          "type": "4G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G",
+        "5G"
+      ],
+      "speed": "3G/4G/5G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [],
       "plan_type": "FIXED_VOLUME",
       "daily_gb": null,
       "daily_term_mode": null,
@@ -3399,6 +3437,46 @@
       "sellable_days": []
     },
     {
+      "package_id": "05a806c2-ae31-4d0b-9f66-3fef1bad4a40",
+      "name": "Belize 2GB 15Days",
+      "country_code": "BZ",
+      "region": "BZ",
+      "coverage_country_codes": [
+        "BZ"
+      ],
+      "coverage_flags": "🇧🇿",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 2900,
+      "networks": [
+        {
+          "operator": "DigiCell",
+          "type": "4G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G"
+      ],
+      "speed": "3G/4G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "UK",
+        "NO"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
       "package_id": "05cecbdb-5013-45c1-9936-bab3e331708a",
       "name": "North Macedonia 1GB 7Days",
       "country_code": "MK",
@@ -4950,6 +5028,45 @@
       "activation_policy": "unknown",
       "topup_available": true,
       "ip_export": [],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
+      "package_id": "079b1d24-5d7d-43a8-b78d-dc5f78ba1545",
+      "name": "Sudan 2GB 15Days",
+      "country_code": "SD",
+      "region": "SD",
+      "coverage_country_codes": [
+        "SD"
+      ],
+      "coverage_flags": "🇸🇩",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 1850,
+      "networks": [
+        {
+          "operator": "Zain",
+          "type": "4G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G"
+      ],
+      "speed": "3G/4G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "HK"
+      ],
       "plan_type": "FIXED_VOLUME",
       "daily_gb": null,
       "daily_term_mode": null,
@@ -6746,6 +6863,45 @@
       ]
     },
     {
+      "package_id": "094f3c30-0183-49b8-a780-beb8e719515d",
+      "name": "Trinidad and Tobago 2GB 15Days",
+      "country_code": "TT",
+      "region": "TT",
+      "coverage_country_codes": [
+        "TT"
+      ],
+      "coverage_flags": "🇹🇹",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 1700,
+      "networks": [
+        {
+          "operator": "Digicel",
+          "type": "4G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G"
+      ],
+      "speed": "3G/4G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "US"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
       "package_id": "0950505b-16e5-471f-97e1-6d50b407eb61",
       "name": "Europe (33 areas) 10GB 30Days",
       "country_code": "EU-33",
@@ -7193,6 +7349,47 @@
       "activation_policy": "unknown",
       "topup_available": true,
       "ip_export": [],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
+      "package_id": "09b268f0-46f0-4abf-a468-948254d67692",
+      "name": "Jersey 2GB 15Days",
+      "country_code": "JE",
+      "region": "JE",
+      "coverage_country_codes": [
+        "JE"
+      ],
+      "coverage_flags": "🇯🇪",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 350,
+      "networks": [
+        {
+          "operator": "JT",
+          "type": "5G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G",
+        "5G"
+      ],
+      "speed": "3G/4G/5G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "UK",
+        "NO"
+      ],
       "plan_type": "FIXED_VOLUME",
       "daily_gb": null,
       "daily_term_mode": null,
@@ -7918,6 +8115,49 @@
       "sellable_days": []
     },
     {
+      "package_id": "0b63e464-923f-467f-83ae-d5393511b89e",
+      "name": "Botswana 2GB 15Days",
+      "country_code": "BW",
+      "region": "BW",
+      "coverage_country_codes": [
+        "BW"
+      ],
+      "coverage_flags": "🇧🇼",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 1750,
+      "networks": [
+        {
+          "operator": "beMobile",
+          "type": "4G"
+        },
+        {
+          "operator": "Orange",
+          "type": "4G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G"
+      ],
+      "speed": "3G/4G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "UK"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
       "package_id": "0b7a8953-2b7b-4944-bd78-9ad39898b404",
       "name": "Czech Republic 5GB/Day",
       "country_code": "CZ",
@@ -8281,6 +8521,45 @@
           "price": 98200
         }
       ]
+    },
+    {
+      "package_id": "0be7dc2d-cf02-4eac-9c68-9cfe2cf9f531",
+      "name": "Democratic Republic of the Congo 2GB 15Days",
+      "country_code": "CD",
+      "region": "CD",
+      "coverage_country_codes": [
+        "CD"
+      ],
+      "coverage_flags": "🇨🇩",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 1350,
+      "networks": [
+        {
+          "operator": "Airtel",
+          "type": "5G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G"
+      ],
+      "speed": "3G/4G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "SG"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
     },
     {
       "package_id": "0bf0badb-5e69-4946-a977-a97fe16d3e18",
@@ -9442,6 +9721,50 @@
       "activation_policy": "first_data_usage",
       "topup_available": true,
       "ip_export": [],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
+      "package_id": "0e7a634f-12ec-43e3-9a8d-e2644fff6d28",
+      "name": "Uruguay 2GB 15Days",
+      "country_code": "UY",
+      "region": "UY",
+      "coverage_country_codes": [
+        "UY"
+      ],
+      "coverage_flags": "🇺🇾",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 950,
+      "networks": [
+        {
+          "operator": "Movistar",
+          "type": "5G"
+        },
+        {
+          "operator": "Claro",
+          "type": "4G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G",
+        "5G"
+      ],
+      "speed": "3G/4G/5G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "BE"
+      ],
       "plan_type": "FIXED_VOLUME",
       "daily_gb": null,
       "daily_term_mode": null,
@@ -13066,6 +13389,46 @@
       "sellable_days": []
     },
     {
+      "package_id": "14502cce-9f3a-4ea0-8d7d-87cc152497ba",
+      "name": "Papua New Guinea 2GB 15Days",
+      "country_code": "PG",
+      "region": "PG",
+      "coverage_country_codes": [
+        "PG"
+      ],
+      "coverage_flags": "🇵🇬",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 1100,
+      "networks": [
+        {
+          "operator": "Digicel",
+          "type": "4G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G",
+        "5G"
+      ],
+      "speed": "3G/4G/5G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "SG"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
       "package_id": "1477c619-4d34-4baf-a7c3-a8d7bbcec96f",
       "name": "Slovenia 500MB/Day",
       "country_code": "SI",
@@ -13143,6 +13506,46 @@
           "price": 1550
         }
       ]
+    },
+    {
+      "package_id": "14a71393-724d-4505-821e-a13978e053d3",
+      "name": "Bermuda 2GB 15Days",
+      "country_code": "BM",
+      "region": "BM",
+      "coverage_country_codes": [
+        "BM"
+      ],
+      "coverage_flags": "🇧🇲",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 2050,
+      "networks": [
+        {
+          "operator": "One",
+          "type": "4G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G",
+        "5G"
+      ],
+      "speed": "3G/4G/5G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "US"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
     },
     {
       "package_id": "14e13cc3-9957-452c-91d8-b43a71db0560",
@@ -14199,6 +14602,45 @@
       "topup_available": true,
       "ip_export": [
         "UK"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
+      "package_id": "16450b0e-cc5f-4845-8fab-1e315d94a244",
+      "name": "French Polynesia 2GB 15Days",
+      "country_code": "PF",
+      "region": "PF",
+      "coverage_country_codes": [
+        "PF"
+      ],
+      "coverage_flags": "🇵🇫",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 4200,
+      "networks": [
+        {
+          "operator": "Vini",
+          "type": "5G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G"
+      ],
+      "speed": "3G/4G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "IL"
       ],
       "plan_type": "FIXED_VOLUME",
       "daily_gb": null,
@@ -16481,10 +16923,6 @@
           "type": "4G"
         },
         {
-          "operator": "MTN",
-          "type": "5G"
-        },
-        {
           "operator": "Telkom",
           "type": "3G"
         },
@@ -16551,6 +16989,45 @@
       "ip_export": [
         "FR",
         "NL",
+        "UK"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
+      "package_id": "1a8c5d54-45d3-4cfb-ac62-3aaa7e18de05",
+      "name": "Fiji 2GB 15Days",
+      "country_code": "FJ",
+      "region": "FJ",
+      "coverage_country_codes": [
+        "FJ"
+      ],
+      "coverage_flags": "🇫🇯",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 700,
+      "networks": [
+        {
+          "operator": "Vodafone",
+          "type": "4G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G"
+      ],
+      "speed": "3G/4G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
         "UK"
       ],
       "plan_type": "FIXED_VOLUME",
@@ -18237,6 +18714,46 @@
       "sellable_days": []
     },
     {
+      "package_id": "1cd9ba1a-2568-44ba-b8a4-0976e4e0eca9",
+      "name": "Canada 2GB 15Days",
+      "country_code": "CA",
+      "region": "CA",
+      "coverage_country_codes": [
+        "CA"
+      ],
+      "coverage_flags": "🇨🇦",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 650,
+      "networks": [
+        {
+          "operator": "Rogers Wireless",
+          "type": "5G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G",
+        "5G"
+      ],
+      "speed": "3G/4G/5G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "US"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
       "package_id": "1ce4d016-8d01-422c-9624-49ac4c94f367",
       "name": "Sierra Leone 500MB/Day",
       "country_code": "SL",
@@ -19291,6 +19808,45 @@
       "topup_available": false,
       "ip_export": [
         "JP"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
+      "package_id": "1ebc547c-54c3-46c3-ba56-3d8e5f2bd467",
+      "name": "Rwanda 2GB 15Days",
+      "country_code": "RW",
+      "region": "RW",
+      "coverage_country_codes": [
+        "RW"
+      ],
+      "coverage_flags": "🇷🇼",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 1400,
+      "networks": [
+        {
+          "operator": "Airtel",
+          "type": "4G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G"
+      ],
+      "speed": "3G/4G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "SG"
       ],
       "plan_type": "FIXED_VOLUME",
       "daily_gb": null,
@@ -21515,6 +22071,45 @@
       "sellable_days": []
     },
     {
+      "package_id": "22ae9cb2-bba2-4b4d-99cf-a9be76978642",
+      "name": "Niger 2GB 15Days",
+      "country_code": "NE",
+      "region": "NE",
+      "coverage_country_codes": [
+        "NE"
+      ],
+      "coverage_flags": "🇳🇪",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 1350,
+      "networks": [
+        {
+          "operator": "Airtel",
+          "type": "4G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G"
+      ],
+      "speed": "3G/4G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "SG"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
       "package_id": "22d2e902-75d3-4da5-8fed-a15b96ab8b6f",
       "name": "India 2GB/Day",
       "country_code": "IN",
@@ -21938,6 +22533,45 @@
           "price": 17550
         }
       ]
+    },
+    {
+      "package_id": "23eb58c4-40ed-4234-8941-3c6d6dfd9181",
+      "name": "Paraguay 2GB 15Days",
+      "country_code": "PY",
+      "region": "PY",
+      "coverage_country_codes": [
+        "PY"
+      ],
+      "coverage_flags": "🇵🇾",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 700,
+      "networks": [
+        {
+          "operator": "Claro",
+          "type": "3G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G"
+      ],
+      "speed": "3G/4G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "BE"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
     },
     {
       "package_id": "23fe9fb3-867b-4820-8aef-7645f5b112f9",
@@ -23432,6 +24066,52 @@
       ]
     },
     {
+      "package_id": "26174520-b6dd-4a6a-9467-71e4bd7ff1d3",
+      "name": "Bulgaria 2GB 15Days",
+      "country_code": "BG",
+      "region": "BG",
+      "coverage_country_codes": [
+        "BG"
+      ],
+      "coverage_flags": "🇧🇬",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 250,
+      "networks": [
+        {
+          "operator": "Vivacom",
+          "type": "4G"
+        },
+        {
+          "operator": "Telenor",
+          "type": "4G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G",
+        "5G"
+      ],
+      "speed": "3G/4G/5G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "FR",
+        "NL",
+        "UK"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
       "package_id": "261ee709-9f47-4076-aac3-7d15ef427660",
       "name": "Poland 5GB 30Days",
       "country_code": "PL",
@@ -24670,6 +25350,46 @@
           "price": 17550
         }
       ]
+    },
+    {
+      "package_id": "28cc4782-c26f-424e-808f-e41c2de84733",
+      "name": "Brunei Darussalam 2GB 15Days",
+      "country_code": "BN",
+      "region": "BN",
+      "coverage_country_codes": [
+        "BN"
+      ],
+      "coverage_flags": "🇧🇳",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 1300,
+      "networks": [
+        {
+          "operator": "DST",
+          "type": "5G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G",
+        "5G"
+      ],
+      "speed": "3G/4G/5G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "SG"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
     },
     {
       "package_id": "28ef7aec-58a2-40f3-bde6-cc931635e1ab",
@@ -26535,6 +27255,45 @@
       "sellable_days": []
     },
     {
+      "package_id": "2cd709e3-126f-4fc5-afbe-ec8ff11e72a7",
+      "name": "Angola 2GB 15Days",
+      "country_code": "AO",
+      "region": "AO",
+      "coverage_country_codes": [
+        "AO"
+      ],
+      "coverage_flags": "🇦🇴",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 2900,
+      "networks": [
+        {
+          "operator": "UNITEL",
+          "type": "4G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G"
+      ],
+      "speed": "3G/4G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "US"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
       "package_id": "2cec5889-4836-40d5-a891-3bb1e8645c3c",
       "name": "French Guiana 500MB/Day",
       "country_code": "GF",
@@ -27325,6 +28084,45 @@
       ]
     },
     {
+      "package_id": "2f285f33-431a-48c3-9aaa-557415500efb",
+      "name": "Republic of the Congo 2GB 15Days",
+      "country_code": "CG",
+      "region": "CG",
+      "coverage_country_codes": [
+        "CG"
+      ],
+      "coverage_flags": "🇨🇬",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 1700,
+      "networks": [
+        {
+          "operator": "Airtel",
+          "type": "4G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G"
+      ],
+      "speed": "3G/4G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "UK"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
       "package_id": "2f29af5b-4fc2-4fee-a2a4-f23c26a12b4d",
       "name": "Uzbekistan 20GB 30Days",
       "country_code": "UZ",
@@ -27552,6 +28350,48 @@
       "activation_policy": "unknown",
       "topup_available": true,
       "ip_export": [
+        "UK"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
+      "package_id": "2fe422f4-2b70-423f-8537-869dead0e1a2",
+      "name": "French Saint Martin 2GB 15Days",
+      "country_code": "MF",
+      "region": "MF",
+      "coverage_country_codes": [
+        "MF"
+      ],
+      "coverage_flags": "🇲🇫",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 250,
+      "networks": [
+        {
+          "operator": "Orange",
+          "type": "5G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G",
+        "5G"
+      ],
+      "speed": "3G/4G/5G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "FR",
+        "NL",
         "UK"
       ],
       "plan_type": "FIXED_VOLUME",
@@ -27950,6 +28790,46 @@
       "sellable_days": []
     },
     {
+      "package_id": "30ca7f03-03bc-42eb-97c7-9620c1272214",
+      "name": "Andorra 2GB 15Days",
+      "country_code": "AD",
+      "region": "AD",
+      "coverage_country_codes": [
+        "AD"
+      ],
+      "coverage_flags": "🇦🇩",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 850,
+      "networks": [
+        {
+          "operator": "Mobiland",
+          "type": "5G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G",
+        "5G"
+      ],
+      "speed": "3G/4G/5G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "UK"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
       "package_id": "30e5ae1d-e8b0-4025-8887-6d61ad0cfb82",
       "name": "Montenegro 3GB/Day FUP1Mbps",
       "country_code": "ME",
@@ -28131,6 +29011,46 @@
       "activation_policy": "unknown",
       "topup_available": true,
       "ip_export": [],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
+      "package_id": "3277f2dc-aff2-4d26-ad40-4c351aa999f9",
+      "name": "Tonga 2GB 15Days",
+      "country_code": "TO",
+      "region": "TO",
+      "coverage_country_codes": [
+        "TO"
+      ],
+      "coverage_flags": "🇹🇴",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 1100,
+      "networks": [
+        {
+          "operator": "Digicel",
+          "type": "4G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G",
+        "5G"
+      ],
+      "speed": "3G/4G/5G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "SG"
+      ],
       "plan_type": "FIXED_VOLUME",
       "daily_gb": null,
       "daily_term_mode": null,
@@ -28371,6 +29291,46 @@
         "4G"
       ],
       "speed": "3G/4G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "UK"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
+      "package_id": "32c4e7ee-97c4-4e09-a98b-8f8c319e1d37",
+      "name": "Bahrain 2GB 15Days",
+      "country_code": "BH",
+      "region": "BH",
+      "coverage_country_codes": [
+        "BH"
+      ],
+      "coverage_flags": "🇧🇭",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 600,
+      "networks": [
+        {
+          "operator": "STC",
+          "type": "5G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G",
+        "5G"
+      ],
+      "speed": "3G/4G/5G",
       "speed_note": "",
       "fup_policy": "",
       "hotspot_supported": null,
@@ -30931,6 +31891,45 @@
       "sellable_days": []
     },
     {
+      "package_id": "35e68379-15b8-4366-aba7-7438cbd6fef3",
+      "name": "Sierra Leone 2GB 15Days",
+      "country_code": "SL",
+      "region": "SL",
+      "coverage_country_codes": [
+        "SL"
+      ],
+      "coverage_flags": "🇸🇱",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 2050,
+      "networks": [
+        {
+          "operator": "Orange",
+          "type": "4G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G"
+      ],
+      "speed": "3G/4G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "UK"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
       "package_id": "35f3960b-8326-4abb-ac7e-ab39210a1652",
       "name": "Guyana 3GB 30Days",
       "country_code": "GY",
@@ -32524,6 +33523,48 @@
       "sellable_days": []
     },
     {
+      "package_id": "39582405-bda2-411c-ba6d-3fc480230755",
+      "name": "Croatia 2GB 15Days",
+      "country_code": "HR",
+      "region": "HR",
+      "coverage_country_codes": [
+        "HR"
+      ],
+      "coverage_flags": "🇭🇷",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 250,
+      "networks": [
+        {
+          "operator": "Tele2",
+          "type": "5G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G",
+        "5G"
+      ],
+      "speed": "3G/4G/5G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "FR",
+        "NL",
+        "UK"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
       "package_id": "399fd32a-7dec-479f-82d9-3bac6dc3e43a",
       "name": "Guinea-Bissau 20GB 30Days",
       "country_code": "GW",
@@ -33648,6 +34689,129 @@
       ]
     },
     {
+      "package_id": "3b4ce5d4-22a8-480e-ab82-a52dc91cb2f1",
+      "name": "Bonaire 2GB 15Days",
+      "country_code": "BQ",
+      "region": "BQ",
+      "coverage_country_codes": [
+        "BQ"
+      ],
+      "coverage_flags": "🇧🇶",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 1500,
+      "networks": [
+        {
+          "operator": "SETAR",
+          "type": "4G"
+        },
+        {
+          "operator": "UTS Wireless Curacao",
+          "type": "4G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G"
+      ],
+      "speed": "3G/4G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
+      "package_id": "3b7c71fb-b114-46b5-afd5-1248a56972fc",
+      "name": "Ecuador 2GB 15Days",
+      "country_code": "EC",
+      "region": "EC",
+      "coverage_country_codes": [
+        "EC"
+      ],
+      "coverage_flags": "🇪🇨",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 700,
+      "networks": [
+        {
+          "operator": "Claro",
+          "type": "3G"
+        },
+        {
+          "operator": "Movistar",
+          "type": "4G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G"
+      ],
+      "speed": "3G/4G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "BE"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
+      "package_id": "3b8d9da9-bfbf-43e1-b6f4-a020ebeb7bd6",
+      "name": "Libya 2GB 15Days",
+      "country_code": "LY",
+      "region": "LY",
+      "coverage_country_codes": [
+        "LY"
+      ],
+      "coverage_flags": "🇱🇾",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 2800,
+      "networks": [
+        {
+          "operator": "Madar",
+          "type": "4G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G"
+      ],
+      "speed": "3G/4G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "US"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
       "package_id": "3bb8a093-cc89-457e-90e9-99f4999d16f0",
       "name": "Zimbabwe 5GB/Day",
       "country_code": "ZW",
@@ -33872,6 +35036,46 @@
       "sellable_days": []
     },
     {
+      "package_id": "3bf1eeba-21a7-4349-9e47-d3ddc15602af",
+      "name": "Gibraltar 2GB 15Days",
+      "country_code": "GI",
+      "region": "GI",
+      "coverage_country_codes": [
+        "GI"
+      ],
+      "coverage_flags": "🇬🇮",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 350,
+      "networks": [
+        {
+          "operator": "GibTel",
+          "type": "5G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G",
+        "5G"
+      ],
+      "speed": "3G/4G/5G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "BE"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
       "package_id": "3bfbf632-0aa4-4a96-b2f8-1103792a7ebc",
       "name": "Honduras 3GB 15Days",
       "country_code": "HN",
@@ -33911,6 +35115,45 @@
       "sellable_days": []
     },
     {
+      "package_id": "3c1f6993-2dd6-4646-b9d7-5b1f57fb7b5f",
+      "name": "Guernsey 2GB 15Days",
+      "country_code": "GG",
+      "region": "GG",
+      "coverage_country_codes": [
+        "GG"
+      ],
+      "coverage_flags": "🇬🇬",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 1050,
+      "networks": [
+        {
+          "operator": "Sure",
+          "type": "5G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G"
+      ],
+      "speed": "3G/4G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "UK"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
       "package_id": "3c478d7a-f689-4fd2-86cf-4b58af2fb87f",
       "name": "South Africa 10GB/Day",
       "country_code": "ZA",
@@ -33926,10 +35169,6 @@
         {
           "operator": "Cell C",
           "type": "4G"
-        },
-        {
-          "operator": "MTN",
-          "type": "5G"
         },
         {
           "operator": "Telkom",
@@ -35537,6 +36776,45 @@
       ]
     },
     {
+      "package_id": "3e7781a0-e642-4b68-a9fa-aa9d3cdf2a2b",
+      "name": "Cape Verde 2GB 15Days",
+      "country_code": "CV",
+      "region": "CV",
+      "coverage_country_codes": [
+        "CV"
+      ],
+      "coverage_flags": "🇨🇻",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 2000,
+      "networks": [
+        {
+          "operator": "CVMOVEL",
+          "type": "4G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G"
+      ],
+      "speed": "3G/4G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "UK"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
       "package_id": "3e79f88e-8e70-42d8-9957-9e54cea000a7",
       "name": "Uzbekistan 2GB/Day",
       "country_code": "UZ",
@@ -36003,6 +37281,43 @@
           "price": 4800
         }
       ]
+    },
+    {
+      "package_id": "3f7c4997-6ad1-4755-a859-cfa628ea65d1",
+      "name": "Antigua and Barbuda 2GB 15Days",
+      "country_code": "AG",
+      "region": "AG",
+      "coverage_country_codes": [
+        "AG"
+      ],
+      "coverage_flags": "🇦🇬",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 1500,
+      "networks": [
+        {
+          "operator": "FLOW",
+          "type": "4G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G"
+      ],
+      "speed": "3G/4G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
     },
     {
       "package_id": "3f8da4c6-b0d1-4cff-b52e-7a3f4ad29287",
@@ -41435,6 +42750,50 @@
       "sellable_days": []
     },
     {
+      "package_id": "499c0ae3-121c-4eab-b9ba-d31b25413601",
+      "name": "Kuwait 2GB 15Days",
+      "country_code": "KW",
+      "region": "KW",
+      "coverage_country_codes": [
+        "KW"
+      ],
+      "coverage_flags": "🇰🇼",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 600,
+      "networks": [
+        {
+          "operator": "Ooredoo",
+          "type": "5G"
+        },
+        {
+          "operator": "STC",
+          "type": "5G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G",
+        "5G"
+      ],
+      "speed": "3G/4G/5G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "UK"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
       "package_id": "49f40f2a-d127-45c8-a415-391868796ddc",
       "name": "Sri Lanka 20GB 30Days",
       "country_code": "LK",
@@ -41749,6 +43108,45 @@
       "ip_export": [
         "FR",
         "NL",
+        "UK"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
+      "package_id": "4a1e489e-4a89-4a44-b743-d748ff18e3f1",
+      "name": "Bangladesh 2GB 15Days",
+      "country_code": "BD",
+      "region": "BD",
+      "coverage_country_codes": [
+        "BD"
+      ],
+      "coverage_flags": "🇧🇩",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 350,
+      "networks": [
+        {
+          "operator": "Banglalink",
+          "type": "4G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G"
+      ],
+      "speed": "3G/4G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
         "UK"
       ],
       "plan_type": "FIXED_VOLUME",
@@ -42578,6 +43976,52 @@
           "price": 12500
         }
       ]
+    },
+    {
+      "package_id": "4bbc254a-68ed-49d0-a45c-66bf5e75851a",
+      "name": "Malta 2GB 15Days",
+      "country_code": "MT",
+      "region": "MT",
+      "coverage_country_codes": [
+        "MT"
+      ],
+      "coverage_flags": "🇲🇹",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 250,
+      "networks": [
+        {
+          "operator": "Vodafone",
+          "type": "5G"
+        },
+        {
+          "operator": "GO",
+          "type": "5G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G",
+        "5G"
+      ],
+      "speed": "3G/4G/5G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "FR",
+        "NL",
+        "UK"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
     },
     {
       "package_id": "4bbcfe65-adec-4ff7-bb62-269e84342502",
@@ -43626,37 +45070,6 @@
       "sellable_days": []
     },
     {
-      "package_id": "4db61765-845a-423c-91e6-5a41b91d5c1b",
-      "name": "Ethiopia 2 GB",
-      "country_code": "ET",
-      "region": "ET",
-      "coverage_country_codes": [
-        "ET"
-      ],
-      "coverage_flags": "🇪🇹",
-      "data_gb": 2,
-      "validity_days": 15,
-      "price": 1600,
-      "networks": [],
-      "network_technologies": [
-        "4G"
-      ],
-      "speed": "",
-      "speed_note": "Full data speeds - no daily limits, no throttling",
-      "fup_policy": "",
-      "hotspot_supported": true,
-      "activation_policy": "first_data_usage",
-      "topup_available": true,
-      "ip_export": [],
-      "plan_type": "FIXED_VOLUME",
-      "daily_gb": null,
-      "daily_term_mode": null,
-      "daily_throttle_label": null,
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": []
-    },
-    {
       "package_id": "4dc2e009-82c6-4dd2-b39b-3aaa8b1cbe90",
       "name": "Argentina 1GB 7Days",
       "country_code": "AR",
@@ -44625,38 +46038,6 @@
       "sellable_days": []
     },
     {
-      "package_id": "502b520e-8513-4ade-aa72-73709385d190",
-      "name": "Bahrain 2 GB",
-      "country_code": "BH",
-      "region": "BH",
-      "coverage_country_codes": [
-        "BH"
-      ],
-      "coverage_flags": "🇧🇭",
-      "data_gb": 2,
-      "validity_days": 15,
-      "price": 800,
-      "networks": [],
-      "network_technologies": [
-        "4G",
-        "5G"
-      ],
-      "speed": "",
-      "speed_note": "Full data speeds - no daily limits, no throttling",
-      "fup_policy": "",
-      "hotspot_supported": true,
-      "activation_policy": "first_data_usage",
-      "topup_available": true,
-      "ip_export": [],
-      "plan_type": "FIXED_VOLUME",
-      "daily_gb": null,
-      "daily_term_mode": null,
-      "daily_throttle_label": null,
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": []
-    },
-    {
       "package_id": "50304250-d97b-4655-9f2c-9d586cbd86ca",
       "name": "North America 60 GB",
       "country_code": "CA",
@@ -44905,6 +46286,46 @@
       "activation_policy": "first_data_usage",
       "topup_available": true,
       "ip_export": [],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
+      "package_id": "50e88d4a-ee2c-4c83-bee9-fc2431934a4c",
+      "name": "Macao 2GB 15Days",
+      "country_code": "MO",
+      "region": "MO",
+      "coverage_country_codes": [
+        "MO"
+      ],
+      "coverage_flags": "🇲🇴",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 350,
+      "networks": [
+        {
+          "operator": "CTM",
+          "type": "4G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G",
+        "5G"
+      ],
+      "speed": "3G/4G/5G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "HK"
+      ],
       "plan_type": "FIXED_VOLUME",
       "daily_gb": null,
       "daily_term_mode": null,
@@ -45281,10 +46702,6 @@
           "type": "4G"
         },
         {
-          "operator": "MTN",
-          "type": "5G"
-        },
-        {
           "operator": "Telkom",
           "type": "3G"
         },
@@ -45512,10 +46929,6 @@
         {
           "operator": "Cell C",
           "type": "4G"
-        },
-        {
-          "operator": "MTN",
-          "type": "5G"
         },
         {
           "operator": "Telkom",
@@ -48348,6 +49761,43 @@
       "ip_export": [
         "UK"
       ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
+      "package_id": "573f2244-1013-48d7-becb-1157a884956d",
+      "name": "Anguilla 2GB 15Days",
+      "country_code": "AI",
+      "region": "AI",
+      "coverage_country_codes": [
+        "AI"
+      ],
+      "coverage_flags": "🇦🇮",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 1500,
+      "networks": [
+        {
+          "operator": "FLOW",
+          "type": "4G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G"
+      ],
+      "speed": "3G/4G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [],
       "plan_type": "FIXED_VOLUME",
       "daily_gb": null,
       "daily_term_mode": null,
@@ -51391,6 +52841,45 @@
       "sellable_days": []
     },
     {
+      "package_id": "5cf0667c-32d3-43df-a668-0cd48ee1a97c",
+      "name": "Albania 2GB 15Days",
+      "country_code": "AL",
+      "region": "AL",
+      "coverage_country_codes": [
+        "AL"
+      ],
+      "coverage_flags": "🇦🇱",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 350,
+      "networks": [
+        {
+          "operator": "One Albania",
+          "type": "5G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G"
+      ],
+      "speed": "3G/4G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "UK"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
       "package_id": "5d1f14ae-4894-48c8-a8fd-b185c968791d",
       "name": "Montenegro 5GB 30Days",
       "country_code": "ME",
@@ -53280,6 +54769,54 @@
       "sellable_days": []
     },
     {
+      "package_id": "6148cb92-40ea-4232-a36f-e7433bf6db6f",
+      "name": "South Africa 2GB 15Days",
+      "country_code": "ZA",
+      "region": "ZA",
+      "coverage_country_codes": [
+        "ZA"
+      ],
+      "coverage_flags": "🇿🇦",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 450,
+      "networks": [
+        {
+          "operator": "Cell C",
+          "type": "4G"
+        },
+        {
+          "operator": "Telkom",
+          "type": "3G"
+        },
+        {
+          "operator": "Vodacom",
+          "type": "5G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G"
+      ],
+      "speed": "3G/4G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "FR",
+        "DE"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
       "package_id": "61581671-6bbe-4500-8a19-ccedfbfd6191",
       "name": "Mongolia 2GB/Day FUP1Mbps",
       "country_code": "MN",
@@ -54229,6 +55766,43 @@
       ]
     },
     {
+      "package_id": "63c2f469-ba99-42d6-bed1-03edcb04a107",
+      "name": "Dominica 2GB 15Days",
+      "country_code": "DM",
+      "region": "DM",
+      "coverage_country_codes": [
+        "DM"
+      ],
+      "coverage_flags": "🇩🇲",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 1500,
+      "networks": [
+        {
+          "operator": "FLOW",
+          "type": "4G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G"
+      ],
+      "speed": "3G/4G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
       "package_id": "63d251ea-9925-4499-9aff-fab661f76529",
       "name": "Bhutan 3GB 15Days",
       "country_code": "BT",
@@ -54704,6 +56278,46 @@
       ]
     },
     {
+      "package_id": "647a00c8-b885-4d24-bdfd-c2b46b1d419a",
+      "name": "North Macedonia 2GB 15Days",
+      "country_code": "MK",
+      "region": "MK",
+      "coverage_country_codes": [
+        "MK"
+      ],
+      "coverage_flags": "🇲🇰",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 500,
+      "networks": [
+        {
+          "operator": "vip",
+          "type": "5G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G",
+        "5G"
+      ],
+      "speed": "3G/4G/5G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "AT"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
       "package_id": "64a37217-ef83-45d7-bfe3-4ae66648d682",
       "name": "Nauru 1GB 7Days",
       "country_code": "NR",
@@ -54988,6 +56602,46 @@
       "activation_policy": "unknown",
       "topup_available": true,
       "ip_export": [],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
+      "package_id": "655bd4f3-188e-4ad8-a984-4fcaa355c350",
+      "name": "Costa Rica 2GB 15Days",
+      "country_code": "CR",
+      "region": "CR",
+      "coverage_country_codes": [
+        "CR"
+      ],
+      "coverage_flags": "🇨🇷",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 800,
+      "networks": [
+        {
+          "operator": "Claro",
+          "type": "4G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G",
+        "5G"
+      ],
+      "speed": "3G/4G/5G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "US"
+      ],
       "plan_type": "FIXED_VOLUME",
       "daily_gb": null,
       "daily_term_mode": null,
@@ -61696,6 +63350,45 @@
       ]
     },
     {
+      "package_id": "70168fd9-64e5-495c-8571-e3e9be52c69f",
+      "name": "Uganda 2GB 15Days",
+      "country_code": "UG",
+      "region": "UG",
+      "coverage_country_codes": [
+        "UG"
+      ],
+      "coverage_flags": "🇺🇬",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 1400,
+      "networks": [
+        {
+          "operator": "Airtel",
+          "type": "5G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G"
+      ],
+      "speed": "3G/4G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "SG"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
       "package_id": "701ccb57-c508-4052-8f10-8b2d08fd6bb9",
       "name": "Aland Islands 10GB 30Days",
       "country_code": "AX",
@@ -62535,10 +64228,6 @@
           "type": "4G"
         },
         {
-          "operator": "MTN",
-          "type": "5G"
-        },
-        {
           "operator": "Telkom",
           "type": "3G"
         },
@@ -63101,6 +64790,44 @@
       "sellable_days": []
     },
     {
+      "package_id": "7179897e-f4cb-4e47-b238-1d7a5f3dc916",
+      "name": "Cayman Islands 2GB 15Days",
+      "country_code": "KY",
+      "region": "KY",
+      "coverage_country_codes": [
+        "KY"
+      ],
+      "coverage_flags": "🇰🇾",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 1500,
+      "networks": [
+        {
+          "operator": "FLOW",
+          "type": "4G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G",
+        "5G"
+      ],
+      "speed": "3G/4G/5G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
       "package_id": "717af3cf-ae59-4cc9-a619-018f49e8bd4e",
       "name": "South East Asia (8 areas) 10GB/Day",
       "country_code": "SEA-8",
@@ -63345,10 +65072,6 @@
         {
           "operator": "Cell C",
           "type": "4G"
-        },
-        {
-          "operator": "MTN",
-          "type": "5G"
         },
         {
           "operator": "Telkom",
@@ -65134,6 +66857,45 @@
       ]
     },
     {
+      "package_id": "75226adc-2a1f-47bf-991d-fe00060e1f14",
+      "name": "Kenya 2GB 15Days",
+      "country_code": "KE",
+      "region": "KE",
+      "coverage_country_codes": [
+        "KE"
+      ],
+      "coverage_flags": "🇰🇪",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 800,
+      "networks": [
+        {
+          "operator": "Safaricom",
+          "type": "4G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G"
+      ],
+      "speed": "3G/4G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "IL"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
       "package_id": "7561cea9-5904-4fb1-bbdc-7c00e01faea3",
       "name": "Moldova 500MB/Day",
       "country_code": "MD",
@@ -65392,6 +67154,43 @@
       "ip_export": [
         "UK"
       ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
+      "package_id": "75ea1d59-0219-4812-b6eb-04271a419c50",
+      "name": "Curaçao 2GB 15Days",
+      "country_code": "CW",
+      "region": "CW",
+      "coverage_country_codes": [
+        "CW"
+      ],
+      "coverage_flags": "🇨🇼",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 1500,
+      "networks": [
+        {
+          "operator": "Chippie",
+          "type": "4G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G"
+      ],
+      "speed": "3G/4G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [],
       "plan_type": "FIXED_VOLUME",
       "daily_gb": null,
       "daily_term_mode": null,
@@ -65724,6 +67523,45 @@
       "ip_export": [
         "FR",
         "NL",
+        "UK"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
+      "package_id": "76f4d174-0abb-415a-890f-6f55d2c7dd00",
+      "name": "Madagascar 2GB 15Days",
+      "country_code": "MG",
+      "region": "MG",
+      "coverage_country_codes": [
+        "MG"
+      ],
+      "coverage_flags": "🇲🇬",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 1050,
+      "networks": [
+        {
+          "operator": "Telma",
+          "type": "4G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G"
+      ],
+      "speed": "3G/4G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
         "UK"
       ],
       "plan_type": "FIXED_VOLUME",
@@ -66596,6 +68434,46 @@
       ]
     },
     {
+      "package_id": "78dab6b4-ccce-4b36-a709-1146c3701f4c",
+      "name": "Kosovo 2GB 15Days",
+      "country_code": "XK",
+      "region": "XK",
+      "coverage_country_codes": [
+        "XK"
+      ],
+      "coverage_flags": "🇽🇰",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 1250,
+      "networks": [
+        {
+          "operator": "Vala",
+          "type": "4G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G",
+        "5G"
+      ],
+      "speed": "3G/4G/5G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "US"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
       "package_id": "78dd5c72-de89-4e0f-a82c-2f412c67cdd6",
       "name": "Liechtenstein 5GB 30Days",
       "country_code": "LI",
@@ -66942,6 +68820,60 @@
         {
           "operator": "Base",
           "type": "4G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G",
+        "5G"
+      ],
+      "speed": "3G/4G/5G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "FR",
+        "NL",
+        "UK"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
+      "package_id": "7946cf3b-93dd-4f56-959f-3d6890befc29",
+      "name": "Vatican City 2GB 15Days",
+      "country_code": "VA",
+      "region": "VA",
+      "coverage_country_codes": [
+        "VA"
+      ],
+      "coverage_flags": "🇻🇦",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 250,
+      "networks": [
+        {
+          "operator": "TIM",
+          "type": "5G"
+        },
+        {
+          "operator": "Wind",
+          "type": "5G"
+        },
+        {
+          "operator": "Iliad",
+          "type": "5G"
+        },
+        {
+          "operator": "Vodafone",
+          "type": "5G"
         }
       ],
       "network_technologies": [
@@ -68422,6 +70354,48 @@
       "sellable_days": []
     },
     {
+      "package_id": "7bad26b4-ac14-4fe7-b8d3-e198ee346fb1",
+      "name": "Moldova 2GB 15Days",
+      "country_code": "MD",
+      "region": "MD",
+      "coverage_country_codes": [
+        "MD"
+      ],
+      "coverage_flags": "🇲🇩",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 250,
+      "networks": [
+        {
+          "operator": "Orange",
+          "type": "5G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G",
+        "5G"
+      ],
+      "speed": "3G/4G/5G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "FR",
+        "NL",
+        "UK"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
       "package_id": "7bc4f00d-4885-432b-8ba1-728dc0570a5d",
       "name": "Mexico 1GB 7Days",
       "country_code": "MX",
@@ -68539,6 +70513,52 @@
           "price": 2650
         }
       ]
+    },
+    {
+      "package_id": "7bda27d2-b6ab-4da4-978f-b8d29af25236",
+      "name": "Estonia 2GB 15Days",
+      "country_code": "EE",
+      "region": "EE",
+      "coverage_country_codes": [
+        "EE"
+      ],
+      "coverage_flags": "🇪🇪",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 250,
+      "networks": [
+        {
+          "operator": "Tele2",
+          "type": "5G"
+        },
+        {
+          "operator": "Telia",
+          "type": "5G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G",
+        "5G"
+      ],
+      "speed": "3G/4G/5G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "FR",
+        "NL",
+        "UK"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
     },
     {
       "package_id": "7bf68334-de07-41c3-aba4-d49eaed012c9",
@@ -71708,38 +73728,6 @@
       "sellable_days": []
     },
     {
-      "package_id": "8126450d-0646-4323-a61f-8bf3b2d669ce",
-      "name": "Brunei 2 GB",
-      "country_code": "BN",
-      "region": "BN",
-      "coverage_country_codes": [
-        "BN"
-      ],
-      "coverage_flags": "🇧🇳",
-      "data_gb": 2,
-      "validity_days": 15,
-      "price": 1450,
-      "networks": [],
-      "network_technologies": [
-        "4G",
-        "5G"
-      ],
-      "speed": "",
-      "speed_note": "Full data speeds - no daily limits, no throttling",
-      "fup_policy": "",
-      "hotspot_supported": true,
-      "activation_policy": "first_data_usage",
-      "topup_available": true,
-      "ip_export": [],
-      "plan_type": "FIXED_VOLUME",
-      "daily_gb": null,
-      "daily_term_mode": null,
-      "daily_throttle_label": null,
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": []
-    },
-    {
       "package_id": "814522aa-914c-4487-ae39-06bd63f8c57f",
       "name": "Antigua and Barbuda 3GB 30Days",
       "country_code": "AG",
@@ -72631,6 +74619,50 @@
       "activation_policy": "first_data_usage",
       "topup_available": true,
       "ip_export": [],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
+      "package_id": "82acf81e-755a-40d5-92d0-610bedd433cd",
+      "name": "Peru 2GB 15Days",
+      "country_code": "PE",
+      "region": "PE",
+      "coverage_country_codes": [
+        "PE"
+      ],
+      "coverage_flags": "🇵🇪",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 700,
+      "networks": [
+        {
+          "operator": "Claro",
+          "type": "5G"
+        },
+        {
+          "operator": "Movistar",
+          "type": "5G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G",
+        "5G"
+      ],
+      "speed": "3G/4G/5G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "BE"
+      ],
       "plan_type": "FIXED_VOLUME",
       "daily_gb": null,
       "daily_term_mode": null,
@@ -75162,6 +77194,46 @@
       ]
     },
     {
+      "package_id": "866270e2-7309-4a77-866d-a4ad1aafeb0f",
+      "name": "Bolivia 2GB 15Days",
+      "country_code": "BO",
+      "region": "BO",
+      "coverage_country_codes": [
+        "BO"
+      ],
+      "coverage_flags": "🇧🇴",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 1500,
+      "networks": [
+        {
+          "operator": "VIVA",
+          "type": "4G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G",
+        "5G"
+      ],
+      "speed": "3G/4G/5G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "UK"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
       "package_id": "86aa55bb-40bf-4126-9bbd-2f119d802e9b",
       "name": "Puerto Rico 5GB 30Days",
       "country_code": "PR",
@@ -76243,6 +78315,46 @@
           "price": 42750
         }
       ]
+    },
+    {
+      "package_id": "88a53920-1df4-40e1-903b-ca0e8155aa3c",
+      "name": "Ethiopia 2GB 15Days",
+      "country_code": "ET",
+      "region": "ET",
+      "coverage_country_codes": [
+        "ET"
+      ],
+      "coverage_flags": "🇪🇹",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 1300,
+      "networks": [
+        {
+          "operator": "Safaricom",
+          "type": "5G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G",
+        "5G"
+      ],
+      "speed": "3G/4G/5G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "UK"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
     },
     {
       "package_id": "88a8342d-2d01-4650-aa31-c6d50e4ac83f",
@@ -79006,6 +81118,45 @@
       "sellable_days": []
     },
     {
+      "package_id": "8dad47c7-0647-43af-a1e2-9570137228d2",
+      "name": "Bhutan 2GB 15Days",
+      "country_code": "BT",
+      "region": "BT",
+      "coverage_country_codes": [
+        "BT"
+      ],
+      "coverage_flags": "🇧🇹",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 1000,
+      "networks": [
+        {
+          "operator": "TashiCell",
+          "type": "4G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G"
+      ],
+      "speed": "3G/4G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "SG"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
       "package_id": "8dc9cbd2-e9ab-4454-8b44-ff5bc03a7384",
       "name": "Antigua and Barbuda 10GB 30Days",
       "country_code": "AG",
@@ -81725,6 +83876,43 @@
       "sellable_days": []
     },
     {
+      "package_id": "92e363b7-cfef-469e-be2d-4fa395ca2f9d",
+      "name": "Barbados 2GB 15Days",
+      "country_code": "BB",
+      "region": "BB",
+      "coverage_country_codes": [
+        "BB"
+      ],
+      "coverage_flags": "🇧🇧",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 1500,
+      "networks": [
+        {
+          "operator": "FLOW",
+          "type": "4G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G"
+      ],
+      "speed": "3G/4G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
       "package_id": "92e38f42-0ea0-4139-8671-2100635bcca5",
       "name": "Saint Lucia 1GB 7Days",
       "country_code": "LC",
@@ -82767,6 +84955,46 @@
           "price": 12600
         }
       ]
+    },
+    {
+      "package_id": "945343d3-a077-48b1-b8b6-2da43515e57f",
+      "name": "Faroe Islands 2GB 15Days",
+      "country_code": "FO",
+      "region": "FO",
+      "coverage_country_codes": [
+        "FO"
+      ],
+      "coverage_flags": "🇫🇴",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 400,
+      "networks": [
+        {
+          "operator": "Faroese Telecom",
+          "type": "5G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G",
+        "5G"
+      ],
+      "speed": "3G/4G/5G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "IL"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
     },
     {
       "package_id": "945db0df-1ea9-40bc-bc95-8978cea62418",
@@ -88230,6 +90458,45 @@
       ]
     },
     {
+      "package_id": "9ccde784-9955-46fa-ae4d-943d684481e4",
+      "name": "Senegal 2GB 15Days",
+      "country_code": "SN",
+      "region": "SN",
+      "coverage_country_codes": [
+        "SN"
+      ],
+      "coverage_flags": "🇸🇳",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 950,
+      "networks": [
+        {
+          "operator": "Free",
+          "type": "4G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G"
+      ],
+      "speed": "3G/4G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "NL"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
       "package_id": "9cd571d9-e719-4277-b4e9-4a2cf496f02f",
       "name": "Chile 5GB 30Days",
       "country_code": "CL",
@@ -89209,37 +91476,6 @@
           "price": 5950
         }
       ]
-    },
-    {
-      "package_id": "9e72f6ba-6c68-41e0-89ff-02be1c709a43",
-      "name": "Costa Rica 2 GB",
-      "country_code": "CR",
-      "region": "CR",
-      "coverage_country_codes": [
-        "CR"
-      ],
-      "coverage_flags": "🇨🇷",
-      "data_gb": 2,
-      "validity_days": 15,
-      "price": 900,
-      "networks": [],
-      "network_technologies": [
-        "4G"
-      ],
-      "speed": "",
-      "speed_note": "Full data speeds - no daily limits, no throttling",
-      "fup_policy": "",
-      "hotspot_supported": true,
-      "activation_policy": "first_data_usage",
-      "topup_available": true,
-      "ip_export": [],
-      "plan_type": "FIXED_VOLUME",
-      "daily_gb": null,
-      "daily_term_mode": null,
-      "daily_throttle_label": null,
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": []
     },
     {
       "package_id": "9e802da7-bc8f-4843-9525-60e483c45aba",
@@ -90232,6 +92468,45 @@
       "sellable_days": []
     },
     {
+      "package_id": "a05718e7-a8da-4bb3-ae3d-b133daf9dd5b",
+      "name": "Guyana 2GB 15Days",
+      "country_code": "GY",
+      "region": "GY",
+      "coverage_country_codes": [
+        "GY"
+      ],
+      "coverage_flags": "🇬🇾",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 1800,
+      "networks": [
+        {
+          "operator": "Digicel",
+          "type": "4G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G"
+      ],
+      "speed": "3G/4G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "US"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
       "package_id": "a074110d-2b76-4319-a1ef-f10198c8720b",
       "name": "Iceland 1GB/Day",
       "country_code": "IS",
@@ -90309,6 +92584,52 @@
           "price": 2650
         }
       ]
+    },
+    {
+      "package_id": "a08c738f-cf72-42bf-bc14-c446c289fa32",
+      "name": "Slovenia 2GB 15Days",
+      "country_code": "SI",
+      "region": "SI",
+      "coverage_country_codes": [
+        "SI"
+      ],
+      "coverage_flags": "🇸🇮",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 250,
+      "networks": [
+        {
+          "operator": "Telemach",
+          "type": "5G"
+        },
+        {
+          "operator": "Mobitel",
+          "type": "5G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G",
+        "5G"
+      ],
+      "speed": "3G/4G/5G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "FR",
+        "NL",
+        "UK"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
     },
     {
       "package_id": "a0bb5326-29d0-4288-8346-3d0a85351e32",
@@ -91394,6 +93715,85 @@
       "sellable_days": []
     },
     {
+      "package_id": "a23dc1d0-6021-4536-9a41-64dba42ffe1b",
+      "name": "Turks and Caicos Islands 2GB 15Days",
+      "country_code": "TC",
+      "region": "TC",
+      "coverage_country_codes": [
+        "TC"
+      ],
+      "coverage_flags": "🇹🇨",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 1800,
+      "networks": [
+        {
+          "operator": "FLOW",
+          "type": "4G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G"
+      ],
+      "speed": "3G/4G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "US"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
+      "package_id": "a24ba7de-83c9-4b39-aca9-d269e644847b",
+      "name": "Zambia 2GB 15Days",
+      "country_code": "ZM",
+      "region": "ZM",
+      "coverage_country_codes": [
+        "ZM"
+      ],
+      "coverage_flags": "🇿🇲",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 1300,
+      "networks": [
+        {
+          "operator": "Airtel",
+          "type": "4G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G",
+        "5G"
+      ],
+      "speed": "3G/4G/5G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "SG"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
       "package_id": "a251e820-1737-4424-b331-cd60994b6a92",
       "name": "Africa (21 areas) 20GB 30Days",
       "country_code": "AF-21",
@@ -92392,10 +94792,6 @@
         {
           "operator": "Cell C",
           "type": "4G"
-        },
-        {
-          "operator": "MTN",
-          "type": "5G"
         },
         {
           "operator": "Telkom",
@@ -94270,6 +96666,48 @@
       "sellable_days": []
     },
     {
+      "package_id": "a747b3a4-2b6a-4e06-b64a-3211519feb26",
+      "name": "Ireland 2GB 15Days",
+      "country_code": "IE",
+      "region": "IE",
+      "coverage_country_codes": [
+        "IE"
+      ],
+      "coverage_flags": "🇮🇪",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 250,
+      "networks": [
+        {
+          "operator": "Eir",
+          "type": "5G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G",
+        "5G"
+      ],
+      "speed": "3G/4G/5G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "FR",
+        "NL",
+        "UK"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
       "package_id": "a752165a-89ac-460f-91e3-8f8d3480a29a",
       "name": "Luxembourg 5GB 30Days",
       "country_code": "LU",
@@ -94302,6 +96740,46 @@
         "FR",
         "NL",
         "UK"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
+      "package_id": "a79c6d4e-d6f3-47c5-8cc4-fa4f3c50b83b",
+      "name": "Mongolia 2GB 15Days",
+      "country_code": "MN",
+      "region": "MN",
+      "coverage_country_codes": [
+        "MN"
+      ],
+      "coverage_flags": "🇲🇳",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 1100,
+      "networks": [
+        {
+          "operator": "Mobicom",
+          "type": "4G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G",
+        "5G"
+      ],
+      "speed": "3G/4G/5G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "SG"
       ],
       "plan_type": "FIXED_VOLUME",
       "daily_gb": null,
@@ -95443,10 +97921,6 @@
         {
           "operator": "Cell C",
           "type": "4G"
-        },
-        {
-          "operator": "MTN",
-          "type": "5G"
         },
         {
           "operator": "Telkom",
@@ -97913,6 +100387,45 @@
       "sellable_days": []
     },
     {
+      "package_id": "ae2c9d63-8766-4ec1-92d3-c56360cfb492",
+      "name": "Cameroon 2GB 15Days",
+      "country_code": "CM",
+      "region": "CM",
+      "coverage_country_codes": [
+        "CM"
+      ],
+      "coverage_flags": "🇨🇲",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 1600,
+      "networks": [
+        {
+          "operator": "Orange",
+          "type": "4G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G"
+      ],
+      "speed": "3G/4G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "US"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
       "package_id": "ae2ed387-7be1-4356-bf58-8da27848d94a",
       "name": "Canada 3GB 30Days",
       "country_code": "CA",
@@ -100171,6 +102684,45 @@
       "sellable_days": []
     },
     {
+      "package_id": "b1130b40-7cff-41c6-99aa-2382fbbac429",
+      "name": "Haiti 2GB 15Days",
+      "country_code": "HT",
+      "region": "HT",
+      "coverage_country_codes": [
+        "HT"
+      ],
+      "coverage_flags": "🇭🇹",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 2700,
+      "networks": [
+        {
+          "operator": "Digicel",
+          "type": "4G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G"
+      ],
+      "speed": "3G/4G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "SG"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
       "package_id": "b1146220-faf6-4d1c-a6c2-8372526d60bd",
       "name": "Curaçao 3GB/Day FUP1Mbps",
       "country_code": "CW",
@@ -100926,6 +103478,44 @@
       ]
     },
     {
+      "package_id": "b1e9c3e8-5fb0-4e33-86a9-facca1dd3a5a",
+      "name": "Central African Republic 2GB 15Days",
+      "country_code": "CF",
+      "region": "CF",
+      "coverage_country_codes": [
+        "CF"
+      ],
+      "coverage_flags": "🇨🇫",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 1550,
+      "networks": [
+        {
+          "operator": "Orange",
+          "type": "3G"
+        }
+      ],
+      "network_technologies": [
+        "3G"
+      ],
+      "speed": "3G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "US"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
       "package_id": "b205fdb3-34fd-4ada-b9c0-5d7d9f919fdb",
       "name": "Italy 10GB 30Days",
       "country_code": "IT",
@@ -101475,6 +104065,52 @@
       "activation_policy": "network_connection",
       "topup_available": false,
       "ip_export": [],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
+      "package_id": "b31bf0bd-b5b8-49e8-8885-83d33aa2433c",
+      "name": "Liechtenstein 2GB 15Days",
+      "country_code": "LI",
+      "region": "LI",
+      "coverage_country_codes": [
+        "LI"
+      ],
+      "coverage_flags": "🇱🇮",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 250,
+      "networks": [
+        {
+          "operator": "7acht",
+          "type": "4G"
+        },
+        {
+          "operator": "FL1",
+          "type": "5G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G",
+        "5G"
+      ],
+      "speed": "3G/4G/5G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "FR",
+        "NL",
+        "UK"
+      ],
       "plan_type": "FIXED_VOLUME",
       "daily_gb": null,
       "daily_term_mode": null,
@@ -104356,6 +106992,46 @@
           "price": 10950
         }
       ]
+    },
+    {
+      "package_id": "b85ae023-26fa-4940-8137-84cbdc673ef6",
+      "name": "Zimbabwe 2GB 15Days",
+      "country_code": "ZW",
+      "region": "ZW",
+      "coverage_country_codes": [
+        "ZW"
+      ],
+      "coverage_flags": "🇿🇼",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 850,
+      "networks": [
+        {
+          "operator": "Econet",
+          "type": "4G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G",
+        "5G"
+      ],
+      "speed": "3G/4G/5G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "SG"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
     },
     {
       "package_id": "b8760bac-b760-4a8b-a641-accc360511c5",
@@ -107633,6 +110309,45 @@
       "sellable_days": []
     },
     {
+      "package_id": "bda59322-b160-4d75-8bf9-d7aa9c7bbee0",
+      "name": "Cote d'Ivoire 2GB 15Days",
+      "country_code": "CI",
+      "region": "CI",
+      "coverage_country_codes": [
+        "CI"
+      ],
+      "coverage_flags": "🇨🇮",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 1850,
+      "networks": [
+        {
+          "operator": "Orange",
+          "type": "4G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G"
+      ],
+      "speed": "3G/4G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "UK"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
       "package_id": "bda7d70e-96a0-4ff7-b52c-c2a13067f808",
       "name": "Canada 1GB 7Days",
       "country_code": "CA",
@@ -109874,6 +112589,45 @@
       ]
     },
     {
+      "package_id": "c2301686-c524-47fe-8117-0004c56eccb0",
+      "name": "Honduras 2GB 15Days",
+      "country_code": "HN",
+      "region": "HN",
+      "coverage_country_codes": [
+        "HN"
+      ],
+      "coverage_flags": "🇭🇳",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 700,
+      "networks": [
+        {
+          "operator": "Claro",
+          "type": "4G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G"
+      ],
+      "speed": "3G/4G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "BE"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
       "package_id": "c230f43f-31d3-4361-b5d6-fd2e4cb4d5cb",
       "name": "Norway 2GB/Day",
       "country_code": "NO",
@@ -110508,6 +113262,48 @@
           "price": 16350
         }
       ]
+    },
+    {
+      "package_id": "c305ed41-c578-4c7c-b254-4e5d8d7984ab",
+      "name": "Mayotte 2GB 15Days",
+      "country_code": "YT",
+      "region": "YT",
+      "coverage_country_codes": [
+        "YT"
+      ],
+      "coverage_flags": "🇾🇹",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 250,
+      "networks": [
+        {
+          "operator": "Orange",
+          "type": "5G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G",
+        "5G"
+      ],
+      "speed": "3G/4G/5G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "FR",
+        "NL",
+        "UK"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
     },
     {
       "package_id": "c30807ef-7209-463f-b325-b40a8df1ffe6",
@@ -111325,6 +114121,45 @@
       "sellable_days": []
     },
     {
+      "package_id": "c4bc4a8a-e44c-44ed-a90e-b5a1c4b42074",
+      "name": "Eswatini 2GB 15Days",
+      "country_code": "SZ",
+      "region": "SZ",
+      "coverage_country_codes": [
+        "SZ"
+      ],
+      "coverage_flags": "🇸🇿",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 2850,
+      "networks": [
+        {
+          "operator": "Swazi MTN",
+          "type": "4G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G"
+      ],
+      "speed": "3G/4G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "US"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
       "package_id": "c4ce510b-77a8-45ff-bd9a-f4ca59b27b9d",
       "name": "kosovo 10GB/Day",
       "country_code": "XK",
@@ -111854,6 +114689,52 @@
           "price": 4500
         }
       ]
+    },
+    {
+      "package_id": "c5dceecd-7ac8-44c1-ab7e-7d32ed506278",
+      "name": "Norway 2GB 15Days",
+      "country_code": "NO",
+      "region": "NO",
+      "coverage_country_codes": [
+        "NO"
+      ],
+      "coverage_flags": "🇳🇴",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 250,
+      "networks": [
+        {
+          "operator": "Telia",
+          "type": "5G"
+        },
+        {
+          "operator": "Telenor",
+          "type": "5G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G",
+        "5G"
+      ],
+      "speed": "3G/4G/5G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "FR",
+        "NL",
+        "UK"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
     },
     {
       "package_id": "c61eb112-6665-4cb6-8160-8950749d2761",
@@ -112665,6 +115546,45 @@
       "ip_export": [
         "UK",
         "NO"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
+      "package_id": "c71b62b2-de4c-497d-8dfe-72ec37e0c0ee",
+      "name": "Guinea-Bissau 2GB 15Days",
+      "country_code": "GW",
+      "region": "GW",
+      "coverage_country_codes": [
+        "GW"
+      ],
+      "coverage_flags": "🇬🇼",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 1550,
+      "networks": [
+        {
+          "operator": "Orange",
+          "type": "4G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G"
+      ],
+      "speed": "3G/4G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "US"
       ],
       "plan_type": "FIXED_VOLUME",
       "daily_gb": null,
@@ -114634,6 +117554,48 @@
       ]
     },
     {
+      "package_id": "ca7f355f-661c-4b28-a973-2f410d077480",
+      "name": "Aland Islands 2GB 15Days",
+      "country_code": "AX",
+      "region": "AX",
+      "coverage_country_codes": [
+        "AX"
+      ],
+      "coverage_flags": "🇦🇽",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 500,
+      "networks": [
+        {
+          "operator": "Ålcom",
+          "type": "5G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G",
+        "5G"
+      ],
+      "speed": "3G/4G/5G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "NL",
+        "FR",
+        "US"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
       "package_id": "ca97da0b-6a6e-4ebf-a961-2a9d229ca795",
       "name": "Uzbekistan 1GB/Day",
       "country_code": "UZ",
@@ -115660,6 +118622,45 @@
       "networks": [
         {
           "operator": "Airtel",
+          "type": "4G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G"
+      ],
+      "speed": "3G/4G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "SG"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
+      "package_id": "cc6cae5e-937f-40f7-88a1-4ba38ce0f987",
+      "name": "Vanuatu 2GB 15Days",
+      "country_code": "VU",
+      "region": "VU",
+      "coverage_country_codes": [
+        "VU"
+      ],
+      "coverage_flags": "🇻🇺",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 1100,
+      "networks": [
+        {
+          "operator": "Digicel",
           "type": "4G"
         }
       ],
@@ -118599,10 +121600,6 @@
           "type": "4G"
         },
         {
-          "operator": "MTN",
-          "type": "5G"
-        },
-        {
           "operator": "Telkom",
           "type": "3G"
         },
@@ -120019,6 +123016,48 @@
       ]
     },
     {
+      "package_id": "d41e2ed8-6f05-4ca4-b076-85328152c18f",
+      "name": "Lithuania 2GB 15Days",
+      "country_code": "LT",
+      "region": "LT",
+      "coverage_country_codes": [
+        "LT"
+      ],
+      "coverage_flags": "🇱🇹",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 250,
+      "networks": [
+        {
+          "operator": "Tele2",
+          "type": "5G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G",
+        "5G"
+      ],
+      "speed": "3G/4G/5G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "FR",
+        "NL",
+        "UK"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
       "package_id": "d4236a4e-adeb-4a66-89cf-cf9924d5cf43",
       "name": "China (mainland HK Macao) 1GB 7Days",
       "country_code": "CN-3",
@@ -120514,6 +123553,52 @@
       "activation_policy": "network_connection",
       "topup_available": false,
       "ip_export": [],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
+      "package_id": "d4f71358-8718-4aee-b1df-0431c2592161",
+      "name": "Slovakia 2GB 15Days",
+      "country_code": "SK",
+      "region": "SK",
+      "coverage_country_codes": [
+        "SK"
+      ],
+      "coverage_flags": "🇸🇰",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 250,
+      "networks": [
+        {
+          "operator": "Orange",
+          "type": "5G"
+        },
+        {
+          "operator": "O2",
+          "type": "5G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G",
+        "5G"
+      ],
+      "speed": "3G/4G/5G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "FR",
+        "NL",
+        "UK"
+      ],
       "plan_type": "FIXED_VOLUME",
       "daily_gb": null,
       "daily_term_mode": null,
@@ -124392,6 +127477,43 @@
       "sellable_days": []
     },
     {
+      "package_id": "da7f85f7-3c11-414c-a0e3-14d85abad945",
+      "name": "Bahamas 2GB 15Days",
+      "country_code": "BS",
+      "region": "BS",
+      "coverage_country_codes": [
+        "BS"
+      ],
+      "coverage_flags": "🇧🇸",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 1600,
+      "networks": [
+        {
+          "operator": "BTC",
+          "type": "4G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G"
+      ],
+      "speed": "3G/4G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
       "package_id": "da882394-c56e-45bb-b7cf-3ced29971c28",
       "name": "Guam 1GB/Day",
       "country_code": "GU",
@@ -126365,38 +129487,6 @@
       "sellable_days": []
     },
     {
-      "package_id": "dc600c91-a9b0-40fb-b79b-ff800afd1410",
-      "name": "Bhutan 2 GB",
-      "country_code": "BT",
-      "region": "BT",
-      "coverage_country_codes": [
-        "BT"
-      ],
-      "coverage_flags": "🇧🇹",
-      "data_gb": 2,
-      "validity_days": 15,
-      "price": 1300,
-      "networks": [],
-      "network_technologies": [
-        "4G",
-        "5G"
-      ],
-      "speed": "",
-      "speed_note": "Full data speeds - no daily limits, no throttling",
-      "fup_policy": "",
-      "hotspot_supported": true,
-      "activation_policy": "first_data_usage",
-      "topup_available": true,
-      "ip_export": [],
-      "plan_type": "FIXED_VOLUME",
-      "daily_gb": null,
-      "daily_term_mode": null,
-      "daily_throttle_label": null,
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": []
-    },
-    {
       "package_id": "dc77480f-2ec8-410a-924c-a8f7ee842ea3",
       "name": "French Polynesia 3GB 15Days",
       "country_code": "PF",
@@ -126582,6 +129672,48 @@
           "price": 8950
         }
       ]
+    },
+    {
+      "package_id": "dc80ce45-cc45-4775-a7db-75a29668fe0e",
+      "name": "Saint Barthelemy 2GB 15Days",
+      "country_code": "BL",
+      "region": "BL",
+      "coverage_country_codes": [
+        "BL"
+      ],
+      "coverage_flags": "🇧🇱",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 250,
+      "networks": [
+        {
+          "operator": "Orange",
+          "type": "5G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G",
+        "5G"
+      ],
+      "speed": "3G/4G/5G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "FR",
+        "NL",
+        "UK"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
     },
     {
       "package_id": "dc857918-678e-4996-82f5-4c1da95087ce",
@@ -126909,6 +130041,48 @@
         },
         {
           "operator": "Mobitel",
+          "type": "5G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G",
+        "5G"
+      ],
+      "speed": "3G/4G/5G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "FR",
+        "NL",
+        "UK"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
+      "package_id": "dd03f345-3991-467d-b54d-98412ac951f8",
+      "name": "Martinique 2GB 15Days",
+      "country_code": "MQ",
+      "region": "MQ",
+      "coverage_country_codes": [
+        "MQ"
+      ],
+      "coverage_flags": "🇲🇶",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 250,
+      "networks": [
+        {
+          "operator": "Orange",
           "type": "5G"
         }
       ],
@@ -127925,38 +131099,6 @@
       ]
     },
     {
-      "package_id": "de4d740f-2fbe-4fce-8755-9c63d4462173",
-      "name": "Kosovo 2 GB",
-      "country_code": "XK",
-      "region": "XK",
-      "coverage_country_codes": [
-        "XK"
-      ],
-      "coverage_flags": "🇽🇰",
-      "data_gb": 2,
-      "validity_days": 15,
-      "price": 1600,
-      "networks": [],
-      "network_technologies": [
-        "4G",
-        "5G"
-      ],
-      "speed": "",
-      "speed_note": "Full data speeds - no daily limits, no throttling",
-      "fup_policy": "",
-      "hotspot_supported": true,
-      "activation_policy": "first_data_usage",
-      "topup_available": true,
-      "ip_export": [],
-      "plan_type": "FIXED_VOLUME",
-      "daily_gb": null,
-      "daily_term_mode": null,
-      "daily_throttle_label": null,
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": []
-    },
-    {
       "package_id": "de4e693a-2115-48e3-88b8-38d5ca29e46d",
       "name": "New Zealand 500MB/Day",
       "country_code": "NZ",
@@ -128771,6 +131913,45 @@
           "price": 19400
         }
       ]
+    },
+    {
+      "package_id": "e02e0d59-9b6e-4937-a4e6-4543073d5b56",
+      "name": "Burkina Faso 2GB 15Days",
+      "country_code": "BF",
+      "region": "BF",
+      "coverage_country_codes": [
+        "BF"
+      ],
+      "coverage_flags": "🇧🇫",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 1550,
+      "networks": [
+        {
+          "operator": "Orange",
+          "type": "4G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G"
+      ],
+      "speed": "3G/4G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "UK"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
     },
     {
       "package_id": "e0925ff6-b639-4103-8d0f-307a7dc94416",
@@ -132395,6 +135576,46 @@
       "sellable_days": [
         10
       ]
+    },
+    {
+      "package_id": "e7ac8331-4ecf-43da-9005-1310ada30695",
+      "name": "Guam 2GB 15Days",
+      "country_code": "GU",
+      "region": "GU",
+      "coverage_country_codes": [
+        "GU"
+      ],
+      "coverage_flags": "🇬🇺",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 950,
+      "networks": [
+        {
+          "operator": "GTA Wireless",
+          "type": "4G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G",
+        "5G"
+      ],
+      "speed": "3G/4G/5G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "SG"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
     },
     {
       "package_id": "e7bea14b-0de2-44e4-b015-7341fcc66d0d",
@@ -137853,6 +141074,46 @@
       "sellable_days": []
     },
     {
+      "package_id": "f03c0cca-eded-44b2-903c-56218062e309",
+      "name": "Isle of Man 2GB 15Days",
+      "country_code": "IM",
+      "region": "IM",
+      "coverage_country_codes": [
+        "IM"
+      ],
+      "coverage_flags": "🇮🇲",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 500,
+      "networks": [
+        {
+          "operator": "Pronto GSM",
+          "type": "4G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G"
+      ],
+      "speed": "3G/4G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "UK",
+        "NO"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
       "package_id": "f04957cc-3d3a-4427-b519-173bbb996318",
       "name": "Reunion 1GB/Day",
       "country_code": "RE",
@@ -139582,10 +142843,6 @@
         {
           "operator": "Cell C",
           "type": "4G"
-        },
-        {
-          "operator": "MTN",
-          "type": "5G"
         },
         {
           "operator": "Telkom",
@@ -141447,6 +144704,56 @@
       ]
     },
     {
+      "package_id": "f6769eed-c4c9-46f0-a9d5-ac9be8c1c7e3",
+      "name": "San Marino 2GB 15Days",
+      "country_code": "SM",
+      "region": "SM",
+      "coverage_country_codes": [
+        "SM"
+      ],
+      "coverage_flags": "🇸🇲",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 250,
+      "networks": [
+        {
+          "operator": "TIM",
+          "type": "5G"
+        },
+        {
+          "operator": "Wind",
+          "type": "5G"
+        },
+        {
+          "operator": "Iliad",
+          "type": "5G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G",
+        "5G"
+      ],
+      "speed": "3G/4G/5G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "FR",
+        "NL",
+        "UK"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
       "package_id": "f677b85a-8740-4c1e-9143-969def000825",
       "name": "North Macedonia 3GB 30Days",
       "country_code": "MK",
@@ -142254,6 +145561,46 @@
         "4G"
       ],
       "speed": "3G/4G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "UK"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
+      "package_id": "f84f76fc-63c0-4ac8-af8c-eec4b14ec721",
+      "name": "New Zealand 2GB 15Days",
+      "country_code": "NZ",
+      "region": "NZ",
+      "coverage_country_codes": [
+        "NZ"
+      ],
+      "coverage_flags": "🇳🇿",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 400,
+      "networks": [
+        {
+          "operator": "One NZ",
+          "type": "5G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G",
+        "5G"
+      ],
+      "speed": "3G/4G/5G",
       "speed_note": "",
       "fup_policy": "",
       "hotspot_supported": null,
@@ -144065,6 +147412,45 @@
       ]
     },
     {
+      "package_id": "facc636d-87e7-4b12-aad3-a29c34160883",
+      "name": "Liberia 2GB 15Days",
+      "country_code": "LR",
+      "region": "LR",
+      "coverage_country_codes": [
+        "LR"
+      ],
+      "coverage_flags": "🇱🇷",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 1550,
+      "networks": [
+        {
+          "operator": "Orange",
+          "type": "4G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G"
+      ],
+      "speed": "3G/4G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "US"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
       "package_id": "fad12162-3e06-479d-92fe-3be12684dae7",
       "name": "Morocco 2GB/Day FUP1Mbps",
       "country_code": "MA",
@@ -144205,6 +147591,46 @@
         "4G"
       ],
       "speed": "3G/4G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "SG"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
+      "package_id": "fb4c5970-c68d-4ec1-9a1d-e4b7117f308b",
+      "name": "Nauru 2GB 15Days",
+      "country_code": "NR",
+      "region": "NR",
+      "coverage_country_codes": [
+        "NR"
+      ],
+      "coverage_flags": "🇳🇷",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 850,
+      "networks": [
+        {
+          "operator": "Digicel",
+          "type": "4G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G",
+        "5G"
+      ],
+      "speed": "3G/4G/5G",
       "speed_note": "",
       "fup_policy": "",
       "hotspot_supported": null,
@@ -144633,6 +148059,45 @@
         "FR",
         "NL",
         "UK"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
+      "package_id": "fc7aec56-8539-433e-9a30-4c667bb3b79a",
+      "name": "Suriname 2GB 15Days",
+      "country_code": "SR",
+      "region": "SR",
+      "coverage_country_codes": [
+        "SR"
+      ],
+      "coverage_flags": "🇸🇷",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 1450,
+      "networks": [
+        {
+          "operator": "Digicel",
+          "type": "4G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G"
+      ],
+      "speed": "3G/4G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "US"
       ],
       "plan_type": "FIXED_VOLUME",
       "daily_gb": null,
@@ -145249,6 +148714,43 @@
       ]
     },
     {
+      "package_id": "fddfb77d-bce3-43e7-a116-a81024107207",
+      "name": "Virgin Islands- British 2GB 15Days",
+      "country_code": "VG",
+      "region": "VG",
+      "coverage_country_codes": [
+        "VG"
+      ],
+      "coverage_flags": "🇻🇬",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 1500,
+      "networks": [
+        {
+          "operator": "FLOW",
+          "type": "4G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G"
+      ],
+      "speed": "3G/4G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
       "package_id": "fde54201-1904-4a1c-9339-228311ed5c69",
       "name": "Australia 3GB 30Days",
       "country_code": "AU",
@@ -145839,6 +149341,43 @@
           "price": 7300
         }
       ]
+    },
+    {
+      "package_id": "fe9d7c2a-8360-4c6d-ab4b-fba30f65a8b8",
+      "name": "Grenada 2GB 15Days",
+      "country_code": "GD",
+      "region": "GD",
+      "coverage_country_codes": [
+        "GD"
+      ],
+      "coverage_flags": "🇬🇩",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 1500,
+      "networks": [
+        {
+          "operator": "FLOW",
+          "type": "4G"
+        }
+      ],
+      "network_technologies": [
+        "3G",
+        "4G"
+      ],
+      "speed": "3G/4G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
     },
     {
       "package_id": "feaece9f-fe86-442a-8a44-3aab28c188ef",
@@ -146472,6 +150011,7 @@
       "AD": {
         "local": [
           "d02825b7-f97b-46b0-af09-8eac5c8b5d43",
+          "30ca7f03-03bc-42eb-97c7-9620c1272214",
           "88b7dfa2-4260-4b8f-867a-bbd894acd935",
           "ec27c0b8-ac8d-484e-bef3-3356256cfd33",
           "43a1a0e7-a5d8-4387-90e7-6e3e54e09106",
@@ -146557,6 +150097,7 @@
       "AG": {
         "local": [
           "67c5b519-fbf0-46b9-8726-688627ed6201",
+          "3f7c4997-6ad1-4755-a859-cfa628ea65d1",
           "7dfe644f-a572-4fff-9bc5-f5fd0623b8ea",
           "814522aa-914c-4487-ae39-06bd63f8c57f",
           "a6e4dec5-3289-4457-b655-bf1619c4469d",
@@ -146584,6 +150125,7 @@
       "AI": {
         "local": [
           "98d7742c-a0a5-499e-89a6-bd0d55468855",
+          "573f2244-1013-48d7-becb-1157a884956d",
           "776b3b13-473b-4a64-923b-cfe36ec3c7d9",
           "d9add922-07f0-4b66-865d-57231ca22ee7",
           "29b2c785-e4c6-4e26-90e8-e37f6dc2785e",
@@ -146611,6 +150153,7 @@
       "AL": {
         "local": [
           "d11c9595-9232-4dda-b8df-300e02ace803",
+          "5cf0667c-32d3-43df-a668-0cd48ee1a97c",
           "da7c6872-6b21-4024-b5b8-af462c86e727",
           "d759389a-4f73-4e90-987d-f3d083032761",
           "2237cf0f-c925-4ee3-9277-29d8259d4884",
@@ -146679,6 +150222,7 @@
       "AO": {
         "local": [
           "dbae9afa-a7cc-4116-833e-1d06b3638e9e",
+          "2cd709e3-126f-4fc5-afbe-ec8ff11e72a7",
           "0216e5fe-8d9e-467d-81e4-c5276ccf0f4c",
           "afa3853a-7e35-44f2-84e7-d028edb880b4",
           "13a5042f-0fe6-4b6e-908d-0f020dca2775",
@@ -146795,6 +150339,7 @@
       "AW": {
         "local": [
           "ca11e750-3806-4574-8305-9525129a4659",
+          "0010f663-ee62-495f-989b-3fbefe130366",
           "3e4cfcea-d283-41f1-9744-a3546e487bf5",
           "6bd7e910-4acd-47a2-955d-9f757f629b6a",
           "632cd824-1715-4b3c-a983-d59fc4695672",
@@ -146817,6 +150362,7 @@
       "AX": {
         "local": [
           "8c54c33f-3654-404f-8947-675dab96a4c8",
+          "ca7f355f-661c-4b28-a973-2f410d077480",
           "41cdb020-06f5-462c-b39a-996b4d668011",
           "e8897717-4caf-4148-b066-9e9ae8282c94",
           "701ccb57-c508-4052-8f10-8b2d08fd6bb9",
@@ -146903,6 +150449,7 @@
       "BB": {
         "local": [
           "a74772ff-bada-4798-ad13-053a89e756b7",
+          "92e363b7-cfef-469e-be2d-4fa395ca2f9d",
           "323a1ae8-5257-4f61-9563-914cb9753271",
           "d053bcd2-a159-4850-a5bf-ddddf8cefbda",
           "ece75470-0460-4650-9a4c-8243b31edb60",
@@ -146930,6 +150477,7 @@
       "BD": {
         "local": [
           "0cd4032c-7b24-4a87-a621-2c3f3b6b39f2",
+          "4a1e489e-4a89-4a44-b743-d748ff18e3f1",
           "86ed316e-084b-43d1-912d-f501d2209802",
           "e1e10cb4-5ec4-4d63-aa01-a9bab7eca66a",
           "39051841-b2dd-4c40-9e64-47279d367cd3",
@@ -146994,6 +150542,7 @@
       "BF": {
         "local": [
           "7062bdb6-0207-4462-9392-476defb97ad2",
+          "e02e0d59-9b6e-4937-a4e6-4543073d5b56",
           "3df97f86-2339-4b2d-b63f-1f0dba7321e9",
           "fd651bc1-9cc4-44a4-b27c-5fdc5dd9f01e",
           "7efc6e7b-a6a3-44e4-ac02-da41096d98e6",
@@ -147016,6 +150565,7 @@
       "BG": {
         "local": [
           "3cef6f40-60f1-429f-af61-dd9f8a57d6f3",
+          "26174520-b6dd-4a6a-9467-71e4bd7ff1d3",
           "acda4367-8238-43b9-a912-b4e1252ee24b",
           "2bc17693-93ca-47b1-bae3-f772cf65935f",
           "fa32f67e-9d4b-46b5-bd7c-65314abc1e5e",
@@ -147048,7 +150598,7 @@
       "BH": {
         "local": [
           "eb663cca-b1ea-4761-962b-185662ae3eb2",
-          "502b520e-8513-4ade-aa72-73709385d190",
+          "32c4e7ee-97c4-4e09-a98b-8f8c319e1d37",
           "108bcb79-a136-4a0a-9d0e-547733610838",
           "21a7d7c8-66c2-4ab4-8fa4-6b13a538c9dc",
           "5352bafa-4981-40e1-aeb5-5906c330fb30",
@@ -147101,6 +150651,7 @@
       "BL": {
         "local": [
           "5b2b1251-fc2d-417d-b3cb-f47366f27d3a",
+          "dc80ce45-cc45-4775-a7db-75a29668fe0e",
           "8b97a92c-bb87-4393-9191-03f8c7a5ab51",
           "5a0872aa-7b4d-442c-9fdd-9b3c4781ffaf",
           "07815df5-91a4-437a-8c5a-9915226e8c13",
@@ -147125,6 +150676,7 @@
       "BM": {
         "local": [
           "7811c079-65bc-4fd0-8b32-07efb5bdd8f5",
+          "14a71393-724d-4505-821e-a13978e053d3",
           "8e20164a-ea64-4235-b500-f827fc0567d0",
           "b626d790-a36a-4fb2-88a3-6320a0078655",
           "5965430a-d1bc-46bf-b2d2-8c2c24b1cbb7",
@@ -147148,7 +150700,7 @@
       "BN": {
         "local": [
           "db267336-df09-4700-a585-d5250c810e40",
-          "8126450d-0646-4323-a61f-8bf3b2d669ce",
+          "28cc4782-c26f-424e-808f-e41c2de84733",
           "1a6094c7-2b0f-42e3-8603-7f49aac69e82",
           "d4fb7ba1-3329-435c-9911-f24da0814bbb",
           "a8720074-ed83-4a7b-8fda-2f054d2c441d",
@@ -147174,6 +150726,7 @@
       "BO": {
         "local": [
           "f4d0309f-ac3f-44a3-a351-c487b88ed865",
+          "866270e2-7309-4a77-866d-a4ad1aafeb0f",
           "1633c3d3-f86e-4905-a822-84cd8c39685b",
           "dbbfb89b-bd87-4579-a85c-45344e3f97a6",
           "a6fb1d0d-69e9-4b57-9fb5-4b0fc7b38988",
@@ -147201,6 +150754,7 @@
       "BQ": {
         "local": [
           "9d5921bc-23fd-4bd0-b69e-6d9b432a42ed",
+          "3b4ce5d4-22a8-480e-ab82-a52dc91cb2f1",
           "54344c78-ea25-427a-991c-0586589808b6",
           "3539e386-5f1e-4932-961c-554ac32c81ed",
           "ffe65aae-156b-43f5-932a-fc3091682723",
@@ -147262,6 +150816,7 @@
       "BS": {
         "local": [
           "defdaa90-45d8-47a1-b8f8-46843a145691",
+          "da7f85f7-3c11-414c-a0e3-14d85abad945",
           "a3e407bd-56b3-4f39-a72e-ca9e06120e29",
           "af8a9045-eae9-4eed-8a3f-d9b11f4ad5d1",
           "74b9b180-4b46-4e64-8583-d7e720d2abe5",
@@ -147288,7 +150843,7 @@
       "BT": {
         "local": [
           "102465e3-42f3-4f16-a124-56a5e4ecdbd9",
-          "dc600c91-a9b0-40fb-b79b-ff800afd1410",
+          "8dad47c7-0647-43af-a1e2-9570137228d2",
           "63d251ea-9925-4499-9aff-fab661f76529",
           "c78982b3-6594-462c-8cb9-c9d768932bdf",
           "fce21315-57a5-4602-9116-2704910a3c09",
@@ -147315,6 +150870,7 @@
       "BW": {
         "local": [
           "6f8f8bf1-f566-4499-9cd6-c5dfde25c7da",
+          "0b63e464-923f-467f-83ae-d5393511b89e",
           "5b736ca2-03d8-4d46-b5ca-bdc6e91f93a3",
           "a1d667e3-8a42-4309-a902-174ce581db1a",
           "870c1d7a-cf3a-46c6-adc5-d1806d94baf7",
@@ -147340,6 +150896,7 @@
       "BZ": {
         "local": [
           "ee618252-221f-427a-8e11-d9cd5728521f",
+          "05a806c2-ae31-4d0b-9f66-3fef1bad4a40",
           "56ccae64-97c3-4eef-bdce-27bc7876b9bb",
           "5265b947-a0fa-4e0b-bf21-907cb7889ed1",
           "aff0b75d-cbf9-4a7f-81e2-38f3c36cb5f0",
@@ -147357,6 +150914,7 @@
       "CA": {
         "local": [
           "bda7d70e-96a0-4ff7-b52c-c2a13067f808",
+          "1cd9ba1a-2568-44ba-b8a4-0976e4e0eca9",
           "5ec9070f-05bf-46d5-87b5-4ad389df6a8a",
           "ae2ed387-7be1-4356-bf58-8da27848d94a",
           "98d45def-10b3-48a1-b1c2-55fab7343c8c",
@@ -147389,6 +150947,7 @@
       "CD": {
         "local": [
           "543fc3c5-9fab-483c-b2f4-e413c3822066",
+          "0be7dc2d-cf02-4eac-9c68-9cfe2cf9f531",
           "ddbdb841-a3b8-4859-a2fa-c5d1ab00f0a2",
           "8e524b18-03c6-4ccd-9bf7-4663649cd110",
           "8bef8e36-bc35-4a74-b7ce-2f83662a63f6",
@@ -147417,6 +150976,7 @@
       "CF": {
         "local": [
           "dcc9041c-3c91-461f-adc7-0f1e6193113e",
+          "b1e9c3e8-5fb0-4e33-86a9-facca1dd3a5a",
           "4caafbd2-87f2-4454-8898-1c70236fccb5",
           "e8f5d1e0-cdcf-41da-9a12-f5ec6b61e68b"
         ],
@@ -147431,6 +150991,7 @@
       "CG": {
         "local": [
           "5e9f4666-60fc-4bdc-9450-bb2d8c7289f2",
+          "2f285f33-431a-48c3-9aaa-557415500efb",
           "e0925ff6-b639-4103-8d0f-307a7dc94416",
           "9e65f9a8-9a30-41ab-ad84-e0f2291a53e6",
           "196b3a83-394b-477f-8116-b4f1c1dbb7d9",
@@ -147485,6 +151046,7 @@
       "CI": {
         "local": [
           "3303400a-18e9-407c-8d7f-1c7ab09e18f5",
+          "bda59322-b160-4d75-8bf9-d7aa9c7bbee0",
           "f91852f1-daa5-4597-835f-15a29c626b53",
           "782fb2d2-14a4-4891-a0f9-66d67b52ec30",
           "85985d16-e8a4-488e-aca5-f7639cfde1e9",
@@ -147538,6 +151100,7 @@
       "CM": {
         "local": [
           "01b29fd3-9feb-4dce-9c15-6abe7d866be1",
+          "ae2c9d63-8766-4ec1-92d3-c56360cfb492",
           "1fc07dbb-25ab-4ce4-820a-9d5966ab9459",
           "175c2d26-b121-43ef-a4a0-d076fc351489",
           "708984a7-b8fb-44cf-84b9-94ffbc32b68d",
@@ -147629,7 +151192,7 @@
       "CR": {
         "local": [
           "c1b883b1-7e46-4352-acde-8afa450d4c08",
-          "9e72f6ba-6c68-41e0-89ff-02be1c709a43",
+          "655bd4f3-188e-4ad8-a984-4fcaa355c350",
           "e90b98b1-6a2e-437b-a289-5251c96f8253",
           "02ceb57e-f92e-429c-aafa-064abbcf939a",
           "689e9f01-e5c2-4654-a951-4e4a40e60252",
@@ -147662,6 +151225,7 @@
       "CV": {
         "local": [
           "9dc3a433-b606-4466-8558-b571637ada7d",
+          "3e7781a0-e642-4b68-a9fa-aa9d3cdf2a2b",
           "ec428749-5246-4f18-92c1-4d2052615d66",
           "0bf96dfe-622d-42ec-a039-9296f2acf0c6",
           "ac076671-e9c8-47db-9df4-3d2d96867cec",
@@ -147679,6 +151243,7 @@
       "CW": {
         "local": [
           "9c74ce0f-484a-4572-89a7-62af7989af84",
+          "75ea1d59-0219-4812-b6eb-04271a419c50",
           "cd9e2d1c-7ed0-49ad-891b-fa724d3a0f06",
           "69f11548-ee06-4c2b-a1b4-e7194168f702",
           "853ce5e3-a7fe-454d-8487-7c4059795546",
@@ -147835,6 +151400,7 @@
       "DM": {
         "local": [
           "87262a9e-3cdd-4a8d-83b7-aebb185b651e",
+          "63c2f469-ba99-42d6-bed1-03edcb04a107",
           "b6f8eead-93fe-41d0-9406-61e76e02097d",
           "af2903c3-d029-48b8-a719-b17ab7c20501",
           "ea4e0eed-d40c-4f94-b548-a250b50817cf",
@@ -147922,6 +151488,7 @@
       "EC": {
         "local": [
           "ac9c0d16-996f-40b0-bcf7-a7ee5fe6da5d",
+          "3b7c71fb-b114-46b5-afd5-1248a56972fc",
           "44cb86ce-22ce-4877-9973-b28b93af273b",
           "c77ed164-b133-4f7b-9f8b-3de79098d94f",
           "c06d0354-5861-4e1e-b115-d8474b13fbf8",
@@ -147952,6 +151519,7 @@
       "EE": {
         "local": [
           "4e2091eb-1041-4d3f-9466-a5ad0d948d9d",
+          "7bda27d2-b6ab-4da4-978f-b8d29af25236",
           "accf5f95-a33b-48b9-8c94-f1d49a9fe425",
           "59f7e2e1-b437-4618-8f68-85f047df5cc2",
           "d8088ca1-50c0-47a9-bd7e-3efd7df406f3",
@@ -148048,7 +151616,7 @@
       "ET": {
         "local": [
           "947b7e15-5394-40a3-becd-7066a829e7a7",
-          "4db61765-845a-423c-91e6-5a41b91d5c1b",
+          "88a53920-1df4-40e1-903b-ca0e8155aa3c",
           "26b22e5c-3f18-4bd3-90c4-db4a15aeaf70",
           "fd9177c2-345c-4cfa-a408-491f13924517",
           "82f346d1-ad8a-41d9-bf10-09aa780153a2",
@@ -148100,6 +151668,7 @@
       "FJ": {
         "local": [
           "223fbdd8-940d-427c-8b28-d0790fc4888f",
+          "1a8c5d54-45d3-4cfb-ac62-3aaa7e18de05",
           "97c7822a-f701-4124-9fcb-ee82b591c8d9",
           "4a65ba08-b8cb-4cb0-a496-4f98cf9f58bd",
           "8a196286-aa0c-4723-84fb-8798ed0dccea",
@@ -148129,6 +151698,7 @@
       "FO": {
         "local": [
           "742ccb58-05b8-4ad5-aefe-60f5219e8590",
+          "945343d3-a077-48b1-b8b6-2da43515e57f",
           "5cd4fed4-5079-4a88-b531-9424526e3c8c",
           "cb791380-86dd-41c9-8357-ec04108f4771",
           "925641c9-4967-4e4a-859d-5a3208b1cf0c",
@@ -148254,6 +151824,7 @@
       "GD": {
         "local": [
           "f3e5085b-aea9-4d1f-bacf-566f8afbb95b",
+          "fe9d7c2a-8360-4c6d-ab4b-fba30f65a8b8",
           "c478d4ca-ce8e-4c51-917c-61147bce7260",
           "696b49a5-cbfc-4c11-81e3-834aad25046c",
           "ce4d2c22-493c-4cf4-a4e4-df1c45bf844a",
@@ -148337,6 +151908,7 @@
       "GG": {
         "local": [
           "2c0ac3c5-e9f8-4353-853f-7860b9565b33",
+          "3c1f6993-2dd6-4646-b9d7-5b1f57fb7b5f",
           "2c0b13f5-8c3d-4a49-b638-26961a9d0524",
           "283ea388-b228-459f-ac9a-a022af2db846",
           "f92e2f3c-051f-4dc1-927a-28cd62539aa2"
@@ -148390,6 +151962,7 @@
       "GI": {
         "local": [
           "bf7f3904-1777-46e1-b1eb-e2835b953e1d",
+          "3bf1eeba-21a7-4349-9e47-d3ddc15602af",
           "8c4ed7b2-fbff-4bed-b46e-25b3d0d0eb86",
           "dadec6d6-ba80-45d2-8250-dfd4a8f5f733",
           "34ad57ba-601a-4d36-ab01-fa0044ebede3",
@@ -148561,6 +152134,7 @@
       "GU": {
         "local": [
           "40a10160-9dbb-4694-9394-18bae553b119",
+          "e7ac8331-4ecf-43da-9005-1310ada30695",
           "34d88135-b676-4900-b9e2-ac6c00a17b73",
           "040a2e2f-7c46-4ab2-97f6-a7788655ae7e",
           "af99fea6-2947-4895-af40-16850fe00e79",
@@ -148586,6 +152160,7 @@
       "GW": {
         "local": [
           "2fe92e64-df23-4753-8280-a8a08d4152e7",
+          "c71b62b2-de4c-497d-8dfe-72ec37e0c0ee",
           "80bf5a90-be85-4e39-ad84-6c619f5feefa",
           "3f62af09-0501-4112-844b-a168f8d55e32",
           "014c42ea-b16e-4095-9ecf-940b0306c9c4",
@@ -148610,6 +152185,7 @@
       "GY": {
         "local": [
           "9286973d-2361-41ee-ae77-96f439991212",
+          "a05718e7-a8da-4bb3-ae3d-b133daf9dd5b",
           "517fe2e1-a75f-4c34-b894-a060492c6fbc",
           "35f3960b-8326-4abb-ac7e-ab39210a1652",
           "d3e1d896-c678-48b5-9c02-77c6e1cd82ae",
@@ -148669,6 +152245,7 @@
       "HN": {
         "local": [
           "729abd8d-0aa4-4774-b779-a26fd9e5ecf2",
+          "c2301686-c524-47fe-8117-0004c56eccb0",
           "3bfbf632-0aa4-4a96-b2f8-1103792a7ebc",
           "0f3e4596-f50c-46e4-8003-a712db1da5e1",
           "6cbc0fad-1be5-4fc9-8c6a-775f95201b1c",
@@ -148695,6 +152272,7 @@
       "HR": {
         "local": [
           "09de68a9-0deb-47ca-aa6e-ba74b682753a",
+          "39582405-bda2-411c-ba6d-3fc480230755",
           "8a58ae72-e52a-4e64-8969-6e136325e505",
           "3347ec8e-cf11-4e18-9467-dbcaea344e85",
           "d51c0a72-dd38-4379-ad7a-3080c13fd09e",
@@ -148726,6 +152304,7 @@
       "HT": {
         "local": [
           "afdc2666-68a6-4315-a2ce-8782c344249f",
+          "b1130b40-7cff-41c6-99aa-2382fbbac429",
           "252e2fc7-d887-43cf-9bba-d47f463d5d0b",
           "143994a7-70ef-43d6-be8f-287f30522fd1",
           "344666fe-3e6f-40ee-b589-b6194a25b1b3",
@@ -148820,6 +152399,7 @@
       "IE": {
         "local": [
           "7d103584-18d9-4550-908e-7cf8dfb4388f",
+          "a747b3a4-2b6a-4e06-b64a-3211519feb26",
           "c6e586b9-be96-4f4f-815b-fbeb41ff348f",
           "e4359700-7fa3-4c47-874f-e8ab77affa46",
           "bd819d53-86a6-448f-b1ae-e4e1ed59f396",
@@ -148884,6 +152464,7 @@
       "IM": {
         "local": [
           "3fb341b1-16a0-40b4-b955-3122908ae1ba",
+          "f03c0cca-eded-44b2-903c-56218062e309",
           "dc2cef86-3eec-47a2-8583-f4cb424a0f22",
           "4ca34ab8-67b3-4c30-bb37-c4739fc2814f",
           "21f74fed-365e-4ed6-b06b-7b8f6e7a781f",
@@ -149035,6 +152616,7 @@
       "JE": {
         "local": [
           "f6aa5b4c-7a65-4a27-a71a-d5b6903cc4ff",
+          "09b268f0-46f0-4abf-a468-948254d67692",
           "f5b4c998-2cb4-4e3f-a687-325869f0a72e",
           "31673b0c-4bc4-4984-b64f-bb367693d01d",
           "000e202d-5c3d-438c-8761-ba20502b8b7a",
@@ -149155,6 +152737,7 @@
       "KE": {
         "local": [
           "ecd63077-8475-486e-8af7-54e8c34c2bcb",
+          "75226adc-2a1f-47bf-991d-fe00060e1f14",
           "248e1012-7682-4b3a-a5c3-0101e63576d2",
           "efe9d1c2-9842-4bb8-a484-2511627deec6",
           "05dc4a19-3a62-47b7-b376-307ddaca4403",
@@ -149328,6 +152911,7 @@
         "local": [
           "f177be86-3232-4ee6-a531-486baad5a785",
           "90f3e294-bada-4843-85ea-fa4baf8b4713",
+          "499c0ae3-121c-4eab-b9ba-d31b25413601",
           "360e6775-6642-48e5-9075-0816608bcd4f",
           "a9190707-7523-4e6f-a3a9-696453b9987a",
           "e5d6b4f3-8800-4873-b7a0-abf636bfde54",
@@ -149357,6 +152941,7 @@
       "KY": {
         "local": [
           "5c6534db-6378-4956-8dca-95757ecd9bc4",
+          "7179897e-f4cb-4e47-b238-1d7a5f3dc916",
           "dd25ee14-4e8f-475a-a9dc-8e3ee31721dd",
           "3e545778-12b2-48e6-9486-c690c70fcc5d",
           "e6f7d220-f5ef-4fe4-b423-8229b2785634",
@@ -149471,6 +153056,7 @@
       "LI": {
         "local": [
           "0bd9086a-774e-47ae-9336-92ca8c4e606d",
+          "b31bf0bd-b5b8-49e8-8885-83d33aa2433c",
           "8570c329-558f-431c-acf0-1e7d27dee728",
           "78dd5c72-de89-4e0f-a82c-2f412c67cdd6",
           "ec44cd5e-d3eb-41fb-b572-4b729b85ab02",
@@ -149536,6 +153122,7 @@
       "LR": {
         "local": [
           "267716ba-8b48-47c8-b96a-9e7e624157e0",
+          "facc636d-87e7-4b12-aad3-a29c34160883",
           "547aa699-3dd1-4442-af8d-2dc6f3d37fc4",
           "b6d794cc-f80f-4671-8dee-b80448b39927",
           "111fd784-d02d-4d1a-bfdf-8a129ded579f"
@@ -149553,6 +153140,7 @@
       "LT": {
         "local": [
           "4221631c-6e68-4516-a39e-57af56d45bf9",
+          "d41e2ed8-6f05-4ca4-b076-85328152c18f",
           "6569312b-454b-4e30-839e-eddbd5222423",
           "5305d6cd-385a-4973-97b9-7caa2d8e3d08",
           "144651d9-11aa-4bf9-8ee8-6dd1178b5abf",
@@ -149646,6 +153234,7 @@
       "LY": {
         "local": [
           "f184dc06-ac4c-4b05-a3b5-36305aa42ef0",
+          "3b8d9da9-bfbf-43e1-b6f4-a020ebeb7bd6",
           "e5a55270-6ead-43ec-bfd5-6e8f056cb6b9",
           "832e4703-c8aa-433b-9db9-7b8631bc6683",
           "3077620f-37f3-44db-87d2-9f06ad6853f1",
@@ -149713,6 +153302,7 @@
       "MD": {
         "local": [
           "c9103859-58be-499e-8922-73d8d1429563",
+          "7bad26b4-ac14-4fe7-b8d3-e198ee346fb1",
           "52d91543-a1be-4e45-90b5-85142f09cf80",
           "26a6ed47-1e86-47c3-b8e2-3c88320bd3d4",
           "6084e56e-8901-4e0c-889c-1cce9e069034",
@@ -149769,6 +153359,7 @@
       "MF": {
         "local": [
           "9b421d25-428f-4e70-9b8e-a545537bb592",
+          "2fe422f4-2b70-423f-8537-869dead0e1a2",
           "b7a196d7-7801-4576-a2fc-d1ed4b824c5d",
           "f175d5e5-64e3-458c-91a5-02e4a70dba2f",
           "5546b9cb-ba82-4428-8816-52848e7da027",
@@ -149793,6 +153384,7 @@
       "MG": {
         "local": [
           "c0fe578f-afaa-4894-8838-b4405718627e",
+          "76f4d174-0abb-415a-890f-6f55d2c7dd00",
           "f48b6752-49f7-49e5-b507-b455b6fab59c",
           "8781442d-902e-48d3-a13e-e638c5ba7816",
           "92c6f48a-e58e-44d4-a0ce-ad122610b2cc",
@@ -149820,6 +153412,7 @@
       "MK": {
         "local": [
           "05cecbdb-5013-45c1-9936-bab3e331708a",
+          "647a00c8-b885-4d24-bdfd-c2b46b1d419a",
           "61270eec-60f6-4abd-b57d-91ae94dd012c",
           "f677b85a-8740-4c1e-9143-969def000825",
           "06d4ecd6-9ad9-455a-a4de-e811cd56ffb8",
@@ -149864,6 +153457,7 @@
       "MN": {
         "local": [
           "e10fb28a-0c7c-4471-abad-cb7da5dcd2e6",
+          "a79c6d4e-d6f3-47c5-8cc4-fa4f3c50b83b",
           "63ed524e-3ff0-4ca4-abc8-e807b97fbb0f",
           "a14063ca-9761-4541-9658-f613a839bea8",
           "759c1d77-f701-4227-af98-7451d7fdb74c",
@@ -149883,6 +153477,7 @@
       "MO": {
         "local": [
           "cb9a7ee8-efcf-48f1-b861-ea8671e0d27d",
+          "50e88d4a-ee2c-4c83-bee9-fc2431934a4c",
           "38373aab-460e-41c1-b6b1-aa6e109c63b2",
           "33221e91-4282-4f11-9107-2c8594fa4b2e",
           "a4ebe987-71da-4a4b-ae2b-9b5dc4e0f5be",
@@ -149929,6 +153524,7 @@
       "MQ": {
         "local": [
           "c9b16252-8a1e-4d81-8b54-afb3a6ab1579",
+          "dd03f345-3991-467d-b54d-98412ac951f8",
           "1875d951-a658-4f9c-bc4c-bedde75e46f4",
           "58f94543-3b79-4d91-b04b-982b57f78a21",
           "dbdddb01-1cc4-4f87-85f3-0fb8a21b6a6e",
@@ -150001,6 +153597,7 @@
       "MT": {
         "local": [
           "bfd8acea-d55a-450d-be23-eb45bfa3aec8",
+          "4bbc254a-68ed-49d0-a45c-66bf5e75851a",
           "6c8c813d-afee-494e-89c9-22a1ff0ba906",
           "5b9536a1-0f3e-4297-a2af-29ec6863a99b",
           "bf4fbf82-248f-4be7-b80d-1f8176875f8e",
@@ -150188,6 +153785,7 @@
       "NE": {
         "local": [
           "08044776-65a3-4c6c-a659-9bef8e5f8450",
+          "22ae9cb2-bba2-4b4d-99cf-a9be76978642",
           "be8a9229-7e89-42ce-b379-99704721799f",
           "7fba763d-90d8-4a09-8c22-1a1e369cafe3",
           "e2ae4f2f-99bc-4d23-9a82-d23ae0839a76",
@@ -150305,6 +153903,7 @@
       "NO": {
         "local": [
           "7d2c739a-d8f7-44d6-bf54-de1209e8ca44",
+          "c5dceecd-7ac8-44c1-ab7e-7d32ed506278",
           "abd677c1-87e6-454d-aa8d-bd43281ddeb3",
           "7da1395a-e2bc-41fd-bb20-dff70c6b6ab5",
           "89d94afa-a602-48c7-9c50-b53ee215d4da",
@@ -150360,6 +153959,7 @@
       "NR": {
         "local": [
           "64a37217-ef83-45d7-bfe3-4ae66648d682",
+          "fb4c5970-c68d-4ec1-9a1d-e4b7117f308b",
           "fa0ec6db-7d05-4342-9488-d9c4474b8570",
           "aff114f7-1193-47bf-8325-371190b6fc1e",
           "f4f7e7f9-92ab-4965-8536-2c4767e2c88b",
@@ -150386,6 +153986,7 @@
       "NZ": {
         "local": [
           "2db55df0-803b-4cf7-a5ad-fb06ae1166db",
+          "f84f76fc-63c0-4ac8-af8c-eec4b14ec721",
           "47595bdc-ebf9-48ae-9cc6-3da2faacf622",
           "1d6fae06-66f5-4335-8801-ce8c57e5ab30",
           "71bde506-16e2-4b56-ac53-8232a190ccdf",
@@ -150478,6 +154079,7 @@
       "PE": {
         "local": [
           "894ed4fe-5712-4e12-9008-d952fff47f7e",
+          "82acf81e-755a-40d5-92d0-610bedd433cd",
           "406d9413-c2c2-4680-9024-c3aafbb01144",
           "5ed6cb4c-6e4a-4045-8928-cf2fd491434f",
           "706e135b-be4e-4214-9f54-7c6c95b1a0b0",
@@ -150510,6 +154112,7 @@
       "PF": {
         "local": [
           "262c5d80-b59a-48ce-9018-e6a095545413",
+          "16450b0e-cc5f-4845-8fab-1e315d94a244",
           "dc77480f-2ec8-410a-924c-a8f7ee842ea3",
           "c6ef90f7-75d4-479d-aa8a-46f8099ae3bb",
           "d2e5a61f-f09b-40e1-ae16-4610b3bcc942",
@@ -150531,6 +154134,7 @@
       "PG": {
         "local": [
           "a85fc27b-58a6-4754-9ffc-e8ea2fc530ee",
+          "14502cce-9f3a-4ea0-8d7d-87cc152497ba",
           "3f2f8fab-5d17-4841-b15b-fc0815514507",
           "60d3a51d-75fd-4db4-bd36-a246606941e0",
           "c16a27b1-7e68-44c5-939e-40181838fab0",
@@ -150716,6 +154320,7 @@
       "PY": {
         "local": [
           "623b0b35-f542-4fbc-b141-468d537a9291",
+          "23eb58c4-40ed-4234-8941-3c6d6dfd9181",
           "a9de4613-1224-44ac-b066-ef734e2bec21",
           "e1f83dbd-8674-4578-9c96-74868b1829d8",
           "ec20cc49-658a-45c9-93b4-696db0914af2",
@@ -150864,6 +154469,7 @@
       "RW": {
         "local": [
           "f24fcdfb-ef35-4d52-b66f-d8f92a9bcb88",
+          "1ebc547c-54c3-46c3-ba56-3d8e5f2bd467",
           "7f2851a7-64fa-4206-a73d-fd1b2a1736cc",
           "3cd30090-4181-4d50-b81e-39c5d96fcdfd",
           "858c3ddf-be6d-4690-a1d2-f6a2f0fb9268",
@@ -150954,6 +154560,7 @@
       "SD": {
         "local": [
           "6d9ef126-5f83-453e-ada3-cc36f18f15b2",
+          "079b1d24-5d7d-43a8-b78d-dc5f78ba1545",
           "83d2fb37-3532-46eb-8a50-4385c0f3b6a6",
           "c6826b04-3e52-48a1-b4ca-9ef1a8b26ddd"
         ],
@@ -151033,6 +154640,7 @@
       "SI": {
         "local": [
           "b199215f-917c-4a30-a96e-9a2852adba7d",
+          "a08c738f-cf72-42bf-bc14-c446c289fa32",
           "679298f4-e7f7-4f3f-ab1d-443ef5b93bda",
           "dcd16275-b738-4917-9120-08fccc6f6577",
           "6a1349af-be4a-4920-9f77-c5c694fd6366",
@@ -151064,6 +154672,7 @@
       "SK": {
         "local": [
           "c4a70824-f7e0-4bdd-a066-4320aacd727e",
+          "d4f71358-8718-4aee-b1df-0431c2592161",
           "cb07637f-b09e-496d-babb-1e0a2fb8926a",
           "8a15259d-c92c-415f-b617-41a2e6c8a5d7",
           "43870002-65aa-4c26-8b6e-8745d660ac4d",
@@ -151094,6 +154703,7 @@
       "SL": {
         "local": [
           "e829fcf8-06c7-4900-8a41-e008a6b8717d",
+          "35e68379-15b8-4366-aba7-7438cbd6fef3",
           "7cea7691-d721-44fc-98ca-886fecf8578a",
           "02ecf543-dc40-44b3-b1c8-a2cb5f339540",
           "30c4ee80-fee1-42d0-a5ab-5b44b45b11c1",
@@ -151115,6 +154725,7 @@
       "SM": {
         "local": [
           "89d8dae9-8f71-4021-b781-34892c64ca45",
+          "f6769eed-c4c9-46f0-a9d5-ac9be8c1c7e3",
           "5aa9fc47-aa13-4719-85db-933f3a003874",
           "e478c48d-26f0-4b4a-9ee2-f65da90d8646",
           "fa3bcdb8-48bd-4e99-bf86-e3702b14ff48",
@@ -151142,6 +154753,7 @@
       "SN": {
         "local": [
           "8e733e5b-992f-4759-a467-7e11b6ec1d47",
+          "9ccde784-9955-46fa-ae4d-943d684481e4",
           "357604ab-3977-402e-b9cf-b7dbeb20f368",
           "37db0f02-e5a0-41e0-ab41-e02768c96aa3",
           "a8e74826-fce1-4741-ab7c-d575563475ae",
@@ -151168,6 +154780,7 @@
       "SR": {
         "local": [
           "1d5f84f4-759a-4c41-855d-43549fbcf6c6",
+          "fc7aec56-8539-433e-9a30-4c667bb3b79a",
           "7045e25a-0a71-4c08-86de-94e7d56fd700",
           "058bc85f-7e46-4109-b069-21edd9119c0f",
           "40c36286-af98-4d0c-af0d-d48faec21aae",
@@ -151235,6 +154848,7 @@
       "SZ": {
         "local": [
           "d920f37e-7b6e-427a-8879-48cc9b6f0ffe",
+          "c4bc4a8a-e44c-44ed-a90e-b5a1c4b42074",
           "c66cce01-34ab-4d03-b85c-8b4e0e63e68b",
           "21f4e516-e278-4110-8c89-e9cacfd2ea15",
           "b758ea9b-5b8f-44f0-b6a2-ca471aed34b1",
@@ -151260,6 +154874,7 @@
       "TC": {
         "local": [
           "927cff3e-793f-4fe0-a8e2-55f04b591150",
+          "a23dc1d0-6021-4536-9a41-64dba42ffe1b",
           "92cea04c-a45e-4a11-a18d-193dadc6bde2",
           "bab6210b-191a-46a1-bc3a-8e690847d0e4",
           "06b10d59-49ec-4046-ba2e-016731e5715d",
@@ -151431,6 +155046,7 @@
       "TO": {
         "local": [
           "7aa4930d-929f-43d4-8ef2-2dac4ec69165",
+          "3277f2dc-aff2-4d26-ad40-4c351aa999f9",
           "3551ffce-6138-4f48-bbbe-609f617e81e6",
           "ff771488-13d0-4b6c-ab4e-58fbe75ae9b9",
           "27642d8f-c621-49a0-911e-0bcdb64be16b",
@@ -151491,6 +155107,7 @@
       "TT": {
         "local": [
           "2a7995db-cd06-4ec3-9d3c-f2446093cc14",
+          "094f3c30-0183-49b8-a780-beb8e719515d",
           "0c4a8a5a-04e8-402d-8139-9b446d307969",
           "eca86b6c-23b5-4ae4-aafa-c821c8878bb0",
           "6bba7835-eb43-433f-975a-73f2ab7da81f",
@@ -151570,6 +155187,7 @@
       "UG": {
         "local": [
           "58f0d423-4470-4669-b211-92b2099e2c6a",
+          "70168fd9-64e5-495c-8571-e3e9be52c69f",
           "44f5e129-0a02-4e18-b516-e5aac31c0c89",
           "391ceb46-97b1-4404-83c4-a377ea4b06db",
           "1c61edf7-21b4-49de-9612-7f1be23b04b3",
@@ -151634,6 +155252,7 @@
       "UY": {
         "local": [
           "721f2c23-dc46-4733-bebf-2f1f01a3d0e6",
+          "0e7a634f-12ec-43e3-9a8d-e2644fff6d28",
           "9c5d595c-2358-4c3b-a1bb-63723a3279be",
           "db0e547d-6332-4024-8542-f7b075ddf038",
           "777c3b3a-64e1-46e7-a584-7ce7c8817010",
@@ -151694,6 +155313,7 @@
       "VA": {
         "local": [
           "9f403e35-667b-4d8e-aeb1-704dac8e8381",
+          "7946cf3b-93dd-4f56-959f-3d6890befc29",
           "848013ca-66c6-4723-93c2-5debc07447c5",
           "6b105552-a37e-4b8c-b295-56597871face",
           "daad4192-1272-43af-8276-62d564051027",
@@ -151771,6 +155391,7 @@
       "VG": {
         "local": [
           "08dd68a3-8741-4b92-9f83-cf5112e01621",
+          "fddfb77d-bce3-43e7-a116-a81024107207",
           "0b55743c-ccc3-457f-b17e-131961be5295",
           "66a21c40-eefe-4b9c-bb8d-60662e478dae",
           "af958c59-b6bb-4731-a2ca-a3728c4fff31",
@@ -151848,6 +155469,7 @@
       "VU": {
         "local": [
           "d9d919ce-4af2-424d-a141-ef7a3362e75b",
+          "cc6cae5e-937f-40f7-88a1-4ba38ce0f987",
           "33d3686e-380f-47fa-8288-25337b66bede",
           "6f469a73-84ea-49f5-ac9e-85123b3aa9cb",
           "d0bb14a9-6f83-4e6e-bd81-3bf307a30bc2",
@@ -151901,7 +155523,7 @@
       "XK": {
         "local": [
           "972c8413-ef92-47d8-83cf-0a974f2ba510",
-          "de4d740f-2fbe-4fce-8755-9c63d4462173",
+          "78dab6b4-ccce-4b36-a709-1146c3701f4c",
           "f93c8f7e-1536-43d1-a755-5a6bd56dde91",
           "cea3cd0b-105b-4a00-8d2c-aab4915292c1",
           "e714841e-6566-4cb3-a499-850bd143d8c0",
@@ -151925,6 +155547,7 @@
       "YT": {
         "local": [
           "20d85a04-e1d3-49a4-91bd-58c71381f8f2",
+          "c305ed41-c578-4c7c-b254-4e5d8d7984ab",
           "135adc73-0153-4665-808b-6b746f73bc7f",
           "87b07302-d594-4ec8-bc04-3b8b891954a7",
           "c77869f7-c339-48f4-b145-4dd210a835a4",
@@ -151947,6 +155570,7 @@
       "ZA": {
         "local": [
           "a99deaa9-f76b-49e4-bb89-0a3da2325a01",
+          "6148cb92-40ea-4232-a36f-e7433bf6db6f",
           "71fe6ede-5053-4fd1-bcdc-0023533bfd58",
           "70fa0fff-f707-45aa-8f92-28b609fd8710",
           "f2e636c9-782c-441c-9126-68f0936d1185",
@@ -151972,6 +155596,7 @@
       "ZM": {
         "local": [
           "7f11f502-62d2-4a06-accd-d03f0b3927da",
+          "a24ba7de-83c9-4b39-aca9-d269e644847b",
           "823c954b-76c6-4e11-a1b5-629932495df2",
           "b17d87d7-1e65-4b18-86f6-dabd157c8e8b",
           "aacc6bc4-ed2c-47bd-9d63-e8bee823f627",
@@ -152000,6 +155625,7 @@
       "ZW": {
         "local": [
           "9bf1db2f-4fc5-4cee-b357-1b2a81738514",
+          "b85ae023-26fa-4940-8137-84cbdc673ef6",
           "f47c70ff-3573-4e2f-bc5b-7af1cca8fb33",
           "47d2c1bf-cbfd-444e-af8f-5ae8b588b947",
           "acea3a63-e321-4498-9f16-7b92e51a28d7",
