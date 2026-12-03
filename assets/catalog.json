@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T15:01:42.085Z",
+  "generated_at": "2026-12-03T11:41:32.586Z",
   "source": "production-public-api",
-  "package_count": 2539,
+  "package_count": 2538,
   "packages": [
     {
       "package_id": "000e202d-5c3d-438c-8761-ba20502b8b7a",
@@ -48546,38 +48546,6 @@
       "ip_export": [
         "US"
       ],
-      "plan_type": "FIXED_VOLUME",
-      "daily_gb": null,
-      "daily_term_mode": null,
-      "daily_throttle_label": null,
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": []
-    },
-    {
-      "package_id": "547ac082-cbfb-4f01-8f88-2c273a5c0af8",
-      "name": "Dubai 100 GB",
-      "country_code": "AE",
-      "region": "AE",
-      "coverage_country_codes": [
-        "AE"
-      ],
-      "coverage_flags": "🇦🇪",
-      "data_gb": 100,
-      "validity_days": 30,
-      "price": 16950,
-      "networks": [],
-      "network_technologies": [
-        "4G",
-        "5G"
-      ],
-      "speed": "",
-      "speed_note": "Full data speeds - no daily limits, no throttling",
-      "fup_policy": "",
-      "hotspot_supported": true,
-      "activation_policy": "first_data_usage",
-      "topup_available": true,
-      "ip_export": [],
       "plan_type": "FIXED_VOLUME",
       "daily_gb": null,
       "daily_term_mode": null,
@@ -151045,8 +151013,7 @@
           "f3f9f094-a8e7-4f36-819a-539aa6f8405c",
           "b3462c75-74df-4ea9-8307-21724ddbd96f",
           "02e8e6e3-8b47-445d-bf67-ba7e9f8a8ca4",
-          "cfaa4dd8-4fc4-4560-b349-5bbcb2f46a59",
-          "547ac082-cbfb-4f01-8f88-2c273a5c0af8"
+          "cfaa4dd8-4fc4-4560-b349-5bbcb2f46a59"
         ],
         "regional": [
           "e0fa7b09-b6e1-47ae-baba-2faccb51fd2b",
