@@ -343,10 +343,14 @@ test('on that catalogue the old Tanzania claim is a CATALOGUE problem (left out 
   assert.deepEqual(p.filter((x) => x.kind === 'authoring'), []);
 });
 
-test('the rewritten Tanzania profile holds on the catalogue that moved 1 GB / 7 days to tiGO', () => {
+// 2026-12-04: the 09:00 catalogue moved «Tanzania 20GB 30Days» from Airtel to tiGO as well, so the
+// «g3-line-airtel» claim fell on the last card it stood on. The page was rewritten to name no operator
+// (the lines are told apart by the «Активация» row) and the claim went with it. Pinned: no operator
+// claim, no operator named, the old sentence stays out — and the corpus check is clean on the frozen catalogue.
+test('the rewritten Tanzania profile names no operator and holds on the catalogue that moved 1 GB / 7 days to tiGO', () => {
   const profile = JSON.parse(readFileSync(join(ROOT, 'seo/content-profiles/tanzania.json'), 'utf8'));
-  const c = profile.network_claims.find((x) => x.id === 'g3-line-airtel');
-  assert.deepEqual(c.basis.map((b) => [b.attrs.data_gb, b.attrs.validity_days]), [[20, 30]]);
-  assert.ok(!c.anchors[0].text.includes(TZ_OLD.slice(-40)), 'старая формулировка вернулась');
+  assert.equal(profile.network_claims, undefined, 'an operator claim came back — check it on today\'s catalogue first');
+  assert.ok(!JSON.stringify(profile).includes(TZ_OLD.slice(-40)), 'старая формулировка вернулась');
+  assert.ok(!/Airtel|tiGO/.test(JSON.stringify([profile.title, profile.description, profile.h1, profile.lead, profile.intro, profile.why, profile.faq])), 'the page names an operator again');
   assert.deepEqual(checkNetworkClaims(profile, 'tanzania', { doc: TZ_FIX, lexicon: operatorLexicon(TZ_FIX.packages) }), []);
 });
