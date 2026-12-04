@@ -153,6 +153,9 @@ test('no rendered field of a pilot profile states a rouble amount — every pric
 const own = (iso) => PACKAGES.filter((p) => Number(p.price) > 0 && coverageCodes(p).join() === iso);
 const vol = (iso) => own(iso).filter((p) => !isDaily(p));
 const at = (iso, gb, days) => vol(iso).filter((p) => Number(p.data_gb) === gb && Number(p.validity_days) === days);
+// The «Активация» value exactly as the card prints it — the storefront's one copy of the mapper.
+const MAPPERS = readFileSync(join(ROOT, 'assets/country-tariffs.js'), 'utf8').match(/\/\* --- TARIFF DISPLAY MAPPERS[\s\S]*?END TARIFF DISPLAY MAPPERS -+ \*\//)[0];
+const { tariffActivationLabel: activation } = new Function(`${MAPPERS}\nreturn { tariffActivationLabel };`)();
 const cheapest = (rows) => Math.min(...rows.map(purchasablePrice));
 const ladder = (iso) => {
   const by = new Map();
@@ -187,16 +190,15 @@ test('egypt: the ladder from 1 to 25 GB, the dense 7–10–12 GB steps and the 
   const max = steps.reduce((a, b) => (b.d > a.d ? b : a));
   assert.deepEqual([max.from, max.to], [12, 20], '12 → 20 GB is the longest step by money');
   assert.ok(steps.find((x) => x.from === 20).d < max.d / 2, '20 → 25 GB is a small extra');
-  // Until 2026-10-25 the card said «У местных тарифов на 3 и 5 ГБ в карточке перечислены операторы и стоит пометка 3G/4G/5G,
-  // у ступеней от 7 ГБ и выше этих строк нет» (and before that compared two 5 GB / 30 days cards). The new 3 GB / 30 days card
-  // has neither row, so the card now says «У части местных тарифов … перечислены операторы и стоит пометка 3G/4G/5G, у других
-  // этих строк нет — даже на одном объёме: у 3 ГБ на 15 дней они есть, у 3 ГБ на 30 дней нет».
-  const full = (p) => (p.networks || []).length > 0 && /3G\/4G\/5G/.test(p.speed || '');
-  const bare = (p) => !(p.networks || []).length && !/5G/.test(p.speed || '');
-  assert.ok(vol('EG').every((p) => full(p) || bare(p)), 'every local card either lists both rows or neither');
-  assert.ok(vol('EG').some(full) && vol('EG').some(bare), '«у части … у других этих строк нет»');
-  assert.ok(at('EG', 3, 15).length && at('EG', 3, 15).every(full), '3 GB / 15 days lists operators and 3G/4G/5G');
-  assert.ok(at('EG', 3, 30).length && at('EG', 3, 30).every(bare), '3 GB / 30 days lists neither');
+  // Until 2026-12-04 why[1] said «У части местных тарифов в карточке перечислены операторы и стоит пометка 3G/4G/5G, у других
+  // этих строк нет — даже на одном объёме: у 3 ГБ на 15 дней они есть, у 3 ГБ на 30 дней нет». The 09:00 catalogue of 2026-12-04
+  // rewrote the provider's network field (3G/4G/5G → 5G) and the premise fell; the row of the other cards was never empty either
+  // (they print «Сеть» from network_technologies). The paragraph now tells the two 3 GB cards apart by the «Активация» row, the
+  // value the card prints (the real mapper below), on the same cards.
+  assert.ok(at('EG', 3, 15).length && at('EG', 3, 15).every((p) => activation(p) === 'с первого подключения к сети'),
+    '«у 3 ГБ на 15 дней в строке «Активация» стоит «с первого подключения к сети»»');
+  assert.ok(at('EG', 3, 30).length && at('EG', 3, 30).every((p) => activation(p) === 'с первого использования интернета'),
+    '«у 3 ГБ на 30 дней — «с первого использования интернета»»');
 });
 
 test('georgia: the daily pair — 3 GB/day not cheaper, cheaper per gigabyte at every term; the 3 GB twins', () => {

@@ -1,4 +1,4 @@
-// Japan's intro[0] says what the «Сеть» row of the cards shows. It used to
+// Japan's intro[0] says what the «Сеть» row of the cards shows (since 2026-12-04 without naming a generation). It used to
 // say «у части 3G/4G, у части 3G/4G/5G» about JAPANESE tariffs — but no card
 // covering only Japan prints 3G/4G: that value sits on a few multi-country
 // daily packages. The §28 class again — a real value attributed to the wrong
@@ -20,7 +20,7 @@ const BLOCK_RE = /\/\* --- TARIFF DISPLAY MAPPERS[\s\S]*?END TARIFF DISPLAY MAPP
 const { tariffNetworkLabel } = new Function(
   `${readFileSync(join(ROOT, 'assets/country-tariffs.js'), 'utf8').match(BLOCK_RE)[0]}\nreturn { tariffNetworkLabel };`)();
 
-const SENTENCE = 'В строке «Сеть» карточки указаны поддерживаемые поколения: у всех тарифов только для Японии в ней есть 4G, у большинства — ещё и 5G.';
+const SENTENCE = 'В строке «Сеть» карточки указаны поколения связи, которые поставщик заявил для тарифа, — сверьте их с тем, что поддерживает ваш телефон.';
 
 // The cards the Japan page shows — the published layout (seo/catalogue-facts.mjs shownBlocks).
 const catalogue = loadCatalogueDoc();
@@ -43,16 +43,19 @@ test('Japan intro[0] carries the sentence this test checks — and not the old m
   assert.ok(!/у части 3G\/4G, у части 3G\/4G\/5G/.test(JSON.stringify(p) + html));
 });
 
-test('«у всех тарифов только для Японии в ней есть 4G» — every Japan-only card prints 4G', () => {
-  const jp = shown.filter(onlyJapan);
-  assert.ok(jp.length > 0);
-  assert.deepEqual(jp.filter((p) => !parts(p).includes('4G')).map((p) => `${p.name}: «${label(p)}»`), []);
+// 2026-12-04: the 09:00 catalogue rewrote the provider's network field — every Japan-only card went from
+// «3G/4G/5G» to «5G» or «4G/5G» — and «у всех тарифов только для Японии в ней есть 4G» became false overnight.
+// The sentence no longer names a generation (the provider's labels move; the card prints the live one). What it
+// still claims is that the row is there: pinned on every card the Japan page shows, and the sentence may not name
+// a generation again.
+test('«В строке «Сеть» карточки указаны поколения связи» — every card the Japan page shows prints the row', () => {
+  assert.deepEqual(shown.filter((p) => parts(p).length === 0).map((p) => p.name), []);
 });
 
-test('«у большинства — ещё и 5G» — more than half of the Japan-only cards print 5G', () => {
-  const jp = shown.filter(onlyJapan);
-  const with5g = jp.filter((p) => parts(p).includes('5G')).length;
-  assert.ok(with5g * 2 > jp.length, `${with5g} of ${jp.length}`);
+test('the Japan sentence names no generation — the provider moves them', () => {
+  assert.equal(/\b[2-5]G\b/.test(SENTENCE), false);
+  const p = JSON.parse(readFileSync(join(ROOT, 'seo/content-profiles/japan.json'), 'utf8'));
+  assert.equal(/\b[2-5]G\b/.test(p.intro[0]), false);
 });
 
 // 2026-10-25 (590 new plans): the clause «а вариант 3G/4G без 5G встречается только у посуточных пакетов на несколько
