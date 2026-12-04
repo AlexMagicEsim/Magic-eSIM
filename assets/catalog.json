@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T09:04:51.715Z",
+  "generated_at": "2026-12-04T12:00:54.443Z",
   "source": "production-public-api",
   "package_count": 2539,
   "packages": [
@@ -8033,6 +8033,81 @@
       "daily_throttle_continues": false,
       "daily_reset_confirmed": false,
       "sellable_days": []
+    },
+    {
+      "package_id": "0b6ac243-1931-4f47-8719-bee71da445a1",
+      "name": "United States 2GB/Day",
+      "country_code": "US",
+      "region": "US",
+      "coverage_country_codes": [
+        "US"
+      ],
+      "coverage_flags": "🇺🇸",
+      "data_gb": 0,
+      "validity_days": null,
+      "price": 300,
+      "networks": [
+        {
+          "operator": "Verizon",
+          "type": "5G"
+        },
+        {
+          "operator": "AT&T",
+          "type": "5G"
+        }
+      ],
+      "network_technologies": [
+        "5G"
+      ],
+      "speed": "5G",
+      "speed_note": "",
+      "fup_policy": "512 Kbps",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "US"
+      ],
+      "plan_type": "DAILY",
+      "daily_gb": 2,
+      "daily_term_mode": "PER_DAY",
+      "daily_throttle_label": "512 Kbps",
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": [
+        3,
+        5,
+        7,
+        10,
+        15,
+        30
+      ],
+      "term_prices": [
+        {
+          "days": 3,
+          "price": 750
+        },
+        {
+          "days": 5,
+          "price": 1100
+        },
+        {
+          "days": 7,
+          "price": 1550
+        },
+        {
+          "days": 10,
+          "price": 2100
+        },
+        {
+          "days": 15,
+          "price": 2800
+        },
+        {
+          "days": 30,
+          "price": 5100
+        }
+      ]
     },
     {
       "package_id": "0b7a8953-2b7b-4944-bd78-9ad39898b404",
@@ -23140,77 +23215,6 @@
       "daily_throttle_continues": false,
       "daily_reset_confirmed": false,
       "sellable_days": []
-    },
-    {
-      "package_id": "2524bd31-d69c-4e33-8f03-d25dfc90fd70",
-      "name": "Australia 3GB/Day FUP1Mbps",
-      "country_code": "AU",
-      "region": "AU",
-      "coverage_country_codes": [
-        "AU"
-      ],
-      "coverage_flags": "🇦🇺",
-      "data_gb": 0,
-      "validity_days": null,
-      "price": 550,
-      "networks": [
-        {
-          "operator": "Optus",
-          "type": "5G"
-        }
-      ],
-      "network_technologies": [
-        "5G"
-      ],
-      "speed": "5G",
-      "speed_note": "",
-      "fup_policy": "1 Mbps",
-      "hotspot_supported": null,
-      "activation_policy": "unknown",
-      "topup_available": true,
-      "ip_export": [
-        "SG"
-      ],
-      "plan_type": "DAILY",
-      "daily_gb": 3,
-      "daily_term_mode": "PER_DAY",
-      "daily_throttle_label": "1 Mbps",
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": [
-        3,
-        5,
-        7,
-        10,
-        15,
-        30
-      ],
-      "term_prices": [
-        {
-          "days": 3,
-          "price": 1400
-        },
-        {
-          "days": 5,
-          "price": 2200
-        },
-        {
-          "days": 7,
-          "price": 2700
-        },
-        {
-          "days": 10,
-          "price": 3750
-        },
-        {
-          "days": 15,
-          "price": 5600
-        },
-        {
-          "days": 30,
-          "price": 10300
-        }
-      ]
     },
     {
       "package_id": "252e2fc7-d887-43cf-9bba-d47f463d5d0b",
@@ -87649,81 +87653,6 @@
       "sellable_days": []
     },
     {
-      "package_id": "9a0083b1-12d5-4ca4-b686-235e43748fca",
-      "name": "United States 500MB/Day (USIP)",
-      "country_code": "US",
-      "region": "US",
-      "coverage_country_codes": [
-        "US"
-      ],
-      "coverage_flags": "🇺🇸",
-      "data_gb": 0,
-      "validity_days": null,
-      "price": 150,
-      "networks": [
-        {
-          "operator": "Verizon",
-          "type": "5G"
-        },
-        {
-          "operator": "AT&T",
-          "type": "5G"
-        }
-      ],
-      "network_technologies": [
-        "5G"
-      ],
-      "speed": "5G",
-      "speed_note": "",
-      "fup_policy": "512 Kbps",
-      "hotspot_supported": null,
-      "activation_policy": "unknown",
-      "topup_available": false,
-      "ip_export": [
-        "US"
-      ],
-      "plan_type": "DAILY",
-      "daily_gb": 0.49,
-      "daily_term_mode": "PER_DAY",
-      "daily_throttle_label": "512 Kbps",
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": [
-        3,
-        5,
-        7,
-        10,
-        15,
-        30
-      ],
-      "term_prices": [
-        {
-          "days": 3,
-          "price": 300
-        },
-        {
-          "days": 5,
-          "price": 500
-        },
-        {
-          "days": 7,
-          "price": 700
-        },
-        {
-          "days": 10,
-          "price": 950
-        },
-        {
-          "days": 15,
-          "price": 1250
-        },
-        {
-          "days": 30,
-          "price": 2300
-        }
-      ]
-    },
-    {
       "package_id": "9a0974e3-c04b-4a64-aedb-0f8b7c562821",
       "name": "Ghana 1GB 7Days",
       "country_code": "GH",
@@ -98744,6 +98673,77 @@
       "sellable_days": []
     },
     {
+      "package_id": "ad427a59-1613-49a2-a220-03cdd266fa56",
+      "name": "Australia 3GB/Day FUP1Mbps(nonhkip)",
+      "country_code": "AU",
+      "region": "AU",
+      "coverage_country_codes": [
+        "AU"
+      ],
+      "coverage_flags": "🇦🇺",
+      "data_gb": 0,
+      "validity_days": null,
+      "price": 550,
+      "networks": [
+        {
+          "operator": "Optus",
+          "type": "5G"
+        }
+      ],
+      "network_technologies": [
+        "5G"
+      ],
+      "speed": "5G",
+      "speed_note": "",
+      "fup_policy": "1 Mbps",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "SG"
+      ],
+      "plan_type": "DAILY",
+      "daily_gb": 3,
+      "daily_term_mode": "PER_DAY",
+      "daily_throttle_label": "1 Mbps",
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": [
+        3,
+        5,
+        7,
+        10,
+        15,
+        30
+      ],
+      "term_prices": [
+        {
+          "days": 3,
+          "price": 1350
+        },
+        {
+          "days": 5,
+          "price": 2150
+        },
+        {
+          "days": 7,
+          "price": 2700
+        },
+        {
+          "days": 10,
+          "price": 3700
+        },
+        {
+          "days": 15,
+          "price": 5550
+        },
+        {
+          "days": 30,
+          "price": 10150
+        }
+      ]
+    },
+    {
       "package_id": "ada3aec8-eb86-4955-933a-e045a96fba50",
       "name": "Bangladesh 1GB/Day",
       "country_code": "BD",
@@ -103160,6 +103160,81 @@
       "daily_throttle_continues": false,
       "daily_reset_confirmed": false,
       "sellable_days": []
+    },
+    {
+      "package_id": "b47aba03-284f-4dcb-a092-9eeb6a4a819a",
+      "name": "United States 500MB/Day",
+      "country_code": "US",
+      "region": "US",
+      "coverage_country_codes": [
+        "US"
+      ],
+      "coverage_flags": "🇺🇸",
+      "data_gb": 0,
+      "validity_days": null,
+      "price": 100,
+      "networks": [
+        {
+          "operator": "Verizon",
+          "type": "5G"
+        },
+        {
+          "operator": "AT&T",
+          "type": "5G"
+        }
+      ],
+      "network_technologies": [
+        "5G"
+      ],
+      "speed": "5G",
+      "speed_note": "",
+      "fup_policy": "512 Kbps",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": false,
+      "ip_export": [
+        "US"
+      ],
+      "plan_type": "DAILY",
+      "daily_gb": 0.49,
+      "daily_term_mode": "PER_DAY",
+      "daily_throttle_label": "512 Kbps",
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": [
+        3,
+        5,
+        7,
+        10,
+        15,
+        30
+      ],
+      "term_prices": [
+        {
+          "days": 3,
+          "price": 300
+        },
+        {
+          "days": 5,
+          "price": 500
+        },
+        {
+          "days": 7,
+          "price": 650
+        },
+        {
+          "days": 10,
+          "price": 900
+        },
+        {
+          "days": 15,
+          "price": 1200
+        },
+        {
+          "days": 30,
+          "price": 2200
+        }
+      ]
     },
     {
       "package_id": "b4850dbb-1531-4032-9336-ca6647c33611",
@@ -131583,81 +131658,6 @@
       "sellable_days": []
     },
     {
-      "package_id": "e3b4b6f2-06f2-429b-81d5-3a9b3382e4d0",
-      "name": "United States 2GB/Day (USIP)",
-      "country_code": "US",
-      "region": "US",
-      "coverage_country_codes": [
-        "US"
-      ],
-      "coverage_flags": "🇺🇸",
-      "data_gb": 0,
-      "validity_days": null,
-      "price": 300,
-      "networks": [
-        {
-          "operator": "Verizon",
-          "type": "5G"
-        },
-        {
-          "operator": "AT&T",
-          "type": "5G"
-        }
-      ],
-      "network_technologies": [
-        "5G"
-      ],
-      "speed": "5G",
-      "speed_note": "",
-      "fup_policy": "512 Kbps",
-      "hotspot_supported": null,
-      "activation_policy": "unknown",
-      "topup_available": true,
-      "ip_export": [
-        "US"
-      ],
-      "plan_type": "DAILY",
-      "daily_gb": 2,
-      "daily_term_mode": "PER_DAY",
-      "daily_throttle_label": "512 Kbps",
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": [
-        3,
-        5,
-        7,
-        10,
-        15,
-        30
-      ],
-      "term_prices": [
-        {
-          "days": 3,
-          "price": 750
-        },
-        {
-          "days": 5,
-          "price": 1100
-        },
-        {
-          "days": 7,
-          "price": 1550
-        },
-        {
-          "days": 10,
-          "price": 2100
-        },
-        {
-          "days": 15,
-          "price": 2800
-        },
-        {
-          "days": 30,
-          "price": 5100
-        }
-      ]
-    },
-    {
       "package_id": "e432ef01-4234-45ae-b028-55db652f1e90",
       "name": "Haiti 10GB 30Days",
       "country_code": "HT",
@@ -148165,7 +148165,7 @@
           "7ea1a53a-1258-4510-9387-c4ca726b53fb",
           "70de8b37-a64f-4dd3-9155-1d67413b2aaa",
           "cba509b9-8bf7-40a0-993f-64a3fc1b9b59",
-          "2524bd31-d69c-4e33-8f03-d25dfc90fd70",
+          "ad427a59-1613-49a2-a220-03cdd266fa56",
           "7a794c05-f3ec-4514-bc55-db6def8a6199",
           "c8b68e94-025c-4a17-a268-89f471d38743",
           "79475e9d-1bb6-459d-aa7d-920f1b8a8e71",
@@ -153099,10 +153099,10 @@
           "095e8706-2b1a-4780-89bd-c5dba8f3e7e9"
         ],
         "daily": [
-          "9a0083b1-12d5-4ca4-b686-235e43748fca",
+          "b47aba03-284f-4dcb-a092-9eeb6a4a819a",
           "f14be62b-7731-4321-a8b3-d19ca0a43036",
           "bdc59f92-7459-4d83-983b-7741975512a5",
-          "e3b4b6f2-06f2-429b-81d5-3a9b3382e4d0",
+          "0b6ac243-1931-4f47-8719-bee71da445a1",
           "d967be77-e37d-4419-a12e-b19a8a3eac14",
           "bb04e002-dc2e-4cc1-b997-4ef83dd394aa",
           "d0eb0b35-cbd1-4059-8bab-ff5964108168"
