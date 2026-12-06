@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T06:00:35.483Z",
+  "generated_at": "2026-12-06T09:01:26.129Z",
   "source": "production-public-api",
   "package_count": 2535,
   "packages": [
@@ -27286,6 +27286,70 @@
       "activation_policy": "first_data_usage",
       "topup_available": false,
       "ip_export": [],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
+      "package_id": "2e4f5758-1e69-4c80-9b76-fbae8e97ba3f",
+      "name": "South America (6 areas) 30GB 30Days",
+      "country_code": "SA-6",
+      "region": "BR,AR,UY,PE,CL,EC",
+      "coverage_country_codes": [
+        "BR",
+        "AR",
+        "UY",
+        "PE",
+        "CL",
+        "EC"
+      ],
+      "coverage_flags": "🇧🇷 🇦🇷 🇺🇾 🇵🇪 🇨🇱 🇪🇨",
+      "data_gb": 30,
+      "validity_days": 30,
+      "price": 9600,
+      "networks": [
+        {
+          "operator": "Personal",
+          "type": "5G"
+        },
+        {
+          "operator": "TIM",
+          "type": "5G"
+        },
+        {
+          "operator": "WOM",
+          "type": "5G"
+        },
+        {
+          "operator": "Movistar",
+          "type": "4G"
+        },
+        {
+          "operator": "Movistar",
+          "type": "4G"
+        },
+        {
+          "operator": "Movistar",
+          "type": "5G"
+        }
+      ],
+      "network_technologies": [
+        "4G",
+        "5G"
+      ],
+      "speed": "4G/5G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "UK"
+      ],
       "plan_type": "FIXED_VOLUME",
       "daily_gb": null,
       "daily_term_mode": null,
@@ -132700,70 +132764,6 @@
       "sellable_days": []
     },
     {
-      "package_id": "e67e7ced-d0ab-4066-a86e-21d40c6a8501",
-      "name": "South America (6 areas) 3GB 30Days",
-      "country_code": "SA-6",
-      "region": "BR,AR,UY,PE,CL,EC",
-      "coverage_country_codes": [
-        "BR",
-        "AR",
-        "UY",
-        "PE",
-        "CL",
-        "EC"
-      ],
-      "coverage_flags": "🇧🇷 🇦🇷 🇺🇾 🇵🇪 🇨🇱 🇪🇨",
-      "data_gb": 3,
-      "validity_days": 30,
-      "price": 1500,
-      "networks": [
-        {
-          "operator": "Personal",
-          "type": "5G"
-        },
-        {
-          "operator": "TIM",
-          "type": "5G"
-        },
-        {
-          "operator": "WOM",
-          "type": "5G"
-        },
-        {
-          "operator": "Movistar",
-          "type": "4G"
-        },
-        {
-          "operator": "Movistar",
-          "type": "4G"
-        },
-        {
-          "operator": "Movistar",
-          "type": "5G"
-        }
-      ],
-      "network_technologies": [
-        "4G",
-        "5G"
-      ],
-      "speed": "4G/5G",
-      "speed_note": "",
-      "fup_policy": "",
-      "hotspot_supported": null,
-      "activation_policy": "unknown",
-      "topup_available": true,
-      "ip_export": [
-        "UK"
-      ],
-      "plan_type": "FIXED_VOLUME",
-      "daily_gb": null,
-      "daily_term_mode": null,
-      "daily_throttle_label": null,
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": []
-    },
-    {
       "package_id": "e6d44589-75d9-484c-86a7-4cd399f51769",
       "name": "Guinea 2GB 15Days",
       "country_code": "GN",
@@ -147939,9 +147939,9 @@
           "c79e2987-9a1a-4012-9e03-8db5e17efc88",
           "11a60754-5c6c-4bc1-ae08-fdb1830d69a4",
           "0905aa34-f4f1-4a39-b1e1-6632938de8ea",
-          "e67e7ced-d0ab-4066-a86e-21d40c6a8501",
           "51dc6ace-a238-45c3-9bd8-651e7266e2ca",
           "a3eb47d9-12e2-4272-8757-a3cc7dd2228b",
+          "2e4f5758-1e69-4c80-9b76-fbae8e97ba3f",
           "36cda6cd-0eca-4d96-83f8-b2fd886a01cf"
         ],
         "daily": [
@@ -152972,10 +152972,10 @@
           "c79e2987-9a1a-4012-9e03-8db5e17efc88",
           "11a60754-5c6c-4bc1-ae08-fdb1830d69a4",
           "0905aa34-f4f1-4a39-b1e1-6632938de8ea",
-          "e67e7ced-d0ab-4066-a86e-21d40c6a8501",
           "51dc6ace-a238-45c3-9bd8-651e7266e2ca",
           "a3eb47d9-12e2-4272-8757-a3cc7dd2228b",
           "ee649461-09b1-48c0-b8fc-f3cec8546ec8",
+          "2e4f5758-1e69-4c80-9b76-fbae8e97ba3f",
           "36cda6cd-0eca-4d96-83f8-b2fd886a01cf"
         ],
         "daily": [
