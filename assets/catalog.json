@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T06:00:35.527Z",
+  "generated_at": "2026-12-07T09:01:24.290Z",
   "source": "production-public-api",
   "package_count": 2538,
   "packages": [
@@ -87114,7 +87114,7 @@
       "coverage_flags": "🇦🇹 🇧🇪 🇧🇬 🇭🇷 🇨🇾 🇨🇿 🇩🇰 🇪🇪 🇫🇮 🇫🇷 🇩🇪 🇬🇷 🇭🇺 🇮🇸 🇮🇪 🇮🇹 🇱🇻 🇱🇮 🇱🇹 🇱🇺 🇲🇹 🇳🇱 🇳🇴 🇵🇱 🇵🇹 🇷🇴 🇸🇲 🇸🇰 🇸🇮 🇪🇸 🇸🇪 🇨🇭 🇹🇷 🇬🇧 🇻🇦 🇰🇹",
       "data_gb": 5,
       "validity_days": 30,
-      "price": 1100,
+      "price": 1050,
       "networks": [],
       "network_technologies": [
         "4G",
