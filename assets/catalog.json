@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T09:01:24.290Z",
+  "generated_at": "2026-12-07T12:01:26.672Z",
   "source": "production-public-api",
   "package_count": 2538,
   "packages": [
@@ -24593,20 +24593,20 @@
       "networks": [
         {
           "operator": "Sure",
-          "type": "5G"
+          "type": "4G"
         }
       ],
       "network_technologies": [
-        "5G"
+        "4G"
       ],
-      "speed": "5G",
+      "speed": "4G",
       "speed_note": "",
       "fup_policy": "",
       "hotspot_supported": null,
       "activation_policy": "unknown",
       "topup_available": true,
       "ip_export": [
-        "UK"
+        "SG"
       ],
       "plan_type": "FIXED_VOLUME",
       "daily_gb": null,
@@ -26237,20 +26237,20 @@
       "networks": [
         {
           "operator": "Sure",
-          "type": "5G"
+          "type": "4G"
         }
       ],
       "network_technologies": [
-        "5G"
+        "4G"
       ],
-      "speed": "5G",
+      "speed": "4G",
       "speed_note": "",
       "fup_policy": "",
       "hotspot_supported": null,
       "activation_policy": "unknown",
       "topup_available": true,
       "ip_export": [
-        "UK"
+        "SG"
       ],
       "plan_type": "FIXED_VOLUME",
       "daily_gb": null,
@@ -26275,20 +26275,20 @@
       "networks": [
         {
           "operator": "Sure",
-          "type": "5G"
+          "type": "4G"
         }
       ],
       "network_technologies": [
-        "5G"
+        "4G"
       ],
-      "speed": "5G",
+      "speed": "4G",
       "speed_note": "",
       "fup_policy": "",
       "hotspot_supported": null,
       "activation_policy": "unknown",
       "topup_available": true,
       "ip_export": [
-        "UK"
+        "SG"
       ],
       "plan_type": "FIXED_VOLUME",
       "daily_gb": null,
@@ -34596,20 +34596,20 @@
       "networks": [
         {
           "operator": "Sure",
-          "type": "5G"
+          "type": "4G"
         }
       ],
       "network_technologies": [
-        "5G"
+        "4G"
       ],
-      "speed": "5G",
+      "speed": "4G",
       "speed_note": "",
       "fup_policy": "",
       "hotspot_supported": null,
       "activation_policy": "unknown",
       "topup_available": true,
       "ip_export": [
-        "UK"
+        "SG"
       ],
       "plan_type": "FIXED_VOLUME",
       "daily_gb": null,
@@ -58077,7 +58077,7 @@
       "coverage_flags": "🇹🇷 🇰🇹",
       "data_gb": 7,
       "validity_days": 30,
-      "price": 1350,
+      "price": 1300,
       "networks": [],
       "network_technologies": [
         "4G",
@@ -143938,20 +143938,20 @@
       "networks": [
         {
           "operator": "Sure",
-          "type": "5G"
+          "type": "4G"
         }
       ],
       "network_technologies": [
-        "5G"
+        "4G"
       ],
-      "speed": "5G",
+      "speed": "4G",
       "speed_note": "",
       "fup_policy": "",
       "hotspot_supported": null,
       "activation_policy": "unknown",
       "topup_available": true,
       "ip_export": [
-        "UK"
+        "SG"
       ],
       "plan_type": "FIXED_VOLUME",
       "daily_gb": null,
