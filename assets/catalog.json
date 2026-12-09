@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T12:01:26.835Z",
+  "generated_at": "2026-12-09T05:55:46.251Z",
   "source": "production-public-api",
   "package_count": 2537,
   "packages": [
@@ -27943,25 +27943,21 @@
       "price": 700,
       "networks": [
         {
-          "operator": "movistar",
-          "type": "3G"
-        },
-        {
-          "operator": "CLARO CL",
-          "type": "3G"
+          "operator": "WOM",
+          "type": "5G"
         }
       ],
       "network_technologies": [
-        "3G"
+        "5G"
       ],
-      "speed": "3G",
+      "speed": "5G",
       "speed_note": "",
       "fup_policy": "",
       "hotspot_supported": null,
       "activation_policy": "unknown",
       "topup_available": true,
       "ip_export": [
-        "BE"
+        "UK"
       ],
       "plan_type": "FIXED_VOLUME",
       "daily_gb": null,
@@ -35386,25 +35382,21 @@
       "price": 300,
       "networks": [
         {
-          "operator": "movistar",
-          "type": "3G"
-        },
-        {
-          "operator": "CLARO CL",
-          "type": "3G"
+          "operator": "WOM",
+          "type": "5G"
         }
       ],
       "network_technologies": [
-        "3G"
+        "5G"
       ],
-      "speed": "3G",
+      "speed": "5G",
       "speed_note": "",
       "fup_policy": "512 Kbps",
       "hotspot_supported": null,
       "activation_policy": "unknown",
       "topup_available": false,
       "ip_export": [
-        "BE"
+        "UK"
       ],
       "plan_type": "DAILY",
       "daily_gb": 0.49,
@@ -45577,25 +45569,21 @@
       "price": 350,
       "networks": [
         {
-          "operator": "movistar",
-          "type": "3G"
-        },
-        {
-          "operator": "CLARO CL",
-          "type": "3G"
+          "operator": "WOM",
+          "type": "5G"
         }
       ],
       "network_technologies": [
-        "3G"
+        "5G"
       ],
-      "speed": "3G",
+      "speed": "5G",
       "speed_note": "",
       "fup_policy": "512 Kbps",
       "hotspot_supported": null,
       "activation_policy": "unknown",
       "topup_available": true,
       "ip_export": [
-        "BE"
+        "UK"
       ],
       "plan_type": "DAILY",
       "daily_gb": 1,
@@ -89171,25 +89159,21 @@
       "price": 1450,
       "networks": [
         {
-          "operator": "movistar",
-          "type": "3G"
-        },
-        {
-          "operator": "CLARO CL",
-          "type": "3G"
+          "operator": "WOM",
+          "type": "5G"
         }
       ],
       "network_technologies": [
-        "3G"
+        "5G"
       ],
-      "speed": "3G",
+      "speed": "5G",
       "speed_note": "",
       "fup_policy": "",
       "hotspot_supported": null,
       "activation_policy": "unknown",
       "topup_available": true,
       "ip_export": [
-        "BE"
+        "UK"
       ],
       "plan_type": "FIXED_VOLUME",
       "daily_gb": null,
@@ -104411,25 +104395,21 @@
       "price": 950,
       "networks": [
         {
-          "operator": "movistar",
-          "type": "3G"
-        },
-        {
-          "operator": "CLARO CL",
-          "type": "3G"
+          "operator": "WOM",
+          "type": "5G"
         }
       ],
       "network_technologies": [
-        "3G"
+        "5G"
       ],
-      "speed": "3G",
+      "speed": "5G",
       "speed_note": "",
       "fup_policy": "",
       "hotspot_supported": null,
       "activation_policy": "unknown",
       "topup_available": true,
       "ip_export": [
-        "BE"
+        "UK"
       ],
       "plan_type": "FIXED_VOLUME",
       "daily_gb": null,
@@ -105685,25 +105665,21 @@
       "price": 2000,
       "networks": [
         {
-          "operator": "movistar",
-          "type": "3G"
-        },
-        {
-          "operator": "CLARO CL",
-          "type": "3G"
+          "operator": "WOM",
+          "type": "5G"
         }
       ],
       "network_technologies": [
-        "3G"
+        "5G"
       ],
-      "speed": "3G",
+      "speed": "5G",
       "speed_note": "",
       "fup_policy": "384 Kbps",
       "hotspot_supported": null,
       "activation_policy": "unknown",
       "topup_available": true,
       "ip_export": [
-        "BE"
+        "UK"
       ],
       "plan_type": "DAILY",
       "daily_gb": 10,
@@ -110726,25 +110702,21 @@
       "price": 4200,
       "networks": [
         {
-          "operator": "movistar",
-          "type": "3G"
-        },
-        {
-          "operator": "CLARO CL",
-          "type": "3G"
+          "operator": "WOM",
+          "type": "5G"
         }
       ],
       "network_technologies": [
-        "3G"
+        "5G"
       ],
-      "speed": "3G",
+      "speed": "5G",
       "speed_note": "",
       "fup_policy": "",
       "hotspot_supported": null,
       "activation_policy": "unknown",
       "topup_available": true,
       "ip_export": [
-        "BE"
+        "UK"
       ],
       "plan_type": "FIXED_VOLUME",
       "daily_gb": null,
@@ -120914,25 +120886,21 @@
       "price": 2600,
       "networks": [
         {
-          "operator": "movistar",
-          "type": "3G"
-        },
-        {
-          "operator": "CLARO CL",
-          "type": "3G"
+          "operator": "WOM",
+          "type": "5G"
         }
       ],
       "network_technologies": [
-        "3G"
+        "5G"
       ],
-      "speed": "3G",
+      "speed": "5G",
       "speed_note": "",
       "fup_policy": "",
       "hotspot_supported": null,
       "activation_policy": "unknown",
       "topup_available": true,
       "ip_export": [
-        "BE"
+        "UK"
       ],
       "plan_type": "FIXED_VOLUME",
       "daily_gb": null,
@@ -124880,25 +124848,21 @@
       "price": 600,
       "networks": [
         {
-          "operator": "movistar",
-          "type": "3G"
-        },
-        {
-          "operator": "CLARO CL",
-          "type": "3G"
+          "operator": "WOM",
+          "type": "5G"
         }
       ],
       "network_technologies": [
-        "3G"
+        "5G"
       ],
-      "speed": "3G",
+      "speed": "5G",
       "speed_note": "",
       "fup_policy": "512 Kbps",
       "hotspot_supported": null,
       "activation_policy": "unknown",
       "topup_available": true,
       "ip_export": [
-        "BE"
+        "UK"
       ],
       "plan_type": "DAILY",
       "daily_gb": 2,
@@ -130263,25 +130227,21 @@
       "price": 1100,
       "networks": [
         {
-          "operator": "movistar",
-          "type": "3G"
-        },
-        {
-          "operator": "CLARO CL",
-          "type": "3G"
+          "operator": "WOM",
+          "type": "5G"
         }
       ],
       "network_technologies": [
-        "3G"
+        "5G"
       ],
-      "speed": "3G",
+      "speed": "5G",
       "speed_note": "",
       "fup_policy": "1 Mbps",
       "hotspot_supported": null,
       "activation_policy": "unknown",
       "topup_available": true,
       "ip_export": [
-        "BE"
+        "UK"
       ],
       "plan_type": "DAILY",
       "daily_gb": 3,
@@ -130892,25 +130852,21 @@
       "price": 1050,
       "networks": [
         {
-          "operator": "movistar",
-          "type": "3G"
-        },
-        {
-          "operator": "CLARO CL",
-          "type": "3G"
+          "operator": "WOM",
+          "type": "5G"
         }
       ],
       "network_technologies": [
-        "3G"
+        "5G"
       ],
-      "speed": "3G",
+      "speed": "5G",
       "speed_note": "",
       "fup_policy": "",
       "hotspot_supported": null,
       "activation_policy": "unknown",
       "topup_available": true,
       "ip_export": [
-        "BE"
+        "UK"
       ],
       "plan_type": "FIXED_VOLUME",
       "daily_gb": null,
@@ -133331,25 +133287,21 @@
       "price": 400,
       "networks": [
         {
-          "operator": "movistar",
-          "type": "3G"
-        },
-        {
-          "operator": "CLARO CL",
-          "type": "3G"
+          "operator": "WOM",
+          "type": "5G"
         }
       ],
       "network_technologies": [
-        "3G"
+        "5G"
       ],
-      "speed": "3G",
+      "speed": "5G",
       "speed_note": "",
       "fup_policy": "",
       "hotspot_supported": null,
       "activation_policy": "unknown",
       "topup_available": true,
       "ip_export": [
-        "BE"
+        "UK"
       ],
       "plan_type": "FIXED_VOLUME",
       "daily_gb": null,
