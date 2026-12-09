@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T05:55:46.251Z",
+  "generated_at": "2026-12-09T09:00:30.761Z",
   "source": "production-public-api",
   "package_count": 2537,
   "packages": [
@@ -8772,19 +8772,14 @@
       "price": 450,
       "networks": [
         {
-          "operator": "EE",
-          "type": "5G"
-        },
-        {
           "operator": "3",
           "type": "4G"
         }
       ],
       "network_technologies": [
-        "4G",
-        "5G"
+        "4G"
       ],
-      "speed": "4G/5G",
+      "speed": "4G",
       "speed_note": "",
       "fup_policy": "512 Kbps",
       "hotspot_supported": null,
@@ -14633,19 +14628,14 @@
       "price": 150,
       "networks": [
         {
-          "operator": "EE",
-          "type": "5G"
-        },
-        {
           "operator": "3",
           "type": "4G"
         }
       ],
       "network_technologies": [
-        "4G",
-        "5G"
+        "4G"
       ],
-      "speed": "4G/5G",
+      "speed": "4G",
       "speed_note": "",
       "fup_policy": "512 Kbps",
       "hotspot_supported": null,
@@ -16657,19 +16647,14 @@
       "price": 3000,
       "networks": [
         {
-          "operator": "EE",
-          "type": "5G"
-        },
-        {
           "operator": "3",
           "type": "4G"
         }
       ],
       "network_technologies": [
-        "4G",
-        "5G"
+        "4G"
       ],
-      "speed": "4G/5G",
+      "speed": "4G",
       "speed_note": "",
       "fup_policy": "",
       "hotspot_supported": null,
@@ -17967,19 +17952,14 @@
       "price": 100,
       "networks": [
         {
-          "operator": "EE",
-          "type": "5G"
-        },
-        {
           "operator": "3",
           "type": "4G"
         }
       ],
       "network_technologies": [
-        "4G",
-        "5G"
+        "4G"
       ],
-      "speed": "4G/5G",
+      "speed": "4G",
       "speed_note": "",
       "fup_policy": "512 Kbps",
       "hotspot_supported": null,
@@ -19212,19 +19192,14 @@
       "price": 550,
       "networks": [
         {
-          "operator": "EE",
-          "type": "5G"
-        },
-        {
           "operator": "3",
           "type": "4G"
         }
       ],
       "network_technologies": [
-        "4G",
-        "5G"
+        "4G"
       ],
-      "speed": "4G/5G",
+      "speed": "4G",
       "speed_note": "",
       "fup_policy": "",
       "hotspot_supported": null,
@@ -32333,19 +32308,14 @@
       "price": 1500,
       "networks": [
         {
-          "operator": "EE",
-          "type": "5G"
-        },
-        {
           "operator": "3",
           "type": "4G"
         }
       ],
       "network_technologies": [
-        "4G",
-        "5G"
+        "4G"
       ],
-      "speed": "4G/5G",
+      "speed": "4G",
       "speed_note": "",
       "fup_policy": "",
       "hotspot_supported": null,
@@ -34027,10 +33997,6 @@
         {
           "operator": "lifecell",
           "type": "4G"
-        },
-        {
-          "operator": "EE",
-          "type": "5G"
         },
         {
           "operator": "3",
@@ -57516,19 +57482,14 @@
       "price": 250,
       "networks": [
         {
-          "operator": "EE",
-          "type": "5G"
-        },
-        {
           "operator": "3",
           "type": "4G"
         }
       ],
       "network_technologies": [
-        "4G",
-        "5G"
+        "4G"
       ],
-      "speed": "4G/5G",
+      "speed": "4G",
       "speed_note": "",
       "fup_policy": "500 Kbps",
       "hotspot_supported": null,
@@ -58420,10 +58381,6 @@
         {
           "operator": "lifecell",
           "type": "4G"
-        },
-        {
-          "operator": "EE",
-          "type": "5G"
         },
         {
           "operator": "3",
@@ -59799,19 +59756,14 @@
       "price": 250,
       "networks": [
         {
-          "operator": "EE",
-          "type": "5G"
-        },
-        {
           "operator": "3",
           "type": "4G"
         }
       ],
       "network_technologies": [
-        "4G",
-        "5G"
+        "4G"
       ],
-      "speed": "4G/5G",
+      "speed": "4G",
       "speed_note": "",
       "fup_policy": "",
       "hotspot_supported": null,
@@ -75981,10 +75933,6 @@
           "type": "4G"
         },
         {
-          "operator": "EE",
-          "type": "5G"
-        },
-        {
           "operator": "3",
           "type": "4G"
         },
@@ -83660,19 +83608,14 @@
       "price": 950,
       "networks": [
         {
-          "operator": "EE",
-          "type": "5G"
-        },
-        {
           "operator": "3",
           "type": "4G"
         }
       ],
       "network_technologies": [
-        "4G",
-        "5G"
+        "4G"
       ],
-      "speed": "4G/5G",
+      "speed": "4G",
       "speed_note": "",
       "fup_policy": "",
       "hotspot_supported": null,
@@ -100342,19 +100285,14 @@
       "price": 4350,
       "networks": [
         {
-          "operator": "EE",
-          "type": "5G"
-        },
-        {
           "operator": "3",
           "type": "4G"
         }
       ],
       "network_technologies": [
-        "4G",
-        "5G"
+        "4G"
       ],
-      "speed": "4G/5G",
+      "speed": "4G",
       "speed_note": "",
       "fup_policy": "",
       "hotspot_supported": null,
@@ -111190,19 +111128,14 @@
       "price": 350,
       "networks": [
         {
-          "operator": "EE",
-          "type": "5G"
-        },
-        {
           "operator": "3",
           "type": "4G"
         }
       ],
       "network_technologies": [
-        "4G",
-        "5G"
+        "4G"
       ],
-      "speed": "4G/5G",
+      "speed": "4G",
       "speed_note": "",
       "fup_policy": "",
       "hotspot_supported": null,
@@ -111268,19 +111201,14 @@
       "price": 150,
       "networks": [
         {
-          "operator": "EE",
-          "type": "5G"
-        },
-        {
           "operator": "3",
           "type": "4G"
         }
       ],
       "network_technologies": [
-        "4G",
-        "5G"
+        "4G"
       ],
-      "speed": "4G/5G",
+      "speed": "4G",
       "speed_note": "",
       "fup_policy": "",
       "hotspot_supported": null,
@@ -119633,10 +119561,6 @@
           "type": "4G"
         },
         {
-          "operator": "EE",
-          "type": "5G"
-        },
-        {
           "operator": "3",
           "type": "4G"
         },
@@ -122729,19 +122653,14 @@
       "price": 300,
       "networks": [
         {
-          "operator": "EE",
-          "type": "5G"
-        },
-        {
           "operator": "3",
           "type": "4G"
         }
       ],
       "network_technologies": [
-        "4G",
-        "5G"
+        "4G"
       ],
-      "speed": "4G/5G",
+      "speed": "4G",
       "speed_note": "",
       "fup_policy": "1 Mbps",
       "hotspot_supported": null,
@@ -138630,10 +138549,6 @@
           "type": "4G"
         },
         {
-          "operator": "EE",
-          "type": "5G"
-        },
-        {
           "operator": "3",
           "type": "4G"
         },
@@ -139440,19 +139355,14 @@
       "price": 900,
       "networks": [
         {
-          "operator": "EE",
-          "type": "5G"
-        },
-        {
           "operator": "3",
           "type": "4G"
         }
       ],
       "network_technologies": [
-        "4G",
-        "5G"
+        "4G"
       ],
-      "speed": "4G/5G",
+      "speed": "4G",
       "speed_note": "",
       "fup_policy": "512 Kbps",
       "hotspot_supported": null,
