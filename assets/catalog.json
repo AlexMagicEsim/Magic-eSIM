@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T09:00:30.761Z",
+  "generated_at": "2026-12-10T09:01:39.935Z",
   "source": "production-public-api",
   "package_count": 2537,
   "packages": [
@@ -4950,10 +4950,6 @@
         {
           "operator": "Avea/Türk Telekom",
           "type": "5G"
-        },
-        {
-          "operator": "Turkcell",
-          "type": "5G"
         }
       ],
       "network_technologies": [
@@ -8774,12 +8770,21 @@
         {
           "operator": "3",
           "type": "4G"
+        },
+        {
+          "operator": "O2",
+          "type": "5G"
+        },
+        {
+          "operator": "Vodafone",
+          "type": "5G"
         }
       ],
       "network_technologies": [
-        "4G"
+        "4G",
+        "5G"
       ],
-      "speed": "4G",
+      "speed": "4G/5G",
       "speed_note": "",
       "fup_policy": "512 Kbps",
       "hotspot_supported": null,
@@ -10554,10 +10559,6 @@
         },
         {
           "operator": "Avea/Türk Telekom",
-          "type": "5G"
-        },
-        {
-          "operator": "Turkcell",
           "type": "5G"
         }
       ],
@@ -12647,10 +12648,6 @@
         {
           "operator": "Avea/Türk Telekom",
           "type": "5G"
-        },
-        {
-          "operator": "Turkcell",
-          "type": "5G"
         }
       ],
       "network_technologies": [
@@ -14630,12 +14627,21 @@
         {
           "operator": "3",
           "type": "4G"
+        },
+        {
+          "operator": "O2",
+          "type": "5G"
+        },
+        {
+          "operator": "Vodafone",
+          "type": "5G"
         }
       ],
       "network_technologies": [
-        "4G"
+        "4G",
+        "5G"
       ],
-      "speed": "4G",
+      "speed": "4G/5G",
       "speed_note": "",
       "fup_policy": "512 Kbps",
       "hotspot_supported": null,
@@ -16649,12 +16655,21 @@
         {
           "operator": "3",
           "type": "4G"
+        },
+        {
+          "operator": "O2",
+          "type": "5G"
+        },
+        {
+          "operator": "Vodafone",
+          "type": "5G"
         }
       ],
       "network_technologies": [
-        "4G"
+        "4G",
+        "5G"
       ],
-      "speed": "4G",
+      "speed": "4G/5G",
       "speed_note": "",
       "fup_policy": "",
       "hotspot_supported": null,
@@ -17954,12 +17969,21 @@
         {
           "operator": "3",
           "type": "4G"
+        },
+        {
+          "operator": "O2",
+          "type": "5G"
+        },
+        {
+          "operator": "Vodafone",
+          "type": "5G"
         }
       ],
       "network_technologies": [
-        "4G"
+        "4G",
+        "5G"
       ],
-      "speed": "4G",
+      "speed": "4G/5G",
       "speed_note": "",
       "fup_policy": "512 Kbps",
       "hotspot_supported": null,
@@ -19194,12 +19218,21 @@
         {
           "operator": "3",
           "type": "4G"
+        },
+        {
+          "operator": "O2",
+          "type": "5G"
+        },
+        {
+          "operator": "Vodafone",
+          "type": "5G"
         }
       ],
       "network_technologies": [
-        "4G"
+        "4G",
+        "5G"
       ],
-      "speed": "4G",
+      "speed": "4G/5G",
       "speed_note": "",
       "fup_policy": "",
       "hotspot_supported": null,
@@ -21883,10 +21916,6 @@
         },
         {
           "operator": "Avea/Türk Telekom",
-          "type": "5G"
-        },
-        {
-          "operator": "Turkcell",
           "type": "5G"
         }
       ],
@@ -24872,10 +24901,6 @@
         },
         {
           "operator": "Avea/Türk Telekom",
-          "type": "5G"
-        },
-        {
-          "operator": "Turkcell",
           "type": "5G"
         }
       ],
@@ -28176,10 +28201,6 @@
         {
           "operator": "Avea/Türk Telekom",
           "type": "5G"
-        },
-        {
-          "operator": "Turkcell",
-          "type": "5G"
         }
       ],
       "network_technologies": [
@@ -29704,10 +29725,6 @@
         },
         {
           "operator": "Avea/Türk Telekom",
-          "type": "5G"
-        },
-        {
-          "operator": "Turkcell",
           "type": "5G"
         }
       ],
@@ -32310,12 +32327,21 @@
         {
           "operator": "3",
           "type": "4G"
+        },
+        {
+          "operator": "O2",
+          "type": "5G"
+        },
+        {
+          "operator": "Vodafone",
+          "type": "5G"
         }
       ],
       "network_technologies": [
-        "4G"
+        "4G",
+        "5G"
       ],
-      "speed": "4G",
+      "speed": "4G/5G",
       "speed_note": "",
       "fup_policy": "",
       "hotspot_supported": null,
@@ -33471,10 +33497,6 @@
         {
           "operator": "Avea/Türk Telekom",
           "type": "5G"
-        },
-        {
-          "operator": "Turkcell",
-          "type": "5G"
         }
       ],
       "network_technologies": [
@@ -34001,6 +34023,14 @@
         {
           "operator": "3",
           "type": "4G"
+        },
+        {
+          "operator": "O2",
+          "type": "5G"
+        },
+        {
+          "operator": "Vodafone",
+          "type": "5G"
         },
         {
           "operator": "TIM",
@@ -36098,10 +36128,6 @@
         },
         {
           "operator": "Avea/Türk Telekom",
-          "type": "5G"
-        },
-        {
-          "operator": "Turkcell",
           "type": "5G"
         }
       ],
@@ -51266,10 +51292,6 @@
         {
           "operator": "Avea/Türk Telekom",
           "type": "5G"
-        },
-        {
-          "operator": "Turkcell",
-          "type": "5G"
         }
       ],
       "network_technologies": [
@@ -57484,12 +57506,21 @@
         {
           "operator": "3",
           "type": "4G"
+        },
+        {
+          "operator": "O2",
+          "type": "5G"
+        },
+        {
+          "operator": "Vodafone",
+          "type": "5G"
         }
       ],
       "network_technologies": [
-        "4G"
+        "4G",
+        "5G"
       ],
-      "speed": "4G",
+      "speed": "4G/5G",
       "speed_note": "",
       "fup_policy": "500 Kbps",
       "hotspot_supported": null,
@@ -58385,6 +58416,14 @@
         {
           "operator": "3",
           "type": "4G"
+        },
+        {
+          "operator": "O2",
+          "type": "5G"
+        },
+        {
+          "operator": "Vodafone",
+          "type": "5G"
         },
         {
           "operator": "TIM",
@@ -59758,12 +59797,21 @@
         {
           "operator": "3",
           "type": "4G"
+        },
+        {
+          "operator": "O2",
+          "type": "5G"
+        },
+        {
+          "operator": "Vodafone",
+          "type": "5G"
         }
       ],
       "network_technologies": [
-        "4G"
+        "4G",
+        "5G"
       ],
-      "speed": "4G",
+      "speed": "4G/5G",
       "speed_note": "",
       "fup_policy": "",
       "hotspot_supported": null,
@@ -75937,6 +75985,14 @@
           "type": "4G"
         },
         {
+          "operator": "O2",
+          "type": "5G"
+        },
+        {
+          "operator": "Vodafone",
+          "type": "5G"
+        },
+        {
           "operator": "TIM",
           "type": "5G"
         },
@@ -83610,12 +83666,21 @@
         {
           "operator": "3",
           "type": "4G"
+        },
+        {
+          "operator": "O2",
+          "type": "5G"
+        },
+        {
+          "operator": "Vodafone",
+          "type": "5G"
         }
       ],
       "network_technologies": [
-        "4G"
+        "4G",
+        "5G"
       ],
-      "speed": "4G",
+      "speed": "4G/5G",
       "speed_note": "",
       "fup_policy": "",
       "hotspot_supported": null,
@@ -88456,10 +88521,6 @@
         },
         {
           "operator": "Avea/Türk Telekom",
-          "type": "5G"
-        },
-        {
-          "operator": "Turkcell",
           "type": "5G"
         }
       ],
@@ -94812,10 +94873,6 @@
         {
           "operator": "Avea/Türk Telekom",
           "type": "5G"
-        },
-        {
-          "operator": "Turkcell",
-          "type": "5G"
         }
       ],
       "network_technologies": [
@@ -96031,10 +96088,6 @@
         },
         {
           "operator": "Avea/Türk Telekom",
-          "type": "5G"
-        },
-        {
-          "operator": "Turkcell",
           "type": "5G"
         }
       ],
@@ -100287,12 +100340,21 @@
         {
           "operator": "3",
           "type": "4G"
+        },
+        {
+          "operator": "O2",
+          "type": "5G"
+        },
+        {
+          "operator": "Vodafone",
+          "type": "5G"
         }
       ],
       "network_technologies": [
-        "4G"
+        "4G",
+        "5G"
       ],
-      "speed": "4G",
+      "speed": "4G/5G",
       "speed_note": "",
       "fup_policy": "",
       "hotspot_supported": null,
@@ -103808,10 +103870,6 @@
         },
         {
           "operator": "Avea/Türk Telekom",
-          "type": "5G"
-        },
-        {
-          "operator": "Turkcell",
           "type": "5G"
         }
       ],
@@ -108031,10 +108089,6 @@
         {
           "operator": "Avea/Türk Telekom",
           "type": "5G"
-        },
-        {
-          "operator": "Turkcell",
-          "type": "5G"
         }
       ],
       "network_technologies": [
@@ -111130,12 +111184,21 @@
         {
           "operator": "3",
           "type": "4G"
+        },
+        {
+          "operator": "O2",
+          "type": "5G"
+        },
+        {
+          "operator": "Vodafone",
+          "type": "5G"
         }
       ],
       "network_technologies": [
-        "4G"
+        "4G",
+        "5G"
       ],
-      "speed": "4G",
+      "speed": "4G/5G",
       "speed_note": "",
       "fup_policy": "",
       "hotspot_supported": null,
@@ -111203,12 +111266,21 @@
         {
           "operator": "3",
           "type": "4G"
+        },
+        {
+          "operator": "O2",
+          "type": "5G"
+        },
+        {
+          "operator": "Vodafone",
+          "type": "5G"
         }
       ],
       "network_technologies": [
-        "4G"
+        "4G",
+        "5G"
       ],
-      "speed": "4G",
+      "speed": "4G/5G",
       "speed_note": "",
       "fup_policy": "",
       "hotspot_supported": null,
@@ -119565,6 +119637,14 @@
           "type": "4G"
         },
         {
+          "operator": "O2",
+          "type": "5G"
+        },
+        {
+          "operator": "Vodafone",
+          "type": "5G"
+        },
+        {
           "operator": "TIM",
           "type": "5G"
         },
@@ -122655,12 +122735,21 @@
         {
           "operator": "3",
           "type": "4G"
+        },
+        {
+          "operator": "O2",
+          "type": "5G"
+        },
+        {
+          "operator": "Vodafone",
+          "type": "5G"
         }
       ],
       "network_technologies": [
-        "4G"
+        "4G",
+        "5G"
       ],
-      "speed": "4G",
+      "speed": "4G/5G",
       "speed_note": "",
       "fup_policy": "1 Mbps",
       "hotspot_supported": null,
@@ -138553,6 +138642,14 @@
           "type": "4G"
         },
         {
+          "operator": "O2",
+          "type": "5G"
+        },
+        {
+          "operator": "Vodafone",
+          "type": "5G"
+        },
+        {
           "operator": "TIM",
           "type": "5G"
         },
@@ -139357,12 +139454,21 @@
         {
           "operator": "3",
           "type": "4G"
+        },
+        {
+          "operator": "O2",
+          "type": "5G"
+        },
+        {
+          "operator": "Vodafone",
+          "type": "5G"
         }
       ],
       "network_technologies": [
-        "4G"
+        "4G",
+        "5G"
       ],
-      "speed": "4G",
+      "speed": "4G/5G",
       "speed_note": "",
       "fup_policy": "512 Kbps",
       "hotspot_supported": null,
