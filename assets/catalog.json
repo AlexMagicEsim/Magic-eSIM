@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T07:36:55.989Z",
+  "generated_at": "2026-12-11T12:00:48.073Z",
   "source": "production-public-api",
-  "package_count": 2537,
+  "package_count": 2523,
   "packages": [
     {
       "package_id": "000e202d-5c3d-438c-8761-ba20502b8b7a",
@@ -19907,40 +19907,6 @@
       "sellable_days": []
     },
     {
-      "package_id": "1f44e051-a8af-40f8-8cdd-012813396504",
-      "name": "Brunei Plus 5 GB",
-      "country_code": "BN",
-      "region": "BN, ID, MY",
-      "coverage_country_codes": [
-        "BN",
-        "ID",
-        "MY"
-      ],
-      "coverage_flags": "🇧🇳 🇮🇩 🇲🇾",
-      "data_gb": 5,
-      "validity_days": 15,
-      "price": 3500,
-      "networks": [],
-      "network_technologies": [
-        "4G",
-        "5G"
-      ],
-      "speed": "",
-      "speed_note": "Full data speeds - no daily limits, no throttling",
-      "fup_policy": "",
-      "hotspot_supported": true,
-      "activation_policy": "first_data_usage",
-      "topup_available": false,
-      "ip_export": [],
-      "plan_type": "FIXED_VOLUME",
-      "daily_gb": null,
-      "daily_term_mode": null,
-      "daily_throttle_label": null,
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": []
-    },
-    {
       "package_id": "1f71aeff-3cd5-4525-b97c-25d3c7d1b258",
       "name": "Indonesia 3GB/Day FUP1Mbps (nonhkip)",
       "country_code": "ID",
@@ -22876,77 +22842,6 @@
         {
           "days": 30,
           "price": 2450
-        }
-      ]
-    },
-    {
-      "package_id": "24d398a7-1029-41c5-80ad-0f46c708b9b1",
-      "name": "Zimbabwe 3GB/Day FUP1Mbps",
-      "country_code": "ZW",
-      "region": "ZW",
-      "coverage_country_codes": [
-        "ZW"
-      ],
-      "coverage_flags": "🇿🇼",
-      "data_gb": 0,
-      "validity_days": null,
-      "price": 1250,
-      "networks": [
-        {
-          "operator": "Econet",
-          "type": "4G"
-        }
-      ],
-      "network_technologies": [
-        "4G"
-      ],
-      "speed": "4G",
-      "speed_note": "",
-      "fup_policy": "1 Mbps",
-      "hotspot_supported": null,
-      "activation_policy": "unknown",
-      "topup_available": true,
-      "ip_export": [
-        "SG"
-      ],
-      "plan_type": "DAILY",
-      "daily_gb": 3,
-      "daily_term_mode": "PER_DAY",
-      "daily_throttle_label": "1 Mbps",
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": [
-        3,
-        5,
-        7,
-        10,
-        15,
-        30
-      ],
-      "term_prices": [
-        {
-          "days": 3,
-          "price": 3150
-        },
-        {
-          "days": 5,
-          "price": 5000
-        },
-        {
-          "days": 7,
-          "price": 7000
-        },
-        {
-          "days": 10,
-          "price": 9650
-        },
-        {
-          "days": 15,
-          "price": 14500
-        },
-        {
-          "days": 30,
-          "price": 26700
         }
       ]
     },
@@ -34282,77 +34177,6 @@
       "sellable_days": []
     },
     {
-      "package_id": "3bb8a093-cc89-457e-90e9-99f4999d16f0",
-      "name": "Zimbabwe 5GB/Day",
-      "country_code": "ZW",
-      "region": "ZW",
-      "coverage_country_codes": [
-        "ZW"
-      ],
-      "coverage_flags": "🇿🇼",
-      "data_gb": 0,
-      "validity_days": null,
-      "price": 1600,
-      "networks": [
-        {
-          "operator": "Econet",
-          "type": "4G"
-        }
-      ],
-      "network_technologies": [
-        "4G"
-      ],
-      "speed": "4G",
-      "speed_note": "",
-      "fup_policy": "384 Kbps",
-      "hotspot_supported": null,
-      "activation_policy": "unknown",
-      "topup_available": true,
-      "ip_export": [
-        "SG"
-      ],
-      "plan_type": "DAILY",
-      "daily_gb": 5,
-      "daily_term_mode": "PER_DAY",
-      "daily_throttle_label": "384 Kbps",
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": [
-        3,
-        5,
-        7,
-        10,
-        15,
-        30
-      ],
-      "term_prices": [
-        {
-          "days": 3,
-          "price": 4050
-        },
-        {
-          "days": 5,
-          "price": 6500
-        },
-        {
-          "days": 7,
-          "price": 9100
-        },
-        {
-          "days": 10,
-          "price": 12550
-        },
-        {
-          "days": 15,
-          "price": 18800
-        },
-        {
-          "days": 30,
-          "price": 34600
-        }
-      ]
-    },
-    {
       "package_id": "3bdc2165-fb6e-43c4-91b1-764371f2eaba",
       "name": "Saudi Arabia 10GB/Day",
       "country_code": "SA",
@@ -36496,44 +36320,6 @@
       "sellable_days": []
     },
     {
-      "package_id": "3f3efad3-b2b6-4760-91f6-5cfca46f79a3",
-      "name": "Zimbabwe 10GB 30Days",
-      "country_code": "ZW",
-      "region": "ZW",
-      "coverage_country_codes": [
-        "ZW"
-      ],
-      "coverage_flags": "🇿🇼",
-      "data_gb": 10,
-      "validity_days": 30,
-      "price": 2950,
-      "networks": [
-        {
-          "operator": "Econet",
-          "type": "4G"
-        }
-      ],
-      "network_technologies": [
-        "4G"
-      ],
-      "speed": "4G",
-      "speed_note": "",
-      "fup_policy": "",
-      "hotspot_supported": null,
-      "activation_policy": "unknown",
-      "topup_available": true,
-      "ip_export": [
-        "SG"
-      ],
-      "plan_type": "FIXED_VOLUME",
-      "daily_gb": null,
-      "daily_term_mode": null,
-      "daily_throttle_label": null,
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": []
-    },
-    {
       "package_id": "3f62af09-0501-4112-844b-a168f8d55e32",
       "name": "Guinea-Bissau 3GB 30Days",
       "country_code": "GW",
@@ -36758,77 +36544,6 @@
       "daily_throttle_continues": false,
       "daily_reset_confirmed": false,
       "sellable_days": []
-    },
-    {
-      "package_id": "3fb32727-a5e9-42d7-8468-4b88d55a2324",
-      "name": "Zimbabwe 1GB/Day FUP1Mbps",
-      "country_code": "ZW",
-      "region": "ZW",
-      "coverage_country_codes": [
-        "ZW"
-      ],
-      "coverage_flags": "🇿🇼",
-      "data_gb": 0,
-      "validity_days": null,
-      "price": 550,
-      "networks": [
-        {
-          "operator": "Econet",
-          "type": "4G"
-        }
-      ],
-      "network_technologies": [
-        "4G"
-      ],
-      "speed": "4G",
-      "speed_note": "",
-      "fup_policy": "1 Mbps",
-      "hotspot_supported": null,
-      "activation_policy": "unknown",
-      "topup_available": true,
-      "ip_export": [
-        "SG"
-      ],
-      "plan_type": "DAILY",
-      "daily_gb": 1,
-      "daily_term_mode": "PER_DAY",
-      "daily_throttle_label": "1 Mbps",
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": [
-        3,
-        5,
-        7,
-        10,
-        15,
-        30
-      ],
-      "term_prices": [
-        {
-          "days": 3,
-          "price": 1350
-        },
-        {
-          "days": 5,
-          "price": 2100
-        },
-        {
-          "days": 7,
-          "price": 2950
-        },
-        {
-          "days": 10,
-          "price": 3600
-        },
-        {
-          "days": 15,
-          "price": 5400
-        },
-        {
-          "days": 30,
-          "price": 9900
-        }
-      ]
     },
     {
       "package_id": "3fb341b1-16a0-40b4-b955-3122908ae1ba",
@@ -41400,44 +41115,6 @@
       "sellable_days": []
     },
     {
-      "package_id": "47d2c1bf-cbfd-444e-af8f-5ae8b588b947",
-      "name": "Zimbabwe 3GB 30Days",
-      "country_code": "ZW",
-      "region": "ZW",
-      "coverage_country_codes": [
-        "ZW"
-      ],
-      "coverage_flags": "🇿🇼",
-      "data_gb": 3,
-      "validity_days": 30,
-      "price": 1200,
-      "networks": [
-        {
-          "operator": "Econet",
-          "type": "4G"
-        }
-      ],
-      "network_technologies": [
-        "4G"
-      ],
-      "speed": "4G",
-      "speed_note": "",
-      "fup_policy": "",
-      "hotspot_supported": null,
-      "activation_policy": "unknown",
-      "topup_available": true,
-      "ip_export": [
-        "SG"
-      ],
-      "plan_type": "FIXED_VOLUME",
-      "daily_gb": null,
-      "daily_term_mode": null,
-      "daily_throttle_label": null,
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": []
-    },
-    {
       "package_id": "47f4ac4d-57ee-4f87-8c06-26cdded33c9c",
       "name": "Saint Kitts and Nevis 20GB 30Days",
       "country_code": "KN",
@@ -43663,44 +43340,6 @@
       "sellable_days": [
         5
       ]
-    },
-    {
-      "package_id": "4c302c66-3bef-4717-ac31-1e8f6e6ccc7f",
-      "name": "Zimbabwe 20GB 30Days",
-      "country_code": "ZW",
-      "region": "ZW",
-      "coverage_country_codes": [
-        "ZW"
-      ],
-      "coverage_flags": "🇿🇼",
-      "data_gb": 20,
-      "validity_days": 30,
-      "price": 5750,
-      "networks": [
-        {
-          "operator": "Econet",
-          "type": "4G"
-        }
-      ],
-      "network_technologies": [
-        "4G"
-      ],
-      "speed": "4G",
-      "speed_note": "",
-      "fup_policy": "",
-      "hotspot_supported": null,
-      "activation_policy": "unknown",
-      "topup_available": true,
-      "ip_export": [
-        "SG"
-      ],
-      "plan_type": "FIXED_VOLUME",
-      "daily_gb": null,
-      "daily_term_mode": null,
-      "daily_throttle_label": null,
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": []
     },
     {
       "package_id": "4c35e35e-ea0a-4267-b1da-df3ebc780bd6",
@@ -61135,77 +60774,6 @@
         {
           "days": 30,
           "price": 46100
-        }
-      ]
-    },
-    {
-      "package_id": "6d33b047-0c56-4f71-b218-b1856d351407",
-      "name": "Zimbabwe 10GB/Day",
-      "country_code": "ZW",
-      "region": "ZW",
-      "coverage_country_codes": [
-        "ZW"
-      ],
-      "coverage_flags": "🇿🇼",
-      "data_gb": 0,
-      "validity_days": null,
-      "price": 2950,
-      "networks": [
-        {
-          "operator": "Econet",
-          "type": "4G"
-        }
-      ],
-      "network_technologies": [
-        "4G"
-      ],
-      "speed": "4G",
-      "speed_note": "",
-      "fup_policy": "384 Kbps",
-      "hotspot_supported": null,
-      "activation_policy": "unknown",
-      "topup_available": true,
-      "ip_export": [
-        "SG"
-      ],
-      "plan_type": "DAILY",
-      "daily_gb": 10,
-      "daily_term_mode": "PER_DAY",
-      "daily_throttle_label": "384 Kbps",
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": [
-        3,
-        5,
-        7,
-        10,
-        15,
-        30
-      ],
-      "term_prices": [
-        {
-          "days": 3,
-          "price": 7550
-        },
-        {
-          "days": 5,
-          "price": 12050
-        },
-        {
-          "days": 7,
-          "price": 16850
-        },
-        {
-          "days": 10,
-          "price": 23250
-        },
-        {
-          "days": 15,
-          "price": 34850
-        },
-        {
-          "days": 30,
-          "price": 64250
         }
       ]
     },
@@ -88693,44 +88261,6 @@
       ]
     },
     {
-      "package_id": "9bf1db2f-4fc5-4cee-b357-1b2a81738514",
-      "name": "Zimbabwe 1GB 7Days",
-      "country_code": "ZW",
-      "region": "ZW",
-      "coverage_country_codes": [
-        "ZW"
-      ],
-      "coverage_flags": "🇿🇼",
-      "data_gb": 1,
-      "validity_days": 7,
-      "price": 500,
-      "networks": [
-        {
-          "operator": "Econet",
-          "type": "4G"
-        }
-      ],
-      "network_technologies": [
-        "4G"
-      ],
-      "speed": "4G",
-      "speed_note": "",
-      "fup_policy": "",
-      "hotspot_supported": null,
-      "activation_policy": "unknown",
-      "topup_available": true,
-      "ip_export": [
-        "SG"
-      ],
-      "plan_type": "FIXED_VOLUME",
-      "daily_gb": null,
-      "daily_term_mode": null,
-      "daily_throttle_label": null,
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": []
-    },
-    {
       "package_id": "9c042ab4-25c7-4dfb-8b6b-818e41526673",
       "name": "France 100 GB 360 Days",
       "country_code": "FR",
@@ -93189,40 +92719,6 @@
           "price": 2650
         }
       ]
-    },
-    {
-      "package_id": "a3ae6d3e-6373-489c-8832-be74cf4b43a0",
-      "name": "Brunei Plus 3 GB",
-      "country_code": "BN",
-      "region": "BN, ID, MY",
-      "coverage_country_codes": [
-        "BN",
-        "ID",
-        "MY"
-      ],
-      "coverage_flags": "🇧🇳 🇮🇩 🇲🇾",
-      "data_gb": 3,
-      "validity_days": 7,
-      "price": 2350,
-      "networks": [],
-      "network_technologies": [
-        "4G",
-        "5G"
-      ],
-      "speed": "",
-      "speed_note": "Full data speeds - no daily limits, no throttling",
-      "fup_policy": "",
-      "hotspot_supported": true,
-      "activation_policy": "first_data_usage",
-      "topup_available": false,
-      "ip_export": [],
-      "plan_type": "FIXED_VOLUME",
-      "daily_gb": null,
-      "daily_term_mode": null,
-      "daily_throttle_label": null,
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": []
     },
     {
       "package_id": "a3e407bd-56b3-4f39-a72e-ca9e06120e29",
@@ -98280,44 +97776,6 @@
           "price": 41550
         }
       ]
-    },
-    {
-      "package_id": "acea3a63-e321-4498-9f16-7b92e51a28d7",
-      "name": "Zimbabwe 5GB 30Days",
-      "country_code": "ZW",
-      "region": "ZW",
-      "coverage_country_codes": [
-        "ZW"
-      ],
-      "coverage_flags": "🇿🇼",
-      "data_gb": 5,
-      "validity_days": 30,
-      "price": 1850,
-      "networks": [
-        {
-          "operator": "Econet",
-          "type": "4G"
-        }
-      ],
-      "network_technologies": [
-        "4G"
-      ],
-      "speed": "4G",
-      "speed_note": "",
-      "fup_policy": "",
-      "hotspot_supported": null,
-      "activation_policy": "unknown",
-      "topup_available": true,
-      "ip_export": [
-        "SG"
-      ],
-      "plan_type": "FIXED_VOLUME",
-      "daily_gb": null,
-      "daily_term_mode": null,
-      "daily_throttle_label": null,
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": []
     },
     {
       "package_id": "acfba003-0cae-4baf-8dca-303cbda8a066",
@@ -105489,44 +104947,6 @@
           "price": 10950
         }
       ]
-    },
-    {
-      "package_id": "b85ae023-26fa-4940-8137-84cbdc673ef6",
-      "name": "Zimbabwe 2GB 15Days",
-      "country_code": "ZW",
-      "region": "ZW",
-      "coverage_country_codes": [
-        "ZW"
-      ],
-      "coverage_flags": "🇿🇼",
-      "data_gb": 2,
-      "validity_days": 15,
-      "price": 850,
-      "networks": [
-        {
-          "operator": "Econet",
-          "type": "4G"
-        }
-      ],
-      "network_technologies": [
-        "4G"
-      ],
-      "speed": "4G",
-      "speed_note": "",
-      "fup_policy": "",
-      "hotspot_supported": null,
-      "activation_policy": "unknown",
-      "topup_available": true,
-      "ip_export": [
-        "SG"
-      ],
-      "plan_type": "FIXED_VOLUME",
-      "daily_gb": null,
-      "daily_term_mode": null,
-      "daily_throttle_label": null,
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": []
     },
     {
       "package_id": "b8760bac-b760-4a8b-a641-accc360511c5",
@@ -132432,77 +131852,6 @@
       "sellable_days": []
     },
     {
-      "package_id": "e5d706eb-a304-467b-897b-65a703dbd06c",
-      "name": "Zimbabwe 2GB/Day FUP1Mbps",
-      "country_code": "ZW",
-      "region": "ZW",
-      "coverage_country_codes": [
-        "ZW"
-      ],
-      "coverage_flags": "🇿🇼",
-      "data_gb": 0,
-      "validity_days": null,
-      "price": 1000,
-      "networks": [
-        {
-          "operator": "Econet",
-          "type": "4G"
-        }
-      ],
-      "network_technologies": [
-        "4G"
-      ],
-      "speed": "4G",
-      "speed_note": "",
-      "fup_policy": "1 Mbps",
-      "hotspot_supported": null,
-      "activation_policy": "unknown",
-      "topup_available": true,
-      "ip_export": [
-        "SG"
-      ],
-      "plan_type": "DAILY",
-      "daily_gb": 2,
-      "daily_term_mode": "PER_DAY",
-      "daily_throttle_label": "1 Mbps",
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": [
-        3,
-        5,
-        7,
-        10,
-        15,
-        30
-      ],
-      "term_prices": [
-        {
-          "days": 3,
-          "price": 2500
-        },
-        {
-          "days": 5,
-          "price": 3550
-        },
-        {
-          "days": 7,
-          "price": 4950
-        },
-        {
-          "days": 10,
-          "price": 6800
-        },
-        {
-          "days": 15,
-          "price": 10200
-        },
-        {
-          "days": 30,
-          "price": 18750
-        }
-      ]
-    },
-    {
       "package_id": "e5e21c0e-d081-4278-b314-6e36be65c37e",
       "name": "kosovo 2GB/Day FUP1Mbps",
       "country_code": "XK",
@@ -141778,44 +141127,6 @@
       ]
     },
     {
-      "package_id": "f47c70ff-3573-4e2f-bc5b-7af1cca8fb33",
-      "name": "Zimbabwe 3GB 15Days",
-      "country_code": "ZW",
-      "region": "ZW",
-      "coverage_country_codes": [
-        "ZW"
-      ],
-      "coverage_flags": "🇿🇼",
-      "data_gb": 3,
-      "validity_days": 15,
-      "price": 1100,
-      "networks": [
-        {
-          "operator": "Econet",
-          "type": "4G"
-        }
-      ],
-      "network_technologies": [
-        "4G"
-      ],
-      "speed": "4G",
-      "speed_note": "",
-      "fup_policy": "",
-      "hotspot_supported": null,
-      "activation_policy": "unknown",
-      "topup_available": true,
-      "ip_export": [
-        "SG"
-      ],
-      "plan_type": "FIXED_VOLUME",
-      "daily_gb": null,
-      "daily_term_mode": null,
-      "daily_throttle_label": null,
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": []
-    },
-    {
       "package_id": "f4829061-35c2-4aa1-bd57-74124de8c7e6",
       "name": "Macao 5GB/Day (nonhkip)",
       "country_code": "MO",
@@ -148434,11 +147745,11 @@
         ],
         "regional": [
           "454aff80-036c-4786-984a-3ca76a106075",
-          "a3ae6d3e-6373-489c-8832-be74cf4b43a0",
-          "1f44e051-a8af-40f8-8cdd-012813396504",
           "11a60754-5c6c-4bc1-ae08-fdb1830d69a4",
-          "599d62d8-67f9-4f24-8dd3-e0a966b1a106",
-          "04262a42-912e-42df-a29e-46c97d9fa708"
+          "21ec998e-9d5c-4ca1-8564-91c4eb77cdab",
+          "0868bd04-f942-4c94-b8bf-1e1df8741276",
+          "15b0c1bc-be80-47ff-a986-bab46f1cc7b1",
+          "616f8ef6-6874-457d-889b-098b7ed1fc33"
         ],
         "daily": [
           "ae8a1564-7c02-4570-83ff-408d9b75dc58",
@@ -150752,11 +150063,7 @@
           "9fdf4649-54d9-4399-92fb-ac02cd58b58e",
           "bd50dfdc-e8d1-416f-8146-87e014d610e1",
           "b72889a4-6bb9-4b35-a48f-bf3643989168",
-          "1d1a63cb-6a95-48cd-8517-ea46f0c214f8",
-          "8b446e0b-505e-4793-905f-10848a4d5f3a",
-          "2ba4388d-d44f-4576-9d9d-7735f8c015a0",
-          "6c3de155-e123-4ab2-baa5-b10c6f9e79d9",
-          "72a86e39-584f-482a-895c-fed9be5fda0a"
+          "1d1a63cb-6a95-48cd-8517-ea46f0c214f8"
         ],
         "best": "7f342a9f-1b7f-4726-a2ab-94c137cfec40"
       },
@@ -153367,15 +152674,7 @@
         "best": "8a8a3b4d-4476-4f90-b0cb-cd763c5949b8"
       },
       "ZW": {
-        "local": [
-          "9bf1db2f-4fc5-4cee-b357-1b2a81738514",
-          "b85ae023-26fa-4940-8137-84cbdc673ef6",
-          "f47c70ff-3573-4e2f-bc5b-7af1cca8fb33",
-          "47d2c1bf-cbfd-444e-af8f-5ae8b588b947",
-          "acea3a63-e321-4498-9f16-7b92e51a28d7",
-          "3f3efad3-b2b6-4760-91f6-5cfca46f79a3",
-          "4c302c66-3bef-4717-ac31-1e8f6e6ccc7f"
-        ],
+        "local": [],
         "regional": [
           "ad3001e5-9412-450f-acc3-9cdd19f8d268",
           "bb302b54-fad2-4faa-8604-6536a1b82f20",
@@ -153385,13 +152684,13 @@
           "a251e820-1737-4424-b331-cd60994b6a92"
         ],
         "daily": [
-          "3fb32727-a5e9-42d7-8468-4b88d55a2324",
-          "e5d706eb-a304-467b-897b-65a703dbd06c",
-          "24d398a7-1029-41c5-80ad-0f46c708b9b1",
-          "3bb8a093-cc89-457e-90e9-99f4999d16f0",
-          "6d33b047-0c56-4f71-b218-b1856d351407"
+          "1177e20c-036c-4258-8db3-863716d50974",
+          "a10be784-b58e-4a5d-830a-95ca538cbafb",
+          "25c88154-696e-4af5-93a0-ecba56f9c9e2",
+          "03c513d8-9fc4-4c19-a57a-6b5932c8bcce",
+          "952fe23b-32bd-4298-96dc-1b5ba395bbde"
         ],
-        "best": "3f3efad3-b2b6-4760-91f6-5cfca46f79a3"
+        "best": null
       }
     }
   }
