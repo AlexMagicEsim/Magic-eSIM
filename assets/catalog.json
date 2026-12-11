@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T05:56:46.397Z",
+  "generated_at": "2026-12-11T07:36:55.989Z",
   "source": "production-public-api",
   "package_count": 2537,
   "packages": [
@@ -26060,7 +26060,7 @@
       "package_id": "2ba4388d-d44f-4576-9d9d-7735f8c015a0",
       "name": "Asialink Unlimited 5 Days",
       "country_code": "BD",
-      "region": "BD, KH, CN, HK, ID, JP, LA, MO, MY, PK, PH, SG, KR, LK, TH, VN",
+      "region": "BD, KH, CN, HK, ID, JP, MO, MY, PK, PH, SG, KR, LK, TH, VN",
       "coverage_country_codes": [
         "BD",
         "KH",
@@ -26068,7 +26068,6 @@
         "HK",
         "ID",
         "JP",
-        "LA",
         "MO",
         "MY",
         "PK",
@@ -26079,7 +26078,7 @@
         "TH",
         "VN"
       ],
-      "coverage_flags": "🇧🇩 🇰🇭 🇨🇳 🇭🇰 🇮🇩 🇯🇵 🇱🇦 🇲🇴 🇲🇾 🇵🇰 🇵🇭 🇸🇬 🇰🇷 🇱🇰 🇹🇭 🇻🇳",
+      "coverage_flags": "🇧🇩 🇰🇭 🇨🇳 🇭🇰 🇮🇩 🇯🇵 🇲🇴 🇲🇾 🇵🇰 🇵🇭 🇸🇬 🇰🇷 🇱🇰 🇹🇭 🇻🇳",
       "data_gb": 0,
       "validity_days": 5,
       "price": 2350,
@@ -60104,7 +60103,7 @@
       "package_id": "6c3de155-e123-4ab2-baa5-b10c6f9e79d9",
       "name": "Asialink Unlimited 7 Days",
       "country_code": "BD",
-      "region": "BD, KH, CN, HK, ID, JP, LA, MO, MY, PK, PH, SG, KR, LK, TH, VN",
+      "region": "BD, KH, CN, HK, ID, JP, MO, MY, PK, PH, SG, KR, LK, TH, VN",
       "coverage_country_codes": [
         "BD",
         "KH",
@@ -60112,7 +60111,6 @@
         "HK",
         "ID",
         "JP",
-        "LA",
         "MO",
         "MY",
         "PK",
@@ -60123,7 +60121,7 @@
         "TH",
         "VN"
       ],
-      "coverage_flags": "🇧🇩 🇰🇭 🇨🇳 🇭🇰 🇮🇩 🇯🇵 🇱🇦 🇲🇴 🇲🇾 🇵🇰 🇵🇭 🇸🇬 🇰🇷 🇱🇰 🇹🇭 🇻🇳",
+      "coverage_flags": "🇧🇩 🇰🇭 🇨🇳 🇭🇰 🇮🇩 🇯🇵 🇲🇴 🇲🇾 🇵🇰 🇵🇭 🇸🇬 🇰🇷 🇱🇰 🇹🇭 🇻🇳",
       "data_gb": 0,
       "validity_days": 7,
       "price": 2850,
@@ -64522,7 +64520,7 @@
       "package_id": "72a86e39-584f-482a-895c-fed9be5fda0a",
       "name": "Asialink Unlimited 10 Days",
       "country_code": "BD",
-      "region": "BD, KH, CN, HK, ID, JP, LA, MO, MY, PK, PH, SG, KR, LK, TH, VN",
+      "region": "BD, KH, CN, HK, ID, JP, MO, MY, PK, PH, SG, KR, LK, TH, VN",
       "coverage_country_codes": [
         "BD",
         "KH",
@@ -64530,7 +64528,6 @@
         "HK",
         "ID",
         "JP",
-        "LA",
         "MO",
         "MY",
         "PK",
@@ -64541,7 +64538,7 @@
         "TH",
         "VN"
       ],
-      "coverage_flags": "🇧🇩 🇰🇭 🇨🇳 🇭🇰 🇮🇩 🇯🇵 🇱🇦 🇲🇴 🇲🇾 🇵🇰 🇵🇭 🇸🇬 🇰🇷 🇱🇰 🇹🇭 🇻🇳",
+      "coverage_flags": "🇧🇩 🇰🇭 🇨🇳 🇭🇰 🇮🇩 🇯🇵 🇲🇴 🇲🇾 🇵🇰 🇵🇭 🇸🇬 🇰🇷 🇱🇰 🇹🇭 🇻🇳",
       "data_gb": 0,
       "validity_days": 10,
       "price": 3100,
@@ -78724,7 +78721,7 @@
       "package_id": "8b446e0b-505e-4793-905f-10848a4d5f3a",
       "name": "Asialink Unlimited 3 Days",
       "country_code": "BD",
-      "region": "BD, KH, CN, HK, ID, JP, LA, MO, MY, PK, PH, SG, KR, LK, TH, VN",
+      "region": "BD, KH, CN, HK, ID, JP, MO, MY, PK, PH, SG, KR, LK, TH, VN",
       "coverage_country_codes": [
         "BD",
         "KH",
@@ -78732,7 +78729,6 @@
         "HK",
         "ID",
         "JP",
-        "LA",
         "MO",
         "MY",
         "PK",
@@ -78743,7 +78739,7 @@
         "TH",
         "VN"
       ],
-      "coverage_flags": "🇧🇩 🇰🇭 🇨🇳 🇭🇰 🇮🇩 🇯🇵 🇱🇦 🇲🇴 🇲🇾 🇵🇰 🇵🇭 🇸🇬 🇰🇷 🇱🇰 🇹🇭 🇻🇳",
+      "coverage_flags": "🇧🇩 🇰🇭 🇨🇳 🇭🇰 🇮🇩 🇯🇵 🇲🇴 🇲🇾 🇵🇰 🇵🇭 🇸🇬 🇰🇷 🇱🇰 🇹🇭 🇻🇳",
       "data_gb": 0,
       "validity_days": 3,
       "price": 1600,
