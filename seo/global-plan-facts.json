@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "updated": "2026-12-08",
+ "updated": "2026-12-11",
  "source": "production-public-api?market=global",
  "countries": {
   "AD": {
@@ -4365,6 +4365,7 @@
    "also": [
     "AU",
     "BD",
+    "BN",
     "CN",
     "HK",
     "ID",
@@ -7114,6 +7115,7 @@
    "also": [
     "AU",
     "BD",
+    "BN",
     "CN",
     "GU",
     "HK",
@@ -11976,6 +11978,7 @@
      "codes": [
       "AU",
       "BD",
+      "BN",
       "CN",
       "GU",
       "HK",

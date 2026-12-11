@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T09:01:39.935Z",
+  "generated_at": "2026-12-11T05:56:46.397Z",
   "source": "production-public-api",
   "package_count": 2537,
   "packages": [
@@ -5920,10 +5920,11 @@
       "package_id": "0868bd04-f942-4c94-b8bf-1e1df8741276",
       "name": "APAC 12 GB",
       "country_code": "AU",
-      "region": "AU, BD, KH, CN, GU, HK, IN, ID, JP, LA, MO, MY, NZ, MP, PH, SG, KR, LK, TW, TH, VN",
+      "region": "AU, BD, BN, KH, CN, GU, HK, IN, ID, JP, LA, MO, MY, NZ, MP, PH, SG, KR, LK, TW, TH, VN",
       "coverage_country_codes": [
         "AU",
         "BD",
+        "BN",
         "KH",
         "CN",
         "GU",
@@ -5944,7 +5945,7 @@
         "TH",
         "VN"
       ],
-      "coverage_flags": "🇦🇺 🇧🇩 🇰🇭 🇨🇳 🇬🇺 🇭🇰 🇮🇳 🇮🇩 🇯🇵 🇱🇦 🇲🇴 🇲🇾 🇳🇿 🇲🇵 🇵🇭 🇸🇬 🇰🇷 🇱🇰 🇹🇼 🇹🇭 🇻🇳",
+      "coverage_flags": "🇦🇺 🇧🇩 🇧🇳 🇰🇭 🇨🇳 🇬🇺 🇭🇰 🇮🇳 🇮🇩 🇯🇵 🇱🇦 🇲🇴 🇲🇾 🇳🇿 🇲🇵 🇵🇭 🇸🇬 🇰🇷 🇱🇰 🇹🇼 🇹🇭 🇻🇳",
       "data_gb": 12,
       "validity_days": 30,
       "price": 3250,
@@ -14000,10 +14001,11 @@
       "package_id": "15b0c1bc-be80-47ff-a986-bab46f1cc7b1",
       "name": "APAC 17 GB Yearly",
       "country_code": "AU",
-      "region": "AU, BD, KH, CN, GU, HK, IN, ID, JP, LA, MO, MY, NZ, MP, PH, SG, KR, LK, TW, TH, VN",
+      "region": "AU, BD, BN, KH, CN, GU, HK, IN, ID, JP, LA, MO, MY, NZ, MP, PH, SG, KR, LK, TW, TH, VN",
       "coverage_country_codes": [
         "AU",
         "BD",
+        "BN",
         "KH",
         "CN",
         "GU",
@@ -14024,7 +14026,7 @@
         "TH",
         "VN"
       ],
-      "coverage_flags": "🇦🇺 🇧🇩 🇰🇭 🇨🇳 🇬🇺 🇭🇰 🇮🇳 🇮🇩 🇯🇵 🇱🇦 🇲🇴 🇲🇾 🇳🇿 🇲🇵 🇵🇭 🇸🇬 🇰🇷 🇱🇰 🇹🇼 🇹🇭 🇻🇳",
+      "coverage_flags": "🇦🇺 🇧🇩 🇧🇳 🇰🇭 🇨🇳 🇬🇺 🇭🇰 🇮🇳 🇮🇩 🇯🇵 🇱🇦 🇲🇴 🇲🇾 🇳🇿 🇲🇵 🇵🇭 🇸🇬 🇰🇷 🇱🇰 🇹🇼 🇹🇭 🇻🇳",
       "data_gb": 17,
       "validity_days": 365,
       "price": 6200,
@@ -21335,10 +21337,11 @@
       "package_id": "21ec998e-9d5c-4ca1-8564-91c4eb77cdab",
       "name": "APAC 7 GB",
       "country_code": "AU",
-      "region": "AU, BD, KH, CN, GU, HK, IN, ID, JP, LA, MO, MY, NZ, MP, PH, SG, KR, LK, TW, TH, VN",
+      "region": "AU, BD, BN, KH, CN, GU, HK, IN, ID, JP, LA, MO, MY, NZ, MP, PH, SG, KR, LK, TW, TH, VN",
       "coverage_country_codes": [
         "AU",
         "BD",
+        "BN",
         "KH",
         "CN",
         "GU",
@@ -21359,7 +21362,7 @@
         "TH",
         "VN"
       ],
-      "coverage_flags": "🇦🇺 🇧🇩 🇰🇭 🇨🇳 🇬🇺 🇭🇰 🇮🇳 🇮🇩 🇯🇵 🇱🇦 🇲🇴 🇲🇾 🇳🇿 🇲🇵 🇵🇭 🇸🇬 🇰🇷 🇱🇰 🇹🇼 🇹🇭 🇻🇳",
+      "coverage_flags": "🇦🇺 🇧🇩 🇧🇳 🇰🇭 🇨🇳 🇬🇺 🇭🇰 🇮🇳 🇮🇩 🇯🇵 🇱🇦 🇲🇴 🇲🇾 🇳🇿 🇲🇵 🇵🇭 🇸🇬 🇰🇷 🇱🇰 🇹🇼 🇹🇭 🇻🇳",
       "data_gb": 7,
       "validity_days": 30,
       "price": 2200,
@@ -54090,10 +54093,11 @@
       "package_id": "616f8ef6-6874-457d-889b-098b7ed1fc33",
       "name": "APAC 34 GB Yearly",
       "country_code": "AU",
-      "region": "AU, BD, KH, CN, GU, HK, IN, ID, JP, LA, MO, MY, NZ, MP, PH, SG, KR, LK, TW, TH, VN",
+      "region": "AU, BD, BN, KH, CN, GU, HK, IN, ID, JP, LA, MO, MY, NZ, MP, PH, SG, KR, LK, TW, TH, VN",
       "coverage_country_codes": [
         "AU",
         "BD",
+        "BN",
         "KH",
         "CN",
         "GU",
@@ -54114,7 +54118,7 @@
         "TH",
         "VN"
       ],
-      "coverage_flags": "🇦🇺 🇧🇩 🇰🇭 🇨🇳 🇬🇺 🇭🇰 🇮🇳 🇮🇩 🇯🇵 🇱🇦 🇲🇴 🇲🇾 🇳🇿 🇲🇵 🇵🇭 🇸🇬 🇰🇷 🇱🇰 🇹🇼 🇹🇭 🇻🇳",
+      "coverage_flags": "🇦🇺 🇧🇩 🇧🇳 🇰🇭 🇨🇳 🇬🇺 🇭🇰 🇮🇳 🇮🇩 🇯🇵 🇱🇦 🇲🇴 🇲🇾 🇳🇿 🇲🇵 🇵🇭 🇸🇬 🇰🇷 🇱🇰 🇹🇼 🇹🇭 🇻🇳",
       "data_gb": 34,
       "validity_days": 365,
       "price": 10450,
