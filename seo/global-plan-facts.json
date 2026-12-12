@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "source": "production-public-api?market=global",
  "countries": {
   "AD": {
@@ -1648,7 +1648,6 @@
    ],
    "daily": {
     "gb_per_day": [
-     0.49,
      1,
      2,
      3,
@@ -10165,7 +10164,6 @@
      5,
      10,
      20,
-     25,
      50,
      100
     ],

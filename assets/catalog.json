@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T12:00:48.073Z",
+  "generated_at": "2026-12-12T11:14:42.682Z",
   "source": "production-public-api",
-  "package_count": 2523,
+  "package_count": 2521,
   "packages": [
     {
       "package_id": "000e202d-5c3d-438c-8761-ba20502b8b7a",
@@ -19586,7 +19586,7 @@
       "coverage_flags": "🇧🇷",
       "data_gb": 0,
       "validity_days": null,
-      "price": 1050,
+      "price": 1000,
       "networks": [
         {
           "operator": "TIM",
@@ -19622,27 +19622,27 @@
       "term_prices": [
         {
           "days": 3,
-          "price": 2650
+          "price": 2550
         },
         {
           "days": 5,
-          "price": 4200
+          "price": 3650
         },
         {
           "days": 7,
-          "price": 5850
+          "price": 5100
         },
         {
           "days": 10,
-          "price": 8100
+          "price": 7000
         },
         {
           "days": 15,
-          "price": 12150
+          "price": 10500
         },
         {
           "days": 30,
-          "price": 22350
+          "price": 19350
         }
       ]
     },
@@ -37624,7 +37624,7 @@
       "coverage_flags": "🇧🇷",
       "data_gb": 3,
       "validity_days": 15,
-      "price": 800,
+      "price": 700,
       "networks": [
         {
           "operator": "TIM",
@@ -40213,77 +40213,6 @@
       "sellable_days": []
     },
     {
-      "package_id": "46ac4e82-f906-49d3-a140-60bab895a18c",
-      "name": "Brazil 2GB/Day FUP1Mbps",
-      "country_code": "BR",
-      "region": "BR",
-      "coverage_country_codes": [
-        "BR"
-      ],
-      "coverage_flags": "🇧🇷",
-      "data_gb": 0,
-      "validity_days": null,
-      "price": 650,
-      "networks": [
-        {
-          "operator": "TIM",
-          "type": "5G"
-        }
-      ],
-      "network_technologies": [
-        "5G"
-      ],
-      "speed": "5G",
-      "speed_note": "",
-      "fup_policy": "1 Mbps",
-      "hotspot_supported": null,
-      "activation_policy": "unknown",
-      "topup_available": true,
-      "ip_export": [
-        "BE"
-      ],
-      "plan_type": "DAILY",
-      "daily_gb": 2,
-      "daily_term_mode": "PER_DAY",
-      "daily_throttle_label": "1 Mbps",
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": [
-        3,
-        5,
-        7,
-        10,
-        15,
-        30
-      ],
-      "term_prices": [
-        {
-          "days": 3,
-          "price": 1600
-        },
-        {
-          "days": 5,
-          "price": 2550
-        },
-        {
-          "days": 7,
-          "price": 3150
-        },
-        {
-          "days": 10,
-          "price": 4350
-        },
-        {
-          "days": 15,
-          "price": 6500
-        },
-        {
-          "days": 30,
-          "price": 11900
-        }
-      ]
-    },
-    {
       "package_id": "46b6483d-28e0-48b2-840b-f08fc3d3f817",
       "name": "Sweden 2GB/Day",
       "country_code": "SE",
@@ -40902,77 +40831,6 @@
       "daily_throttle_continues": false,
       "daily_reset_confirmed": false,
       "sellable_days": []
-    },
-    {
-      "package_id": "4766816b-1cd5-4593-9147-c2343d8eaa22",
-      "name": "Brazil 1GB/Day FUP1Mbps",
-      "country_code": "BR",
-      "region": "BR",
-      "coverage_country_codes": [
-        "BR"
-      ],
-      "coverage_flags": "🇧🇷",
-      "data_gb": 0,
-      "validity_days": null,
-      "price": 350,
-      "networks": [
-        {
-          "operator": "TIM",
-          "type": "5G"
-        }
-      ],
-      "network_technologies": [
-        "5G"
-      ],
-      "speed": "5G",
-      "speed_note": "",
-      "fup_policy": "1 Mbps",
-      "hotspot_supported": null,
-      "activation_policy": "unknown",
-      "topup_available": true,
-      "ip_export": [
-        "BE"
-      ],
-      "plan_type": "DAILY",
-      "daily_gb": 1,
-      "daily_term_mode": "PER_DAY",
-      "daily_throttle_label": "1 Mbps",
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": [
-        3,
-        5,
-        7,
-        10,
-        15,
-        30
-      ],
-      "term_prices": [
-        {
-          "days": 3,
-          "price": 950
-        },
-        {
-          "days": 5,
-          "price": 1400
-        },
-        {
-          "days": 7,
-          "price": 1900
-        },
-        {
-          "days": 10,
-          "price": 2650
-        },
-        {
-          "days": 15,
-          "price": 3500
-        },
-        {
-          "days": 30,
-          "price": 6450
-        }
-      ]
     },
     {
       "package_id": "47a1a275-2308-4886-b509-438e0cbeb17e",
@@ -54516,7 +54374,7 @@
       "coverage_flags": "🇧🇷",
       "data_gb": 10,
       "validity_days": 30,
-      "price": 2250,
+      "price": 1650,
       "networks": [
         {
           "operator": "TIM",
@@ -80671,7 +80529,7 @@
       "coverage_flags": "🇧🇷",
       "data_gb": 5,
       "validity_days": 30,
-      "price": 1200,
+      "price": 1150,
       "networks": [
         {
           "operator": "TIM",
@@ -81692,7 +81550,7 @@
       "coverage_flags": "🇧🇷",
       "data_gb": 0,
       "validity_days": null,
-      "price": 2050,
+      "price": 1400,
       "networks": [
         {
           "operator": "TIM",
@@ -81728,27 +81586,27 @@
       "term_prices": [
         {
           "days": 3,
-          "price": 5250
+          "price": 3550
         },
         {
           "days": 5,
-          "price": 8400
+          "price": 5700
         },
         {
           "days": 7,
-          "price": 11700
+          "price": 7950
         },
         {
           "days": 10,
-          "price": 16200
+          "price": 11000
         },
         {
           "days": 15,
-          "price": 24300
+          "price": 16450
         },
         {
           "days": 30,
-          "price": 44700
+          "price": 30350
         }
       ]
     },
@@ -88081,7 +87939,7 @@
       "coverage_flags": "🇹🇷",
       "data_gb": 20,
       "validity_days": 30,
-      "price": 1100,
+      "price": 1050,
       "networks": [
         {
           "operator": "Vodafone",
@@ -94360,7 +94218,7 @@
       "coverage_flags": "🇹🇷",
       "data_gb": 50,
       "validity_days": 30,
-      "price": 2750,
+      "price": 2550,
       "networks": [
         {
           "operator": "Vodafone",
@@ -98147,7 +98005,7 @@
       "coverage_flags": "🇧🇷",
       "data_gb": 0,
       "validity_days": null,
-      "price": 850,
+      "price": 800,
       "networks": [
         {
           "operator": "TIM",
@@ -98183,27 +98041,27 @@
       "term_prices": [
         {
           "days": 3,
-          "price": 2200
+          "price": 2000
         },
         {
           "days": 5,
-          "price": 3100
+          "price": 2800
         },
         {
           "days": 7,
-          "price": 4350
+          "price": 3900
         },
         {
           "days": 10,
-          "price": 6000
+          "price": 5400
         },
         {
           "days": 15,
-          "price": 8950
+          "price": 8100
         },
         {
           "days": 30,
-          "price": 16500
+          "price": 14900
         }
       ]
     },
@@ -100188,7 +100046,7 @@
       "coverage_flags": "🇧🇷",
       "data_gb": 50,
       "validity_days": 30,
-      "price": 8400,
+      "price": 6750,
       "networks": [
         {
           "operator": "TIM",
@@ -102446,6 +102304,77 @@
         {
           "days": 30,
           "price": 30000
+        }
+      ]
+    },
+    {
+      "package_id": "b41d023d-468e-4c77-94a6-47ac4d875c04",
+      "name": "Brazil 1GB/Day",
+      "country_code": "BR",
+      "region": "BR",
+      "coverage_country_codes": [
+        "BR"
+      ],
+      "coverage_flags": "🇧🇷",
+      "data_gb": 0,
+      "validity_days": null,
+      "price": 250,
+      "networks": [
+        {
+          "operator": "TIM",
+          "type": "5G"
+        }
+      ],
+      "network_technologies": [
+        "5G"
+      ],
+      "speed": "5G",
+      "speed_note": "",
+      "fup_policy": "512 Kbps",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "BE"
+      ],
+      "plan_type": "DAILY",
+      "daily_gb": 1,
+      "daily_term_mode": "PER_DAY",
+      "daily_throttle_label": "512 Kbps",
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": [
+        3,
+        5,
+        7,
+        10,
+        15,
+        30
+      ],
+      "term_prices": [
+        {
+          "days": 3,
+          "price": 650
+        },
+        {
+          "days": 5,
+          "price": 1050
+        },
+        {
+          "days": 7,
+          "price": 1300
+        },
+        {
+          "days": 10,
+          "price": 1800
+        },
+        {
+          "days": 15,
+          "price": 2700
+        },
+        {
+          "days": 30,
+          "price": 4450
         }
       ]
     },
@@ -109759,38 +109688,6 @@
       "ip_export": [
         "BE"
       ],
-      "plan_type": "FIXED_VOLUME",
-      "daily_gb": null,
-      "daily_term_mode": null,
-      "daily_throttle_label": null,
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": []
-    },
-    {
-      "package_id": "c0883db8-037a-4abb-8460-63de7528b3f2",
-      "name": "Turkey 25 GB",
-      "country_code": "TR",
-      "region": "TR",
-      "coverage_country_codes": [
-        "TR"
-      ],
-      "coverage_flags": "🇹🇷",
-      "data_gb": 25,
-      "validity_days": 30,
-      "price": 2550,
-      "networks": [],
-      "network_technologies": [
-        "4G",
-        "5G"
-      ],
-      "speed": "",
-      "speed_note": "Full data speeds - no daily limits, no throttling",
-      "fup_policy": "",
-      "hotspot_supported": true,
-      "activation_policy": "first_data_usage",
-      "topup_available": true,
-      "ip_export": [],
       "plan_type": "FIXED_VOLUME",
       "daily_gb": null,
       "daily_term_mode": null,
@@ -130416,6 +130313,77 @@
       "sellable_days": []
     },
     {
+      "package_id": "e2634868-fc56-47aa-9720-5ac7fe2b9057",
+      "name": "Brazil 2GB/Day",
+      "country_code": "BR",
+      "region": "BR",
+      "coverage_country_codes": [
+        "BR"
+      ],
+      "coverage_flags": "🇧🇷",
+      "data_gb": 0,
+      "validity_days": null,
+      "price": 400,
+      "networks": [
+        {
+          "operator": "TIM",
+          "type": "5G"
+        }
+      ],
+      "network_technologies": [
+        "5G"
+      ],
+      "speed": "5G",
+      "speed_note": "",
+      "fup_policy": "512 Kbps",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "BE"
+      ],
+      "plan_type": "DAILY",
+      "daily_gb": 2,
+      "daily_term_mode": "PER_DAY",
+      "daily_throttle_label": "512 Kbps",
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": [
+        3,
+        5,
+        7,
+        10,
+        15,
+        30
+      ],
+      "term_prices": [
+        {
+          "days": 3,
+          "price": 1050
+        },
+        {
+          "days": 5,
+          "price": 1650
+        },
+        {
+          "days": 7,
+          "price": 2300
+        },
+        {
+          "days": 10,
+          "price": 2850
+        },
+        {
+          "days": 15,
+          "price": 4250
+        },
+        {
+          "days": 30,
+          "price": 7750
+        }
+      ]
+    },
+    {
       "package_id": "e27108ae-a626-400e-a7bc-0aa689d8ed0f",
       "name": "Ecuador 3GB/Day FUP1Mbps",
       "country_code": "EC",
@@ -130573,7 +130541,7 @@
       "coverage_flags": "🇧🇷",
       "data_gb": 3,
       "validity_days": 30,
-      "price": 850,
+      "price": 750,
       "networks": [
         {
           "operator": "TIM",
@@ -135000,7 +134968,7 @@
       "coverage_flags": "🇧🇷",
       "data_gb": 20,
       "validity_days": 30,
-      "price": 3850,
+      "price": 2700,
       "networks": [
         {
           "operator": "TIM",
@@ -137288,77 +137256,6 @@
       "daily_throttle_continues": false,
       "daily_reset_confirmed": false,
       "sellable_days": []
-    },
-    {
-      "package_id": "eee1db34-2db9-4e17-bb00-eefb4e692329",
-      "name": "Brazil 500MB/Day",
-      "country_code": "BR",
-      "region": "BR",
-      "coverage_country_codes": [
-        "BR"
-      ],
-      "coverage_flags": "🇧🇷",
-      "data_gb": 0,
-      "validity_days": null,
-      "price": 250,
-      "networks": [
-        {
-          "operator": "TIM",
-          "type": "5G"
-        }
-      ],
-      "network_technologies": [
-        "5G"
-      ],
-      "speed": "5G",
-      "speed_note": "",
-      "fup_policy": "512 Kbps",
-      "hotspot_supported": null,
-      "activation_policy": "unknown",
-      "topup_available": false,
-      "ip_export": [
-        "BE"
-      ],
-      "plan_type": "DAILY",
-      "daily_gb": 0.49,
-      "daily_term_mode": "PER_DAY",
-      "daily_throttle_label": "512 Kbps",
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": [
-        3,
-        5,
-        7,
-        10,
-        15,
-        30
-      ],
-      "term_prices": [
-        {
-          "days": 3,
-          "price": 700
-        },
-        {
-          "days": 5,
-          "price": 1100
-        },
-        {
-          "days": 7,
-          "price": 1400
-        },
-        {
-          "days": 10,
-          "price": 1900
-        },
-        {
-          "days": 15,
-          "price": 2850
-        },
-        {
-          "days": 30,
-          "price": 4650
-        }
-      ]
     },
     {
       "package_id": "eee441e6-8f60-4cff-91e7-9e883666a97d",
@@ -147837,9 +147734,8 @@
           "36cda6cd-0eca-4d96-83f8-b2fd886a01cf"
         ],
         "daily": [
-          "eee1db34-2db9-4e17-bb00-eefb4e692329",
-          "4766816b-1cd5-4593-9147-c2343d8eaa22",
-          "46ac4e82-f906-49d3-a140-60bab895a18c",
+          "b41d023d-468e-4c77-94a6-47ac4d875c04",
+          "e2634868-fc56-47aa-9720-5ac7fe2b9057",
           "adb26884-a92b-44a0-9cf2-41421ecc83b3",
           "1ee76b09-a52f-4614-9a90-1195a22dec73",
           "91d4299e-13a8-47c2-94f6-ba8807b71fb0",
@@ -152129,7 +152025,6 @@
           "30af17ab-4296-4e28-b47e-e3e400af8e69",
           "3a625917-2e7a-439a-8c9e-f410a5bd448f",
           "9b820c0e-a3e6-4c3a-a738-9e31f3b93c05",
-          "c0883db8-037a-4abb-8460-63de7528b3f2",
           "a6fde672-f79b-4bbf-9c6d-86235f5e168e",
           "1358b019-2903-4f56-a3af-3a67adae0d79",
           "70e2f206-15bf-4b5b-85e4-9d0bc901b8ca"
