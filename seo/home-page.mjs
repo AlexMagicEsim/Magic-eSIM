@@ -21,7 +21,7 @@ const LANG_ROUTE = `<!-- Before everything else: the first look at «/» in the 
 <script src="/assets/lang-route.js"></script>
 `;
 
-export function homePage({ L, P, HOME, CAT, GB, SITE, C, t, a, esc, json, header, twins, PAYBAR, FOOTER, POPULAR, QUICK, GUIDES, PHONE,
+export function homePage({ L, P, HOME, CAT, GB, SITE, C, t, a, esc, json, header, twins, PAYBAR, FOOTER, POPULAR, QUICK, GUIDES, PHONE, PASS_FLAGS,
   HEAD_ICONS, FONT_PRELOAD, LOGO_ONCE_SCRIPT_MOTION, cspMeta, indexing }) {
   return `<!doctype html>
 <html lang="${L.htmlLang}">
@@ -131,13 +131,13 @@ ${QUICK.map((c) => `          <a href="${CAT}${c.slug}/"><img class="flag" src="
               <div class="dp-main">
             <svg class="dp-guilloche" viewBox="0 0 262 232" preserveAspectRatio="none"><g fill="none" stroke="#3866d9" stroke-opacity=".07"><path d="M-10 40c40-24 80 24 120 0s80 24 120 0 80 24 120 0"/><path d="M-10 56c40-24 80 24 120 0s80 24 120 0 80 24 120 0"/><path d="M-10 72c40-24 80 24 120 0s80 24 120 0 80 24 120 0"/><path d="M-10 88c40-24 80 24 120 0s80 24 120 0 80 24 120 0"/><path d="M-10 104c40-24 80 24 120 0s80 24 120 0 80 24 120 0"/></g></svg>
                 <div class="dp-row">
-                  <img class="dp-logo" src="/assets/magic-esim-logo-header.png" alt="" width="185" height="140">
+                  <img class="dp-logo" src="/assets/magic-esim-logo-header.png" alt="Magic eSIM" width="185" height="140">
                   <span class="dp-chip"><i></i>eSIM</span>
                 </div>
                 <div class="dp-title">${C.homeArtTitle}</div>
                 <div class="dp-fields">
                   <div><span>${C.homeArtCoverage}</span><b>${C.homeArtCoverageValue}</b></div>
-                  <div class="dp-flags"><img src="/assets/flags/jp.svg" alt=""><img src="/assets/flags/it.svg" alt=""><img src="/assets/flags/th.svg" alt=""><img src="/assets/flags/us.svg" alt=""></div>
+                  <div class="dp-flags">${PASS_FLAGS.map((f) => `<img src="/assets/flags/${f.iso.toLowerCase()}.svg" alt="${esc(f.name)}">`).join('')}</div>
                   <div class="dp-type"><span>${C.homeArtType}</span><b>eSIM</b></div>
                 </div>
               </div>

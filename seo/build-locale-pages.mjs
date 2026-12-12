@@ -1491,7 +1491,13 @@ ${cluster.map((l) => `<link rel="alternate" hreflang="${l.hreflang}" href="${hom
   return { alternates, ogAlternates, robots: HOME_INDEX };
 }
 
+/* The home Data Pass's example flags. Each image carries its country's name in the page's language: the pass sits in an
+ * aria-hidden block (assistive technology skips it whatever the alt says), but crawlers read images one by one and
+ * report an empty alt outside a link as missing (Bing Webmaster Tools, 2026-12-12; seo/test-img-alt.mjs). */
+const PASS_FLAG_CODES = Object.freeze(['JP', 'IT', 'TH', 'US']);
+
 function homePage(list = countries()) {
+  const PASS_FLAGS = PASS_FLAG_CODES.map((iso) => ({ iso, name: countryName(iso, L.code) }));
   const byIso = new Map(list.map((c) => [c.iso, c]));
   const QUICK = C.quick.map((iso) => {
     const c = byIso.get(iso);
@@ -1499,7 +1505,7 @@ function homePage(list = countries()) {
     return c;
   });
   return renderHome({ L, P, SITE, C, t, a, esc, json: (v) => JSON.stringify(String(v)), header, twins: twin({ kind: 'home' }), HOME, CAT, GB,
-    PAYBAR, FOOTER, POPULAR, QUICK, GUIDES, HEAD_ICONS, FONT_PRELOAD, LOGO_ONCE_SCRIPT_MOTION, cspMeta, indexing: homeIndexing(), PHONE });
+    PAYBAR, FOOTER, POPULAR, QUICK, GUIDES, HEAD_ICONS, FONT_PRELOAD, LOGO_ONCE_SCRIPT_MOTION, cspMeta, indexing: homeIndexing(), PHONE, PASS_FLAGS });
 }
 
   /** Write every page of this language. The script first: the pages stamp asset versions from file contents. */
