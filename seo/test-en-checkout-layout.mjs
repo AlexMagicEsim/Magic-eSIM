@@ -40,7 +40,7 @@ test('the step indicator is decoration: three steps, hidden from assistive techn
 });
 
 test('the summary names the page\'s country with its flag', () => {
-  assert.match(WIN, /<div class="co-sum-head"><img class="co-flag" src="\/assets\/flags\/th\.svg" alt="" width="36" height="27"><span>eSIM for Thailand<\/span><\/div>/);
+  assert.match(WIN, /<div class="co-sum-head"><img class="co-flag" src="\/assets\/flags\/th\.svg" alt="Thailand" width="36" height="27"><span>eSIM for Thailand<\/span><\/div>/);
 });
 
 test('the checkout styles live in en/checkout.css only, reach nothing outside, and style nothing unused', () => {
