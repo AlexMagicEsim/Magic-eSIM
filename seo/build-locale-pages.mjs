@@ -673,7 +673,7 @@ const modal = (c) => `<div class="overlay" id="checkout" hidden>
       <p data-i18n="pay.unavailableBody">${t('pay.unavailableBody')}</p>
     </div>
     <section class="co-sum" aria-label="${C.yourPlan}">
-      <div class="co-sum-head"><img class="co-flag" src="/assets/flags/${c.iso.toLowerCase()}.svg" alt="" width="36" height="27"><span>${C.esimFor(esc(c.name))}</span></div>
+      <div class="co-sum-head"><img class="co-flag" src="/assets/flags/${c.iso.toLowerCase()}.svg" alt="${esc(c.name)}" width="36" height="27"><span>${C.esimFor(esc(c.name))}</span></div>
       <div class="rows">
         <div><span data-i18n="checkout.coverage">${t('checkout.coverage')}</span><b id="coCoverage">—</b></div>
         <div><span data-i18n="checkout.data">${t('checkout.data')}</span><b id="coData">—</b></div>
@@ -835,7 +835,7 @@ ${PAYBAR}
     <div class="wrap">
       <p class="crumbs"><a href="${HOME}">Magic eSIM</a> › <a href="${CAT}" data-i18n="nav.destinations">${t('nav.destinations')}</a> › ${name}</p>
       <div class="cp-title">
-        <img class="cp-flag" src="/assets/flags/${c.iso.toLowerCase()}.svg" alt="" width="72" height="54">
+        <img class="cp-flag" src="/assets/flags/${c.iso.toLowerCase()}.svg" alt="${name}" width="72" height="54">
         <div>
           <h1>${C.esimFor(name)}</h1>
           <p class="lead">${lead}</p>

@@ -82,7 +82,7 @@ test('the payment bar, then the hero, then the plans — nothing purchasable bef
 });
 
 test('the hero: flag, name, a plain line, and a way back to the destinations', () => {
-  assert.match(JP, /<img class="cp-flag" src="\/assets\/flags\/jp\.svg" alt="" width="72" height="54">/);
+  assert.match(JP, /<img class="cp-flag" src="\/assets\/flags\/jp\.svg" alt="Japan" width="72" height="54">/);
   assert.match(JP, /<h1>eSIM for Japan<\/h1>/);
   // Japan has authored text (seo/content-en/japan.json): its lead is the file's; the template lead is a page without one
   const escHtml = (t) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');

@@ -1,11 +1,15 @@
 /* Every image of every PUBLISHED page has an alt, and an empty one only where it is truly decorative (Bing Webmaster
- * Tools, 2026-12-12: five images of the home's Data Pass reported without alternative text).
+ * Tools, 2026-12-12: five images of the home's Data Pass reported without alternative text; then the full scan: 199 country
+ * pages, each with two flags outside any link — the hero flag beside the H1 and the checkout summary's flag).
  *
  * Rules, on the Pages artifact (what the site serves):
  *  - every <img> carries an alt attribute;
- *  - alt="" only where the same words stand next to the image: a flag inside a link that names its country, a flag
- *    beside the country heading or checkout summary (`flag`, `cp-flag`, `co-flag`), or the Metrika counter pixel;
- *  - the home's Data Pass names its logo (Magic eSIM) and each example flag's country in the page's language. */
+ *  - alt="" only inside a link whose own text names the image (a flag in a destination list) or on the Metrika counter
+ *    pixel — Bing reports every other empty alt, and the region pages' 50-odd linked flags it did NOT report prove the
+ *    line it draws;
+ *  - the home's Data Pass names its logo (Magic eSIM) and each example flag's country in the page's language;
+ *  - every country page, in every language built, names its country on both flags (hero + checkout summary), in the
+ *    page's language — the flag is the page's one picture of the destination. */
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { mkdtempSync, rmSync, readdirSync, statSync, readFileSync } from 'node:fs';
@@ -31,8 +35,6 @@ function htmlFiles(dir, rel = '') {
   return out;
 }
 
-const DECORATIVE_CLASSES = ['flag', 'cp-flag', 'co-flag'];
-
 /** The images of a page that break the rules, as short descriptions. */
 function altProblems(html) {
   const problems = [];
@@ -50,9 +52,7 @@ function altProblems(html) {
     const tag = m[0];
     if (!/\salt=""/.test(tag)) continue;
     const src = (tag.match(/\ssrc="([^"]*)"/) || [])[1] || '';
-    const cls = ((tag.match(/\sclass="([^"]*)"/) || [])[1] || '').split(/\s+/);
     if (src.startsWith('https://mc.yandex.ru/watch/')) continue;
-    if (cls.some((c) => DECORATIVE_CLASSES.includes(c))) continue;
     problems.push(`empty alt outside a link: ${tag.slice(0, 120)}`);
   }
   return problems;
@@ -62,7 +62,10 @@ test('negative control: the rule reports a missing alt and an empty alt with no 
   assert.equal(altProblems('<img src="/a.png">').length, 1);
   assert.equal(altProblems('<div><img src="/assets/flags/jp.svg" alt=""></div>').length, 1);
   assert.deepEqual(altProblems('<a href="/x/"><img class="flag" src="/f.svg" alt="">Japan</a>'), []);
-  assert.deepEqual(altProblems('<img class="cp-flag" src="/f.svg" alt=""><h1>eSIM for Japan</h1>'), []);
+  // what Bing reported on 199 country pages: the hero flag and the checkout summary's flag, outside any link
+  assert.equal(altProblems('<img class="cp-flag" src="/f.svg" alt=""><h1>eSIM for Japan</h1>').length, 1);
+  assert.equal(altProblems('<div class="co-sum-head"><img class="co-flag" src="/f.svg" alt=""><span>eSIM for Japan</span></div>').length, 1);
+  assert.equal(altProblems('<a href="/x/"><img class="flag" src="/f.svg" alt=""></a>').length, 1, 'a link with no text names nothing');
   assert.deepEqual(altProblems('<img src="/logo.png" alt="Magic eSIM">'), []);
 });
 
@@ -84,4 +87,28 @@ test('the home\'s Data Pass names its logo and its example flags in the page\'s 
     assert.equal(alts.length, 4, file);
     for (const [, iso, alt] of alts) assert.equal(alt, countryName(iso.toUpperCase(), lang), `${file} ${iso}`);
   }
+});
+
+test('every country page names its country on both flags, in the page\'s language, in every language built', () => {
+  const langs = [['destinations', 'en'], ['es/esim', 'es'], ['de/esim', 'de'], ['fr/esim', 'fr'], ['zh/esim', 'zh-Hans'], ['ko/esim', 'ko']];
+  const slugs = readdirSync(join(ROOT, 'destinations')).filter((n) => statSync(join(ROOT, 'destinations', n)).isDirectory());
+  let pages = 0;
+  for (const [dir, lang] of langs) {
+    for (const slug of slugs) {
+      const file = join(dir, slug, 'index.html');
+      let html;
+      try { html = readFileSync(join(ROOT, file), 'utf8'); } catch { continue; }
+      const iso = (html.match(/<body data-iso="([A-Z]{2})"/) || [])[1];
+      if (!iso) continue; // a region page: its flags sit inside the links that name them
+      pages++;
+      const name = countryName(iso, lang).replace(/&/g, '&amp;').replace(/"/g, '&quot;');
+      for (const cls of ['cp-flag', 'co-flag']) {
+        const tags = html.match(new RegExp(`<img class="${cls}" [^>]*>`, 'g')) || [];
+        assert.equal(tags.length, 1, `${file} ${cls}`);
+        assert.ok(tags[0].includes(` src="/assets/flags/${iso.toLowerCase()}.svg" `), `${file} ${cls} src`);
+        assert.ok(tags[0].includes(` alt="${name}" `), `${file} ${cls}: ${tags[0]}`);
+      }
+    }
+  }
+  assert.ok(pages >= 6 * 190, `country pages checked: ${pages}`);
 });
