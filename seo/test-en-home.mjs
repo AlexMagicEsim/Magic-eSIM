@@ -208,7 +208,7 @@ const ART = HOME.slice(HOME.indexOf('<div class="hero-art"'), HOME.indexOf('</se
 
 test('the hero illustration is the Data Pass: decorative, the real logo, the brand\'s own facts only', () => {
   assert.match(ART, /^<div class="hero-art" aria-hidden="true">/, 'hidden from assistive technology');
-  assert.match(ART, /<img class="dp-logo" src="\/assets\/magic-esim-logo-header\.png" alt=""/, 'the production logo with a transparent ground, unchanged');
+  assert.match(ART, /<img class="dp-logo" src="\/assets\/magic-esim-logo-header\.png" alt="Magic eSIM"/, 'the production logo with a transparent ground, named for crawlers (seo/test-img-alt.mjs)');
   const text = ART.replace(/<svg[\s\S]*?<\/svg>/g, ' ').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
   for (const s of ['eSIM', 'Data pass', 'Coverage', '190+ destinations', 'Type', 'Install by QR code']) {
     assert.ok(text.includes(s), `«${s}» is on the pass`);

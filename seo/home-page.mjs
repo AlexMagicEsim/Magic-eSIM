@@ -13,6 +13,7 @@
 
 import { siteI18nBundle } from './site-i18n-bundle.mjs';
 import { SELLER_ID } from './seller-entity.mjs';
+import { countryName } from './country-names-i18n.mjs';
 
 /* The site root «/» is the English home since the EN-root migration (owner, 2026-11-07), and only it carries
  * assets/lang-route.js, first in <head>: a first visit in another published browser language is sent to that
@@ -20,6 +21,11 @@ import { SELLER_ID } from './seller-entity.mjs';
 const LANG_ROUTE = `<!-- Before everything else: the first look at «/» in the visitor's language — assets/lang-route.js -->
 <script src="/assets/lang-route.js"></script>
 `;
+
+/* The Data Pass's example flags. Each image carries its country's name in the page's language: the pass sits in an
+ * aria-hidden block (assistive technology skips it whatever the alt says), but crawlers read images one by one and
+ * report an empty alt outside a link as missing (Bing Webmaster Tools, 2026-12-12). The logo carries the brand's name. */
+const DP_FLAGS = Object.freeze(['JP', 'IT', 'TH', 'US']);
 
 export function homePage({ L, P, HOME, CAT, GB, SITE, C, t, a, esc, json, header, twins, PAYBAR, FOOTER, POPULAR, QUICK, GUIDES, PHONE,
   HEAD_ICONS, FONT_PRELOAD, LOGO_ONCE_SCRIPT_MOTION, cspMeta, indexing }) {
@@ -131,13 +137,13 @@ ${QUICK.map((c) => `          <a href="${CAT}${c.slug}/"><img class="flag" src="
               <div class="dp-main">
             <svg class="dp-guilloche" viewBox="0 0 262 232" preserveAspectRatio="none"><g fill="none" stroke="#3866d9" stroke-opacity=".07"><path d="M-10 40c40-24 80 24 120 0s80 24 120 0 80 24 120 0"/><path d="M-10 56c40-24 80 24 120 0s80 24 120 0 80 24 120 0"/><path d="M-10 72c40-24 80 24 120 0s80 24 120 0 80 24 120 0"/><path d="M-10 88c40-24 80 24 120 0s80 24 120 0 80 24 120 0"/><path d="M-10 104c40-24 80 24 120 0s80 24 120 0 80 24 120 0"/></g></svg>
                 <div class="dp-row">
-                  <img class="dp-logo" src="/assets/magic-esim-logo-header.png" alt="" width="185" height="140">
+                  <img class="dp-logo" src="/assets/magic-esim-logo-header.png" alt="Magic eSIM" width="185" height="140">
                   <span class="dp-chip"><i></i>eSIM</span>
                 </div>
                 <div class="dp-title">${C.homeArtTitle}</div>
                 <div class="dp-fields">
                   <div><span>${C.homeArtCoverage}</span><b>${C.homeArtCoverageValue}</b></div>
-                  <div class="dp-flags"><img src="/assets/flags/jp.svg" alt=""><img src="/assets/flags/it.svg" alt=""><img src="/assets/flags/th.svg" alt=""><img src="/assets/flags/us.svg" alt=""></div>
+                  <div class="dp-flags">${DP_FLAGS.map((iso) => `<img src="/assets/flags/${iso.toLowerCase()}.svg" alt="${esc(countryName(iso, L.code))}">`).join('')}</div>
                   <div class="dp-type"><span>${C.homeArtType}</span><b>eSIM</b></div>
                 </div>
               </div>
