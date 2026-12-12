@@ -144,7 +144,7 @@ test('the root pages, crawler files, icons, catalogue, legal versions, verificat
   // 404.html is the site-wide 404 AND the /pay/ router — it must keep the router
   assert.match(readFileSync(join(OUT, '404.html'), 'utf8'), /\/pay\//);
   // byte-identical copies, not rewrites
-  for (const f of ['ru/index.html', '404.html', 'assets/catalog.json', 'app/core.js', 'en/legal-versions.json']) {
+  for (const f of ['ru/index.html', '404.html', 'assets/catalog.json', 'app/core.js', 'en/legal-versions.json', 'BingSiteAuth.xml']) {
     assert.ok(readFileSync(join(OUT, f)).equals(readFileSync(join(ROOT, f))), `${f} is copied byte for byte`);
   }
 });
@@ -257,6 +257,8 @@ test('negative control + rule: an unknown file in a COPY of the repository is no
 test('negative control: allowRule admits only what a rule names', () => {
   const rules = directoryRules();
   assert.equal(allowRule('index.html', rules), 'root file');
+  assert.equal(allowRule('BingSiteAuth.xml', rules), 'root file', 'the Bing ownership file is published by its exact name');
+  assert.equal(allowRule('bingsiteauth.xml', rules), null, 'only that exact name');
   assert.equal(allowRule('ru/index.html', rules), 'ru/ *.html');
   assert.equal(allowRule('iphone.html', rules), 'legacy redirect page', 'the old address is a client-side redirect page now');
   assert.equal(allowRule('esim/x/index.html', rules), null, 'only the frozen old addresses are redirect pages');
