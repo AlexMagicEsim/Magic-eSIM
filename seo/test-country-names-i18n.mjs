@@ -160,6 +160,8 @@ test('only the generators read the table — no page or shipped script imports i
     'seo/test-de-site.mjs', 'seo/test-fr-site.mjs', 'seo/test-zh-site.mjs', 'seo/test-ko-site.mjs',
     // the region pages' test checks that no page names RU/UA/BY in its own language — a test, never shipped
     'seo/test-region-pages.mjs',
+    // the home Data Pass alt test compares each flag's alt with the name in the page's language — a test, never shipped
+    'seo/test-img-alt.mjs',
     // localization QA (.claude/skills/localization-qa) compares the published names with CLDR — review tooling, no page loads it
     '.claude/skills/localization-qa/scripts/extract.mjs', '.claude/skills/localization-qa/scripts/check.mjs']);
   const SKIP = new Set(['.git', 'node_modules', 'test-results', 'playwright-report']);

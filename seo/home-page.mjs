@@ -13,7 +13,6 @@
 
 import { siteI18nBundle } from './site-i18n-bundle.mjs';
 import { SELLER_ID } from './seller-entity.mjs';
-import { countryName } from './country-names-i18n.mjs';
 
 /* The site root «/» is the English home since the EN-root migration (owner, 2026-11-07), and only it carries
  * assets/lang-route.js, first in <head>: a first visit in another published browser language is sent to that
@@ -22,12 +21,7 @@ const LANG_ROUTE = `<!-- Before everything else: the first look at «/» in the 
 <script src="/assets/lang-route.js"></script>
 `;
 
-/* The Data Pass's example flags. Each image carries its country's name in the page's language: the pass sits in an
- * aria-hidden block (assistive technology skips it whatever the alt says), but crawlers read images one by one and
- * report an empty alt outside a link as missing (Bing Webmaster Tools, 2026-12-12). The logo carries the brand's name. */
-const DP_FLAGS = Object.freeze(['JP', 'IT', 'TH', 'US']);
-
-export function homePage({ L, P, HOME, CAT, GB, SITE, C, t, a, esc, json, header, twins, PAYBAR, FOOTER, POPULAR, QUICK, GUIDES, PHONE,
+export function homePage({ L, P, HOME, CAT, GB, SITE, C, t, a, esc, json, header, twins, PAYBAR, FOOTER, POPULAR, QUICK, GUIDES, PHONE, PASS_FLAGS,
   HEAD_ICONS, FONT_PRELOAD, LOGO_ONCE_SCRIPT_MOTION, cspMeta, indexing }) {
   return `<!doctype html>
 <html lang="${L.htmlLang}">
@@ -143,7 +137,7 @@ ${QUICK.map((c) => `          <a href="${CAT}${c.slug}/"><img class="flag" src="
                 <div class="dp-title">${C.homeArtTitle}</div>
                 <div class="dp-fields">
                   <div><span>${C.homeArtCoverage}</span><b>${C.homeArtCoverageValue}</b></div>
-                  <div class="dp-flags">${DP_FLAGS.map((iso) => `<img src="/assets/flags/${iso.toLowerCase()}.svg" alt="${esc(countryName(iso, L.code))}">`).join('')}</div>
+                  <div class="dp-flags">${PASS_FLAGS.map((f) => `<img src="/assets/flags/${f.iso.toLowerCase()}.svg" alt="${esc(f.name)}">`).join('')}</div>
                   <div class="dp-type"><span>${C.homeArtType}</span><b>eSIM</b></div>
                 </div>
               </div>
