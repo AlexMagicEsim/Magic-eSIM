@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T21:01:42.504Z",
+  "generated_at": "2026-12-12T22:21:43.892Z",
   "source": "production-public-api",
   "package_count": 2521,
   "packages": [
@@ -27537,6 +27537,49 @@
         "FR",
         "NL",
         "UK"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
+      "package_id": "2fccd3f1-2685-413c-ade1-dbdcd6757a96",
+      "name": "Turkey 3GB 15Days Premium",
+      "country_code": "TR",
+      "region": "TR",
+      "coverage_country_codes": [
+        "TR"
+      ],
+      "coverage_flags": "🇹🇷",
+      "data_gb": 3,
+      "validity_days": 15,
+      "price": 300,
+      "networks": [
+        {
+          "operator": "Vodafone",
+          "type": "5G"
+        },
+        {
+          "operator": "Avea/Türk Telekom",
+          "type": "5G"
+        }
+      ],
+      "network_technologies": [
+        "5G"
+      ],
+      "speed": "5G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "NL",
+        "FR"
       ],
       "plan_type": "FIXED_VOLUME",
       "daily_gb": null,
@@ -95344,49 +95387,6 @@
       ]
     },
     {
-      "package_id": "a8fc2ace-4568-4436-a446-5460b3d064b1",
-      "name": "Turkey 3GB 15Days",
-      "country_code": "TR",
-      "region": "TR",
-      "coverage_country_codes": [
-        "TR"
-      ],
-      "coverage_flags": "🇹🇷",
-      "data_gb": 3,
-      "validity_days": 15,
-      "price": 300,
-      "networks": [
-        {
-          "operator": "Vodafone",
-          "type": "5G"
-        },
-        {
-          "operator": "Avea/Türk Telekom",
-          "type": "5G"
-        }
-      ],
-      "network_technologies": [
-        "5G"
-      ],
-      "speed": "5G",
-      "speed_note": "",
-      "fup_policy": "",
-      "hotspot_supported": null,
-      "activation_policy": "unknown",
-      "topup_available": true,
-      "ip_export": [
-        "NL",
-        "FR"
-      ],
-      "plan_type": "FIXED_VOLUME",
-      "daily_gb": null,
-      "daily_term_mode": null,
-      "daily_throttle_label": null,
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": []
-    },
-    {
       "package_id": "a8fc37df-bd1c-401a-b770-ebad336fa07b",
       "name": "Panama 2 GB",
       "country_code": "PA",
@@ -152020,7 +152020,7 @@
         "local": [
           "2335b080-3394-4117-962a-6f032b69a246",
           "b60df4a0-fb94-4bf0-92a4-3675747514c1",
-          "a8fc2ace-4568-4436-a446-5460b3d064b1",
+          "2fccd3f1-2685-413c-ade1-dbdcd6757a96",
           "079cf080-ed4e-4eba-a90e-39fccb9ecbe1",
           "30af17ab-4296-4e28-b47e-e3e400af8e69",
           "3a625917-2e7a-439a-8c9e-f410a5bd448f",
