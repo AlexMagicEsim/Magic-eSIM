@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T11:14:42.682Z",
+  "generated_at": "2026-12-12T21:01:42.504Z",
   "source": "production-public-api",
   "package_count": 2521,
   "packages": [
@@ -7328,86 +7328,6 @@
       "daily_throttle_continues": false,
       "daily_reset_confirmed": false,
       "sellable_days": []
-    },
-    {
-      "package_id": "0a922a8f-cb9b-4b86-b786-69287d667771",
-      "name": "Indonesia 2GB/Day FUP1Mbps (nonhkip)",
-      "country_code": "ID",
-      "region": "ID",
-      "coverage_country_codes": [
-        "ID"
-      ],
-      "coverage_flags": "🇮🇩",
-      "data_gb": 0,
-      "validity_days": null,
-      "price": 350,
-      "networks": [
-        {
-          "operator": "Telkomsel",
-          "type": "5G"
-        },
-        {
-          "operator": "XL",
-          "type": "4G"
-        },
-        {
-          "operator": "Indosat",
-          "type": "5G"
-        }
-      ],
-      "network_technologies": [
-        "4G",
-        "5G"
-      ],
-      "speed": "4G/5G",
-      "speed_note": "",
-      "fup_policy": "1 Mbps",
-      "hotspot_supported": null,
-      "activation_policy": "unknown",
-      "topup_available": true,
-      "ip_export": [
-        "SG"
-      ],
-      "plan_type": "DAILY",
-      "daily_gb": 2,
-      "daily_term_mode": "PER_DAY",
-      "daily_throttle_label": "1 Mbps",
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": [
-        3,
-        5,
-        7,
-        10,
-        15,
-        30
-      ],
-      "term_prices": [
-        {
-          "days": 3,
-          "price": 1000
-        },
-        {
-          "days": 5,
-          "price": 1450
-        },
-        {
-          "days": 7,
-          "price": 2000
-        },
-        {
-          "days": 10,
-          "price": 2800
-        },
-        {
-          "days": 15,
-          "price": 3700
-        },
-        {
-          "days": 30,
-          "price": 6800
-        }
-      ]
     },
     {
       "package_id": "0a96051c-7aab-49a7-8aec-d668d06ab5e7",
@@ -19907,86 +19827,6 @@
       "sellable_days": []
     },
     {
-      "package_id": "1f71aeff-3cd5-4525-b97c-25d3c7d1b258",
-      "name": "Indonesia 3GB/Day FUP1Mbps (nonhkip)",
-      "country_code": "ID",
-      "region": "ID",
-      "coverage_country_codes": [
-        "ID"
-      ],
-      "coverage_flags": "🇮🇩",
-      "data_gb": 0,
-      "validity_days": null,
-      "price": 500,
-      "networks": [
-        {
-          "operator": "Telkomsel",
-          "type": "5G"
-        },
-        {
-          "operator": "XL",
-          "type": "4G"
-        },
-        {
-          "operator": "Indosat",
-          "type": "5G"
-        }
-      ],
-      "network_technologies": [
-        "4G",
-        "5G"
-      ],
-      "speed": "4G/5G",
-      "speed_note": "",
-      "fup_policy": "1 Mbps",
-      "hotspot_supported": null,
-      "activation_policy": "unknown",
-      "topup_available": true,
-      "ip_export": [
-        "SG"
-      ],
-      "plan_type": "DAILY",
-      "daily_gb": 3,
-      "daily_term_mode": "PER_DAY",
-      "daily_throttle_label": "1 Mbps",
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": [
-        3,
-        5,
-        7,
-        10,
-        15,
-        30
-      ],
-      "term_prices": [
-        {
-          "days": 3,
-          "price": 1300
-        },
-        {
-          "days": 5,
-          "price": 2050
-        },
-        {
-          "days": 7,
-          "price": 2850
-        },
-        {
-          "days": 10,
-          "price": 3500
-        },
-        {
-          "days": 15,
-          "price": 5250
-        },
-        {
-          "days": 30,
-          "price": 9650
-        }
-      ]
-    },
-    {
       "package_id": "1f9fe47b-48d1-429e-a301-2ab170840ff0",
       "name": "Malawi 2GB 15Days",
       "country_code": "MW",
@@ -27825,6 +27665,86 @@
       "daily_throttle_continues": false,
       "daily_reset_confirmed": false,
       "sellable_days": []
+    },
+    {
+      "package_id": "2fead473-1d94-4c96-8912-de9bfbaec6e9",
+      "name": "Indonesia 2GB/Day",
+      "country_code": "ID",
+      "region": "ID",
+      "coverage_country_codes": [
+        "ID"
+      ],
+      "coverage_flags": "🇮🇩",
+      "data_gb": 0,
+      "validity_days": null,
+      "price": 350,
+      "networks": [
+        {
+          "operator": "Telkomsel",
+          "type": "5G"
+        },
+        {
+          "operator": "XL",
+          "type": "4G"
+        },
+        {
+          "operator": "Indosat",
+          "type": "5G"
+        }
+      ],
+      "network_technologies": [
+        "4G",
+        "5G"
+      ],
+      "speed": "4G/5G",
+      "speed_note": "",
+      "fup_policy": "512 Kbps",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "SG"
+      ],
+      "plan_type": "DAILY",
+      "daily_gb": 2,
+      "daily_term_mode": "PER_DAY",
+      "daily_throttle_label": "512 Kbps",
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": [
+        3,
+        5,
+        7,
+        10,
+        15,
+        30
+      ],
+      "term_prices": [
+        {
+          "days": 3,
+          "price": 900
+        },
+        {
+          "days": 5,
+          "price": 1300
+        },
+        {
+          "days": 7,
+          "price": 1800
+        },
+        {
+          "days": 10,
+          "price": 2500
+        },
+        {
+          "days": 15,
+          "price": 3300
+        },
+        {
+          "days": 30,
+          "price": 6100
+        }
+      ]
     },
     {
       "package_id": "3042308a-ed46-4745-9db6-ba2240f4f779",
@@ -71734,6 +71654,86 @@
       "sellable_days": []
     },
     {
+      "package_id": "80102263-e579-4ba9-a4e8-6756d55a6067",
+      "name": "Indonesia 1GB/Day",
+      "country_code": "ID",
+      "region": "ID",
+      "coverage_country_codes": [
+        "ID"
+      ],
+      "coverage_flags": "🇮🇩",
+      "data_gb": 0,
+      "validity_days": null,
+      "price": 200,
+      "networks": [
+        {
+          "operator": "Telkomsel",
+          "type": "5G"
+        },
+        {
+          "operator": "XL",
+          "type": "4G"
+        },
+        {
+          "operator": "Indosat",
+          "type": "5G"
+        }
+      ],
+      "network_technologies": [
+        "4G",
+        "5G"
+      ],
+      "speed": "4G/5G",
+      "speed_note": "",
+      "fup_policy": "512 Kbps",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "SG"
+      ],
+      "plan_type": "DAILY",
+      "daily_gb": 1,
+      "daily_term_mode": "PER_DAY",
+      "daily_throttle_label": "512 Kbps",
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": [
+        3,
+        5,
+        7,
+        10,
+        15,
+        30
+      ],
+      "term_prices": [
+        {
+          "days": 3,
+          "price": 500
+        },
+        {
+          "days": 5,
+          "price": 750
+        },
+        {
+          "days": 7,
+          "price": 1050
+        },
+        {
+          "days": 10,
+          "price": 1300
+        },
+        {
+          "days": 15,
+          "price": 1950
+        },
+        {
+          "days": 30,
+          "price": 3200
+        }
+      ]
+    },
+    {
       "package_id": "805a4930-bf91-4b21-8598-ce2c7f0ca511",
       "name": "Gambia 3 GB",
       "country_code": "GM",
@@ -86760,86 +86760,6 @@
       "daily_throttle_continues": false,
       "daily_reset_confirmed": false,
       "sellable_days": []
-    },
-    {
-      "package_id": "999c84ae-37d9-4e85-b5ed-850a2a224575",
-      "name": "Indonesia 1GB/Day FUP1Mbps (nonhkip)",
-      "country_code": "ID",
-      "region": "ID",
-      "coverage_country_codes": [
-        "ID"
-      ],
-      "coverage_flags": "🇮🇩",
-      "data_gb": 0,
-      "validity_days": null,
-      "price": 200,
-      "networks": [
-        {
-          "operator": "Telkomsel",
-          "type": "5G"
-        },
-        {
-          "operator": "XL",
-          "type": "4G"
-        },
-        {
-          "operator": "Indosat",
-          "type": "5G"
-        }
-      ],
-      "network_technologies": [
-        "4G",
-        "5G"
-      ],
-      "speed": "4G/5G",
-      "speed_note": "",
-      "fup_policy": "1 Mbps",
-      "hotspot_supported": null,
-      "activation_policy": "unknown",
-      "topup_available": true,
-      "ip_export": [
-        "SG"
-      ],
-      "plan_type": "DAILY",
-      "daily_gb": 1,
-      "daily_term_mode": "PER_DAY",
-      "daily_throttle_label": "1 Mbps",
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": [
-        3,
-        5,
-        7,
-        10,
-        15,
-        30
-      ],
-      "term_prices": [
-        {
-          "days": 3,
-          "price": 550
-        },
-        {
-          "days": 5,
-          "price": 850
-        },
-        {
-          "days": 7,
-          "price": 1050
-        },
-        {
-          "days": 10,
-          "price": 1450
-        },
-        {
-          "days": 15,
-          "price": 2200
-        },
-        {
-          "days": 30,
-          "price": 3600
-        }
-      ]
     },
     {
       "package_id": "99a3bc84-3a97-4500-b303-754ae35abb33",
@@ -133474,6 +133394,86 @@
       ]
     },
     {
+      "package_id": "e8a0e64c-ae1f-4496-929f-016108a32459",
+      "name": "Indonesia 3GB/Day",
+      "country_code": "ID",
+      "region": "ID",
+      "coverage_country_codes": [
+        "ID"
+      ],
+      "coverage_flags": "🇮🇩",
+      "data_gb": 0,
+      "validity_days": null,
+      "price": 450,
+      "networks": [
+        {
+          "operator": "Telkomsel",
+          "type": "5G"
+        },
+        {
+          "operator": "XL",
+          "type": "4G"
+        },
+        {
+          "operator": "Indosat",
+          "type": "5G"
+        }
+      ],
+      "network_technologies": [
+        "4G",
+        "5G"
+      ],
+      "speed": "4G/5G",
+      "speed_note": "",
+      "fup_policy": "512 Kbps",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "SG"
+      ],
+      "plan_type": "DAILY",
+      "daily_gb": 3,
+      "daily_term_mode": "PER_DAY",
+      "daily_throttle_label": "512 Kbps",
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": [
+        3,
+        5,
+        7,
+        10,
+        15,
+        30
+      ],
+      "term_prices": [
+        {
+          "days": 3,
+          "price": 1150
+        },
+        {
+          "days": 5,
+          "price": 1850
+        },
+        {
+          "days": 7,
+          "price": 2550
+        },
+        {
+          "days": 10,
+          "price": 3150
+        },
+        {
+          "days": 15,
+          "price": 4700
+        },
+        {
+          "days": 30,
+          "price": 8650
+        }
+      ]
+    },
+    {
       "package_id": "e8c23e80-5f9b-438a-a28c-684557d33781",
       "name": "Bahrain 10GB 30Days",
       "country_code": "BH",
@@ -149322,9 +149322,9 @@
         ],
         "daily": [
           "24c3b543-c801-4724-8b6f-47ee4118e905",
-          "999c84ae-37d9-4e85-b5ed-850a2a224575",
-          "0a922a8f-cb9b-4b86-b786-69287d667771",
-          "1f71aeff-3cd5-4525-b97c-25d3c7d1b258",
+          "80102263-e579-4ba9-a4e8-6756d55a6067",
+          "2fead473-1d94-4c96-8912-de9bfbaec6e9",
+          "e8a0e64c-ae1f-4496-929f-016108a32459",
           "4bb731a5-e80b-4dfb-b97e-fa2b2b915cc0",
           "d78292fe-f6a7-4ba5-aeba-80fe7d85df52",
           "8b446e0b-505e-4793-905f-10848a4d5f3a",
