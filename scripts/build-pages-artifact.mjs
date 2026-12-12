@@ -59,6 +59,9 @@ export const ROOT_FILES = Object.freeze([
   'payment-success.html', 'payment-failed.html',
   // crawler / browser files
   'robots.txt', 'sitemap.xml', 'site.webmanifest', 'CNAME',
+  // Bing Webmaster Tools ownership verification (owner, 2026-12-12) — the file Bing issued, byte for byte; keep it
+  // published: removing it un-verifies the site in Bing
+  'BingSiteAuth.xml',
   'favicon.ico', 'favicon.svg', 'favicon-32.png', 'apple-touch-icon.png', 'icon-192.png', 'icon-512.png',
 ]);
 
