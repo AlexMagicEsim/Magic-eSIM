@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T22:21:43.892Z",
+  "generated_at": "2026-12-13T21:00:28.654Z",
   "source": "production-public-api",
   "package_count": 2521,
   "packages": [
@@ -1558,7 +1558,7 @@
       "coverage_flags": "🇦🇪",
       "data_gb": 20,
       "validity_days": 30,
-      "price": 4200,
+      "price": 3500,
       "networks": [
         {
           "operator": "Du",
@@ -83698,7 +83698,7 @@
       "coverage_flags": "🇺🇸",
       "data_gb": 3,
       "validity_days": 15,
-      "price": 500,
+      "price": 450,
       "networks": [
         {
           "operator": "Verizon",
@@ -117681,7 +117681,7 @@
       "coverage_flags": "🇦🇪",
       "data_gb": 50,
       "validity_days": 180,
-      "price": 10450,
+      "price": 8750,
       "networks": [
         {
           "operator": "Du",
@@ -132079,7 +132079,7 @@
       "coverage_flags": "🇺🇸",
       "data_gb": 20,
       "validity_days": 30,
-      "price": 2300,
+      "price": 2150,
       "networks": [
         {
           "operator": "Verizon",
@@ -140642,7 +140642,7 @@
       "coverage_flags": "🇦🇪",
       "data_gb": 10,
       "validity_days": 30,
-      "price": 2550,
+      "price": 2250,
       "networks": [
         {
           "operator": "Du",
