@@ -141,10 +141,14 @@ body{
     function esc(s){ return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];}); }
     function money(n){ try{ return Number(n).toLocaleString('ru-RU'); }catch(e){ return String(n); } }
 
-    // Redirect is allowed ONLY to the payment provider (platega.io) or our own domain.
+    // Redirect is allowed ONLY to the payment provider or our own domain.
+    // Provider: platega.io and its subdomains, plus EXACTLY the new payment page
+    // host (confirmed 2026-12-13); no other platega.com host.
+    var PAY_EXACT_HOST = 'payment.platega.com';
     function allowedRedirect(u){
       try{ var url=new URL(u); return url.protocol==='https:' &&
-        (/(^|\.)platega\.io$/i.test(url.host) || /(^|\.)magicesim\.store$/i.test(url.host)); }
+        (/(^|\.)magicesim\.store$/i.test(url.host) || /(^|\.)platega\.io$/i.test(url.host) ||
+         url.host.toLowerCase()===PAY_EXACT_HOST); }
       catch(e){ return false; }
     }
 

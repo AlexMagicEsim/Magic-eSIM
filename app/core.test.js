@@ -1041,6 +1041,23 @@ test('a customer is only ever walked out to the payment provider', () => {
   assert.equal(C.isAllowedPaymentUrl('https://platega.io/'), true);
 });
 
+test('Platega\'s new payment page payment.platega.com is accepted — that host only', () => {
+  assert.equal(C.isAllowedPaymentUrl('https://payment.platega.com/?id=abc'), true);
+  assert.equal(C.isAllowedPaymentUrl('https://PAYMENT.platega.com/x'), true);
+  for (const bad of [
+    'https://platega.com/pay',
+    'https://pay.platega.com/x',
+    'https://evil.payment.platega.com/x',
+    'https://payment.platega.com.evil.tld/x',
+    'https://payment-platega.com/x',
+    'http://payment.platega.com/x',
+    'https://payment.platega.com:8443/x',
+    'https://payment.platega.com@evil.tld/x',
+    'https://user:pw@payment.platega.com/x',
+  ]) assert.equal(C.isAllowedPaymentUrl(bad), false, bad);
+  assert.deepEqual([...C.PAYMENT_EXACT_HOSTS], ['payment.platega.com']);
+});
+
 test('a lookalike domain is not the payment provider', () => {
   for (const bad of [
     'https://platega.io.evil.tld/pay',   // suffix, not host

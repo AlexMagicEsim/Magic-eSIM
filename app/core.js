@@ -2927,6 +2927,9 @@ function topupStatusText(status) {
 }
 
 const PAYMENT_HOSTS = Object.freeze(['platega.io']);
+// Platega's new payment page (confirmed from a real transaction, 2026-12-13).
+// EXACT host only — no other platega.com host and nothing under it.
+const PAYMENT_EXACT_HOSTS = Object.freeze(['payment.platega.com']);
 
 function isAllowedPaymentUrl(url) {
   let u;
@@ -2936,7 +2939,9 @@ function isAllowedPaymentUrl(url) {
     return false;
   }
   if (u.protocol !== 'https:') return false;
+  if (u.port !== '' || u.username !== '' || u.password !== '') return false;
   const host = u.hostname.toLowerCase();
+  if (PAYMENT_EXACT_HOSTS.includes(host)) return true;
 
   return PAYMENT_HOSTS.some((h) => host === h || host.endsWith(`.${h}`));
 }
@@ -3103,7 +3108,7 @@ const CORE = {
   ESIM_STATUS_TEXT, ORDER_STATUS_TEXT, activationPolicyText,
   destinationTitle, isOrderReady, isOrderDead,
   TOPUP_STATUS_TEXT, TOPUP_FINAL, isTopupFinal, isTopupDone, topupStatusText,
-  isAllowedPaymentUrl, PAYMENT_HOSTS,
+  isAllowedPaymentUrl, PAYMENT_HOSTS, PAYMENT_EXACT_HOSTS,
   sortOwnedEsims, isSpentEsim, SPENT_ESIM_STATUSES,
   syncedAgo, installPlatform, sortTariffs, TARIFF_SORTS,
   tariffFacts, tariffNetworks, tariffHotspot, tariffActivation, tariffTextRu,
