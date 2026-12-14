@@ -1216,13 +1216,8 @@
     "IL",
     "OM",
     "TR",
-    "AE",
-    "SA",
-    "EG",
-    "JO",
-    "MA",
-    "TN",
     "AD",
+    "AE",
     "AF",
     "AL",
     "AM",
@@ -1233,7 +1228,12 @@
     "BD",
     "BE",
     "BG",
-    "CH"
+    "CH",
+    "CY",
+    "CZ",
+    "DE",
+    "DK",
+    "EE"
    ],
    "daily": {
     "gb_per_day": [
@@ -8098,13 +8098,8 @@
     "KW",
     "QA",
     "TR",
-    "AE",
-    "EG",
-    "JO",
-    "MA",
-    "SA",
-    "TN",
     "AD",
+    "AE",
     "AF",
     "AL",
     "AM",
@@ -8115,7 +8110,12 @@
     "BD",
     "BE",
     "BG",
-    "CH"
+    "CH",
+    "CY",
+    "CZ",
+    "DE",
+    "DK",
+    "EE"
    ],
    "daily": {
     "gb_per_day": [

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T09:01:54.203Z",
+  "generated_at": "2026-12-14T12:00:37.763Z",
   "source": "production-public-api",
   "package_count": 2520,
   "packages": [
@@ -14450,6 +14450,49 @@
           "price": 1550
         }
       ]
+    },
+    {
+      "package_id": "16812c73-f509-439f-b4c1-44b4b57a6515",
+      "name": "MENA 10 GB",
+      "country_code": "BH",
+      "region": "BH, EG, IQ, IL, JO, KW, MA, OM, QA, SA, TN, TR, AE",
+      "coverage_country_codes": [
+        "BH",
+        "EG",
+        "IQ",
+        "IL",
+        "JO",
+        "KW",
+        "MA",
+        "OM",
+        "QA",
+        "SA",
+        "TN",
+        "TR",
+        "AE"
+      ],
+      "coverage_flags": "🇧🇭 🇪🇬 🇮🇶 🇮🇱 🇯🇴 🇰🇼 🇲🇦 🇴🇲 🇶🇦 🇸🇦 🇹🇳 🇹🇷 🇦🇪",
+      "data_gb": 10,
+      "validity_days": 30,
+      "price": 3000,
+      "networks": [],
+      "network_technologies": [
+        "4G"
+      ],
+      "speed": "",
+      "speed_note": "Full data speeds - no daily limits, no throttling",
+      "fup_policy": "",
+      "hotspot_supported": true,
+      "activation_policy": "first_data_usage",
+      "topup_available": true,
+      "ip_export": [],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
     },
     {
       "package_id": "17041253-f7a9-4ee4-9804-24a088579a53",
@@ -108155,49 +108198,6 @@
       ]
     },
     {
-      "package_id": "bded5dd0-7fa3-4740-bd41-c8de6e7fc7ce",
-      "name": "MENA 10 GB",
-      "country_code": "BH",
-      "region": "BH, EG, IQ, IL, JO, KW, MA, OM, QA, SA, TN, TR, AE",
-      "coverage_country_codes": [
-        "BH",
-        "EG",
-        "IQ",
-        "IL",
-        "JO",
-        "KW",
-        "MA",
-        "OM",
-        "QA",
-        "SA",
-        "TN",
-        "TR",
-        "AE"
-      ],
-      "coverage_flags": "🇧🇭 🇪🇬 🇮🇶 🇮🇱 🇯🇴 🇰🇼 🇲🇦 🇴🇲 🇶🇦 🇸🇦 🇹🇳 🇹🇷 🇦🇪",
-      "data_gb": 10,
-      "validity_days": 30,
-      "price": 3000,
-      "networks": [],
-      "network_technologies": [
-        "4G"
-      ],
-      "speed": "",
-      "speed_note": "Full data speeds - no daily limits, no throttling",
-      "fup_policy": "",
-      "hotspot_supported": true,
-      "activation_policy": "first_data_usage",
-      "topup_available": true,
-      "ip_export": [],
-      "plan_type": "FIXED_VOLUME",
-      "daily_gb": null,
-      "daily_term_mode": null,
-      "daily_throttle_label": null,
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": []
-    },
-    {
       "package_id": "bdf4bab1-113f-452e-9a3b-aceef64032e0",
       "name": "Nepal 3GB 15Days",
       "country_code": "NP",
@@ -146952,7 +146952,7 @@
           "46837a37-eeb3-47c7-8b2b-a342a6a1e2c5",
           "4207e8fa-d7a0-4ed9-a6aa-681214189243",
           "6067cb8b-e930-479b-b8b6-536e54ee2093",
-          "bded5dd0-7fa3-4740-bd41-c8de6e7fc7ce",
+          "16812c73-f509-439f-b4c1-44b4b57a6515",
           "7b69f85c-4b7f-4fad-924f-ff5f882d7f23"
         ],
         "daily": [
@@ -147508,9 +147508,9 @@
           "4c999610-ed78-4846-9cc8-77a1d087816c",
           "46837a37-eeb3-47c7-8b2b-a342a6a1e2c5",
           "6067cb8b-e930-479b-b8b6-536e54ee2093",
-          "bded5dd0-7fa3-4740-bd41-c8de6e7fc7ce",
           "e0fa7b09-b6e1-47ae-baba-2faccb51fd2b",
           "29bd761b-401a-44f8-bdca-315cd7a866bc",
+          "cf55e734-838f-49ca-8022-77542e46f6c7",
           "97d47ad5-742d-44a7-b7e3-ecdf74052c22",
           "93bcd54e-6d3f-41d1-bcbd-f7262f3849aa"
         ],
@@ -148469,7 +148469,7 @@
           "46837a37-eeb3-47c7-8b2b-a342a6a1e2c5",
           "fd269fbf-3e23-4210-b9ff-1354149f4722",
           "6067cb8b-e930-479b-b8b6-536e54ee2093",
-          "bded5dd0-7fa3-4740-bd41-c8de6e7fc7ce",
+          "16812c73-f509-439f-b4c1-44b4b57a6515",
           "7b69f85c-4b7f-4fad-924f-ff5f882d7f23"
         ],
         "daily": [
@@ -149586,7 +149586,7 @@
           "4c999610-ed78-4846-9cc8-77a1d087816c",
           "46837a37-eeb3-47c7-8b2b-a342a6a1e2c5",
           "6067cb8b-e930-479b-b8b6-536e54ee2093",
-          "bded5dd0-7fa3-4740-bd41-c8de6e7fc7ce",
+          "16812c73-f509-439f-b4c1-44b4b57a6515",
           "7b69f85c-4b7f-4fad-924f-ff5f882d7f23"
         ],
         "daily": [
@@ -150939,7 +150939,7 @@
           "4c999610-ed78-4846-9cc8-77a1d087816c",
           "46837a37-eeb3-47c7-8b2b-a342a6a1e2c5",
           "6067cb8b-e930-479b-b8b6-536e54ee2093",
-          "bded5dd0-7fa3-4740-bd41-c8de6e7fc7ce",
+          "cf55e734-838f-49ca-8022-77542e46f6c7",
           "97d47ad5-742d-44a7-b7e3-ecdf74052c22",
           "93bcd54e-6d3f-41d1-bcbd-f7262f3849aa"
         ],
