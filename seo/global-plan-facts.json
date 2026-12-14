@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "updated": "2026-12-12",
+ "updated": "2026-12-14",
  "source": "production-public-api?market=global",
  "countries": {
   "AD": {
@@ -1140,14 +1140,12 @@
      5,
      10,
      30,
-     50,
-     100
+     50
     ],
     "days": [
      7,
      15,
-     30,
-     180
+     30
     ]
    },
    "also": [

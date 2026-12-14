@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T21:00:28.654Z",
+  "generated_at": "2026-12-14T09:01:54.203Z",
   "source": "production-public-api",
-  "package_count": 2521,
+  "package_count": 2520,
   "packages": [
     {
       "package_id": "000e202d-5c3d-438c-8761-ba20502b8b7a",
@@ -52728,38 +52728,6 @@
       "ip_export": [
         "US"
       ],
-      "plan_type": "FIXED_VOLUME",
-      "daily_gb": null,
-      "daily_term_mode": null,
-      "daily_throttle_label": null,
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": []
-    },
-    {
-      "package_id": "5ff7ec91-fd17-494f-908f-34ebaa896883",
-      "name": "Bulgaria 100 GB 6 Months",
-      "country_code": "BG",
-      "region": "BG",
-      "coverage_country_codes": [
-        "BG"
-      ],
-      "coverage_flags": "🇧🇬",
-      "data_gb": 100,
-      "validity_days": 180,
-      "price": 4200,
-      "networks": [],
-      "network_technologies": [
-        "4G",
-        "5G"
-      ],
-      "speed": "",
-      "speed_note": "Full data speeds - no daily limits, no throttling",
-      "fup_policy": "",
-      "hotspot_supported": true,
-      "activation_policy": "network_connection",
-      "topup_available": false,
-      "ip_export": [],
       "plan_type": "FIXED_VOLUME",
       "daily_gb": null,
       "daily_term_mode": null,
@@ -147502,8 +147470,7 @@
           "2bc17693-93ca-47b1-bae3-f772cf65935f",
           "fa32f67e-9d4b-46b5-bd7c-65314abc1e5e",
           "17d95303-ce07-47c2-b6fe-68404f992a91",
-          "7c72e114-4f56-48dc-80b9-98a020065c61",
-          "5ff7ec91-fd17-494f-908f-34ebaa896883"
+          "7c72e114-4f56-48dc-80b9-98a020065c61"
         ],
         "regional": [
           "85e74caa-bf21-4bab-b90e-273fb3b7cd18",
