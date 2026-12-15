@@ -505,9 +505,12 @@ test('review B9/B11/B12: same-id changes that falsify the sentence are caught', 
   // «одни не включают Парагвай и Боливию» — that sentence was removed. The
   // Argentina page now says Bolivia is in only SOME «Латинская Америка» plans:
   // every one of them gaining BO falsifies it.
+  // 2026-12-15: the sentence is now about the regional block as a whole
+  // («Боливию покрывают не все региональные пакеты», claim regional-not-all-bo):
+  // every regional pack of the page gaining BO falsifies it.
   let c = clone(WORLD.packages);
-  addCodes(c, /^lat(am|in america)/i, ['BO']);
-  redBy('argentina', c, 'latam-not-all-bo', '«Боливию покрывают не все» — every «Латинская Америка» pack now has BO');
+  addCodes(c, /^(lat(am|in america)|south america)/i, ['BO']);
+  redBy('argentina', c, 'regional-not-all-bo', '«Боливию покрывают не все региональные пакеты» — every regional pack now has BO');
   // 2026-10-25: the inverses of the «only some» sentences that replaced
   // «all/none» sentences on Mauritius, the Dominican Republic and Costa Rica.
   c = clone(WORLD.packages); addCodes(c, /^Africa/i, ['RE']);
