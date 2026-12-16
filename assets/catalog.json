@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T21:01:20.730Z",
+  "generated_at": "2026-12-16T04:22:25.974Z",
   "source": "production-public-api",
   "package_count": 2520,
   "packages": [
@@ -13684,7 +13684,7 @@
           "type": "5G"
         },
         {
-          "operator": "movistar",
+          "operator": "Liberty",
           "type": "5G"
         },
         {
@@ -20786,7 +20786,7 @@
           "type": "5G"
         },
         {
-          "operator": "movistar",
+          "operator": "Liberty",
           "type": "5G"
         },
         {
@@ -48813,7 +48813,7 @@
           "type": "5G"
         },
         {
-          "operator": "movistar",
+          "operator": "Liberty",
           "type": "5G"
         },
         {
@@ -72875,7 +72875,7 @@
           "type": "5G"
         },
         {
-          "operator": "movistar",
+          "operator": "Liberty",
           "type": "5G"
         },
         {
@@ -111100,7 +111100,7 @@
           "type": "5G"
         },
         {
-          "operator": "movistar",
+          "operator": "Liberty",
           "type": "5G"
         },
         {
@@ -118211,7 +118211,7 @@
           "type": "5G"
         },
         {
-          "operator": "movistar",
+          "operator": "Liberty",
           "type": "5G"
         },
         {
