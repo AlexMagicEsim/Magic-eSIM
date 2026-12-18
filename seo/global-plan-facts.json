@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "updated": "2026-12-14",
+ "updated": "2026-12-18",
  "source": "production-public-api?market=global",
  "countries": {
   "AD": {
@@ -370,22 +370,17 @@
     ]
    },
    "also": [
-    "AZ",
-    "BH",
-    "IL",
-    "KW",
-    "OM",
-    "QA",
-    "TR",
     "AD",
     "AF",
     "AL",
     "AT",
     "AU",
+    "AZ",
     "BA",
     "BD",
     "BE",
     "BG",
+    "BH",
     "CH",
     "CY",
     "CZ",
@@ -393,7 +388,12 @@
     "DK",
     "EE",
     "ES",
-    "FI"
+    "FI",
+    "FJ",
+    "FO",
+    "FR",
+    "GB",
+    "GE"
    ],
    "daily": {
     "gb_per_day": [
@@ -784,22 +784,17 @@
     ]
    },
    "also": [
-    "AM",
-    "BH",
-    "IL",
-    "KW",
-    "OM",
-    "QA",
-    "TR",
     "AD",
     "AF",
     "AL",
+    "AM",
     "AT",
     "AU",
     "BA",
     "BD",
     "BE",
     "BG",
+    "BH",
     "CH",
     "CY",
     "CZ",
@@ -807,7 +802,12 @@
     "DK",
     "EE",
     "ES",
-    "FI"
+    "FI",
+    "FJ",
+    "FO",
+    "FR",
+    "GB",
+    "GE"
    ],
    "daily": {
     "gb_per_day": [
@@ -1088,32 +1088,7 @@
      30
     ]
    },
-   "also": [
-    "BW",
-    "CD",
-    "CF",
-    "CG",
-    "CI",
-    "EG",
-    "GA",
-    "GH",
-    "GW",
-    "KE",
-    "LR",
-    "MA",
-    "MG",
-    "ML",
-    "MW",
-    "NE",
-    "NG",
-    "RE",
-    "SC",
-    "SD",
-    "SN",
-    "SZ",
-    "TD",
-    "TN"
-   ],
+   "also": [],
    "daily": {
     "gb_per_day": [
      0.49,
@@ -1329,30 +1304,30 @@
     ]
    },
    "also": [
+    "GF",
     "MF",
     "MQ",
-    "SV",
-    "GP",
-    "AR",
-    "BO",
-    "BR",
-    "CL",
-    "CO",
-    "CR",
-    "EC",
-    "GF",
-    "GT",
-    "HN",
-    "NI",
-    "PA",
-    "PE",
-    "PR",
-    "PY",
-    "UY",
     "AG",
     "AI",
     "BB",
-    "BM"
+    "BM",
+    "BQ",
+    "CW",
+    "DM",
+    "DO",
+    "GD",
+    "GY",
+    "HT",
+    "JM",
+    "KN",
+    "KY",
+    "LC",
+    "MS",
+    "SR",
+    "TC",
+    "TT",
+    "VC",
+    "VG"
    ],
    "daily": {
     "gb_per_day": [
@@ -1535,10 +1510,7 @@
     "gb_per_day": [
      0.49,
      1,
-     2,
-     3,
-     5,
-     10
+     3
     ],
     "days": [
      3,
@@ -1779,8 +1751,11 @@
     ]
    },
    "also": [
+    "BJ",
     "CG",
     "CI",
+    "CM",
+    "DZ",
     "EG",
     "GH",
     "GW",
@@ -1788,21 +1763,16 @@
     "MA",
     "MG",
     "ML",
+    "MU",
     "NG",
     "RE",
+    "RW",
     "SN",
     "SZ",
     "TN",
     "UG",
-    "ZA",
-    "BJ",
-    "CM",
-    "DZ",
-    "MU",
-    "RW",
     "YT",
-    "BF",
-    "CD"
+    "ZA"
    ],
    "daily": {
     "gb_per_day": [
@@ -1972,32 +1942,7 @@
      30
     ]
    },
-   "also": [
-    "BF",
-    "BW",
-    "CD",
-    "CG",
-    "CI",
-    "EG",
-    "GA",
-    "GH",
-    "GW",
-    "KE",
-    "LR",
-    "MA",
-    "MG",
-    "ML",
-    "MW",
-    "NE",
-    "NG",
-    "RE",
-    "SC",
-    "SD",
-    "SN",
-    "SZ",
-    "TD",
-    "TN"
-   ],
+   "also": [],
    "daily": {
     "gb_per_day": [],
     "days": []
@@ -2020,8 +1965,11 @@
     ]
    },
    "also": [
+    "BJ",
     "BW",
     "CI",
+    "CM",
+    "DZ",
     "EG",
     "GH",
     "GW",
@@ -2029,21 +1977,16 @@
     "MA",
     "MG",
     "ML",
+    "MU",
     "NG",
     "RE",
+    "RW",
     "SN",
     "SZ",
     "TN",
     "UG",
-    "ZA",
-    "BJ",
-    "CM",
-    "DZ",
-    "MU",
-    "RW",
     "YT",
-    "BF",
-    "CD"
+    "ZA"
    ],
    "daily": {
     "gb_per_day": [
@@ -2142,8 +2085,11 @@
     ]
    },
    "also": [
+    "BJ",
     "BW",
     "CG",
+    "CM",
+    "DZ",
     "EG",
     "GH",
     "GW",
@@ -2151,21 +2097,16 @@
     "MA",
     "MG",
     "ML",
+    "MU",
     "NG",
     "RE",
+    "RW",
     "SN",
     "SZ",
     "TN",
     "UG",
-    "ZA",
-    "BJ",
-    "CM",
-    "DZ",
-    "MU",
-    "RW",
     "YT",
-    "BF",
-    "CD"
+    "ZA"
    ],
    "daily": {
     "gb_per_day": [
@@ -2384,9 +2325,7 @@
      0.49,
      1,
      2,
-     3,
-     5,
-     10
+     3
     ],
     "days": [
      1,
@@ -2440,9 +2379,7 @@
      0.49,
      1,
      2,
-     3,
-     5,
-     10
+     3
     ],
     "days": [
      1,
@@ -4176,30 +4113,30 @@
     ]
    },
    "also": [
-    "CO",
-    "PR",
-    "AR",
-    "BL",
-    "BO",
-    "BR",
-    "CR",
-    "GT",
-    "HN",
-    "MF",
-    "MQ",
-    "NI",
-    "PA",
-    "PE",
-    "PY",
-    "SV",
-    "UY",
-    "CL",
-    "EC",
     "AG",
     "AI",
     "BB",
     "DM",
-    "DO"
+    "DO",
+    "GD",
+    "GF",
+    "JM",
+    "KN",
+    "KY",
+    "LC",
+    "MS",
+    "TC",
+    "VC",
+    "VG",
+    "BL",
+    "BQ",
+    "BS",
+    "CO",
+    "MF",
+    "MQ",
+    "PR",
+    "AR",
+    "AW"
    ],
    "daily": {
     "gb_per_day": [
@@ -4418,30 +4355,28 @@
     ]
    },
    "also": [
+    "BJ",
     "BW",
     "CG",
     "CI",
+    "CM",
+    "DZ",
     "EG",
     "GH",
     "LR",
     "MA",
     "MG",
     "ML",
+    "MU",
     "NG",
     "RE",
+    "RW",
     "SN",
     "SZ",
     "TN",
     "UG",
-    "ZA",
-    "BJ",
-    "CM",
-    "DZ",
-    "MU",
-    "RW",
     "YT",
-    "BF",
-    "CD"
+    "ZA"
    ],
    "daily": {
     "gb_per_day": [
@@ -6306,30 +6241,28 @@
     ]
    },
    "also": [
+    "BJ",
     "BW",
     "CG",
     "CI",
+    "CM",
+    "DZ",
     "EG",
     "GH",
     "GW",
     "MA",
     "MG",
     "ML",
+    "MU",
     "NG",
     "RE",
+    "RW",
     "SN",
     "SZ",
     "TN",
     "UG",
-    "ZA",
-    "BJ",
-    "CM",
-    "DZ",
-    "MU",
-    "RW",
     "YT",
-    "BF",
-    "CD"
+    "ZA"
    ],
    "daily": {
     "gb_per_day": [],
@@ -6811,29 +6744,29 @@
    },
    "also": [
     "BL",
-    "MQ",
-    "SV",
-    "GP",
-    "AR",
-    "BO",
-    "BR",
-    "CL",
-    "CO",
-    "CR",
-    "EC",
     "GF",
-    "GT",
-    "HN",
-    "NI",
-    "PA",
-    "PE",
-    "PR",
-    "PY",
-    "UY",
+    "MQ",
     "AG",
     "AI",
     "BB",
-    "BM"
+    "BM",
+    "BQ",
+    "CW",
+    "DM",
+    "DO",
+    "GD",
+    "GY",
+    "HT",
+    "JM",
+    "KN",
+    "KY",
+    "LC",
+    "MS",
+    "SR",
+    "TC",
+    "TT",
+    "VC",
+    "VG"
    ],
    "daily": {
     "gb_per_day": [
@@ -6986,30 +6919,28 @@
     ]
    },
    "also": [
+    "BJ",
     "BW",
     "CG",
     "CI",
+    "CM",
+    "DZ",
     "EG",
     "GH",
     "GW",
     "LR",
     "MA",
     "MG",
+    "MU",
     "NG",
     "RE",
+    "RW",
     "SN",
     "SZ",
     "TN",
     "UG",
-    "ZA",
-    "BJ",
-    "CM",
-    "DZ",
-    "MU",
-    "RW",
     "YT",
-    "BF",
-    "CD"
+    "ZA"
    ],
    "daily": {
     "gb_per_day": [],
@@ -7155,29 +7086,29 @@
    },
    "also": [
     "BL",
-    "MF",
-    "SV",
-    "GP",
-    "AR",
-    "BO",
-    "BR",
-    "CL",
-    "CO",
-    "CR",
-    "EC",
     "GF",
-    "GT",
-    "HN",
-    "NI",
-    "PA",
-    "PE",
-    "PR",
-    "PY",
-    "UY",
+    "MF",
     "AG",
     "AI",
     "BB",
-    "BM"
+    "BM",
+    "BQ",
+    "CW",
+    "DM",
+    "DO",
+    "GD",
+    "GY",
+    "HT",
+    "JM",
+    "KN",
+    "KY",
+    "LC",
+    "MS",
+    "SR",
+    "TC",
+    "TT",
+    "VC",
+    "VG"
    ],
    "daily": {
     "gb_per_day": [
@@ -8567,11 +8498,7 @@
    "daily": {
     "gb_per_day": [
      0.49,
-     1,
-     2,
-     3,
-     5,
-     10
+     1
     ],
     "days": [
      3,
@@ -9145,32 +9072,7 @@
      30
     ]
    },
-   "also": [
-    "BF",
-    "BW",
-    "CD",
-    "CF",
-    "CG",
-    "CI",
-    "EG",
-    "GA",
-    "GH",
-    "GW",
-    "KE",
-    "LR",
-    "MA",
-    "MG",
-    "ML",
-    "MW",
-    "NE",
-    "NG",
-    "RE",
-    "SC",
-    "SN",
-    "SZ",
-    "TD",
-    "TN"
-   ],
+   "also": [],
    "daily": {
     "gb_per_day": [],
     "days": []
@@ -9542,9 +9444,12 @@
     ]
    },
    "also": [
+    "BJ",
     "BW",
     "CG",
     "CI",
+    "CM",
+    "DZ",
     "EG",
     "GH",
     "GW",
@@ -9552,20 +9457,15 @@
     "MA",
     "MG",
     "ML",
+    "MU",
     "NG",
     "RE",
+    "RW",
     "SZ",
     "TN",
     "UG",
-    "ZA",
-    "BJ",
-    "CM",
-    "DZ",
-    "MU",
-    "RW",
     "YT",
-    "BF",
-    "CD"
+    "ZA"
    ],
    "daily": {
     "gb_per_day": [
@@ -9682,9 +9582,7 @@
    "daily": {
     "gb_per_day": [
      1,
-     3,
-     5,
-     10
+     3
     ],
     "days": [
      1,
@@ -9750,9 +9648,12 @@
     ]
    },
    "also": [
+    "BJ",
     "BW",
     "CG",
     "CI",
+    "CM",
+    "DZ",
     "EG",
     "GH",
     "GW",
@@ -9760,20 +9661,15 @@
     "MA",
     "MG",
     "ML",
+    "MU",
     "NG",
     "RE",
+    "RW",
     "SN",
     "TN",
     "UG",
-    "ZA",
-    "BJ",
-    "CM",
-    "DZ",
-    "MU",
-    "RW",
     "YT",
-    "BF",
-    "CD"
+    "ZA"
    ],
    "daily": {
     "gb_per_day": [
@@ -11165,9 +11061,12 @@
     ]
    },
    "also": [
+    "BJ",
     "BW",
     "CG",
     "CI",
+    "CM",
+    "DZ",
     "EG",
     "GH",
     "GW",
@@ -11175,20 +11074,15 @@
     "MA",
     "MG",
     "ML",
+    "MU",
     "NG",
     "RE",
+    "RW",
     "SN",
     "SZ",
     "TN",
     "UG",
-    "BJ",
-    "CM",
-    "DZ",
-    "MU",
-    "RW",
-    "YT",
-    "BF",
-    "CD"
+    "YT"
    ],
    "daily": {
     "gb_per_day": [
