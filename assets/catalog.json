@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T09:01:28.287Z",
+  "generated_at": "2026-12-18T12:01:33.650Z",
   "source": "production-public-api",
-  "package_count": 2438,
+  "package_count": 2439,
   "packages": [
     {
       "package_id": "0010f663-ee62-495f-989b-3fbefe130366",
@@ -8840,7 +8840,8 @@
       "price": 2550,
       "networks": [],
       "network_technologies": [
-        "4G"
+        "4G",
+        "5G"
       ],
       "speed": "",
       "speed_note": "Full data speeds - no daily limits, no throttling",
@@ -9388,7 +9389,8 @@
       "price": 1500,
       "networks": [],
       "network_technologies": [
-        "4G"
+        "4G",
+        "5G"
       ],
       "speed": "",
       "speed_note": "Full data speeds - no daily limits, no throttling",
@@ -28129,7 +28131,8 @@
       "price": 1100,
       "networks": [],
       "network_technologies": [
-        "4G"
+        "4G",
+        "5G"
       ],
       "speed": "",
       "speed_note": "Full data speeds - no daily limits, no throttling",
@@ -87259,7 +87262,8 @@
       "price": 3750,
       "networks": [],
       "network_technologies": [
-        "4G"
+        "4G",
+        "5G"
       ],
       "speed": "",
       "speed_note": "Full data speeds - no daily limits, no throttling",
@@ -103936,6 +103940,39 @@
       "sellable_days": []
     },
     {
+      "package_id": "c552387d-cbc1-45a2-b17d-0cb3cd638e83",
+      "name": "North America 10 GB",
+      "country_code": "CA",
+      "region": "CA, MX, US, US-HI",
+      "coverage_country_codes": [
+        "CA",
+        "MX",
+        "US"
+      ],
+      "coverage_flags": "🇨🇦 🇲🇽 🇺🇸",
+      "data_gb": 10,
+      "validity_days": 30,
+      "price": 4200,
+      "networks": [],
+      "network_technologies": [
+        "4G"
+      ],
+      "speed": "",
+      "speed_note": "Full data speeds - no daily limits, no throttling",
+      "fup_policy": "",
+      "hotspot_supported": true,
+      "activation_policy": "first_data_usage",
+      "topup_available": true,
+      "ip_export": [],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
       "package_id": "c56fbc2b-27d0-4782-b8ed-3ccd11e2209b",
       "name": "Timor Leste 3 GB",
       "country_code": "TL",
@@ -107238,7 +107275,8 @@
       "price": 500,
       "networks": [],
       "network_technologies": [
-        "4G"
+        "4G",
+        "5G"
       ],
       "speed": "",
       "speed_note": "Full data speeds - no daily limits, no throttling",
@@ -137130,11 +137168,11 @@
           "131ee69d-0262-483a-85bc-6ed11db7dc73"
         ],
         "regional": [
+          "c552387d-cbc1-45a2-b17d-0cb3cd638e83",
           "124cf59d-b2c8-4a89-9b1c-85d2eb1adb33",
           "6658d453-0750-46ad-bd7f-b1db69335480",
           "4f7c9f36-7f76-4a26-a5f1-51f1d11c2a36",
           "26675658-aab5-4b37-84e6-30e5801907d4",
-          "04262a42-912e-42df-a29e-46c97d9fa708",
           "760928e8-c4b6-4793-8ab3-2f41b3eec811",
           "0e649551-3bf5-416a-bc0d-4afb4c3ddcb1"
         ],
