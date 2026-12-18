@@ -323,8 +323,8 @@
       "flagEmoji": "🇦🇷",
       "local_count": 7,
       "regional_count": 8,
-      "daily_count": 8,
-      "total_count": 23,
+      "daily_count": 5,
+      "total_count": 20,
       "min_price_rub": 400,
       "volumes": [
         1,
@@ -611,9 +611,9 @@
       "nameRu": "Бермуды",
       "flagEmoji": "🇧🇲",
       "local_count": 6,
-      "regional_count": 6,
+      "regional_count": 3,
       "daily_count": 3,
-      "total_count": 15,
+      "total_count": 12,
       "min_price_rub": 1050,
       "volumes": [
         1,
@@ -783,8 +783,8 @@
       "flagEmoji": "🇧🇷",
       "local_count": 7,
       "regional_count": 8,
-      "daily_count": 8,
-      "total_count": 23,
+      "daily_count": 5,
+      "total_count": 20,
       "min_price_rub": 300,
       "volumes": [
         1,
@@ -982,10 +982,10 @@
       "slug": "united-kingdom",
       "nameRu": "Великобритания",
       "flagEmoji": "🇬🇧",
-      "local_count": 9,
+      "local_count": 8,
       "regional_count": 8,
       "daily_count": 8,
-      "total_count": 25,
+      "total_count": 24,
       "min_price_rub": 150,
       "volumes": [
         1,
@@ -997,8 +997,7 @@
         20,
         25,
         30,
-        50,
-        999
+        50
       ],
       "daily_gb": [
         0.49,
@@ -1165,9 +1164,9 @@
       "nameRu": "Гаити",
       "flagEmoji": "🇭🇹",
       "local_count": 7,
-      "regional_count": 6,
+      "regional_count": 3,
       "daily_count": 4,
-      "total_count": 17,
+      "total_count": 14,
       "min_price_rub": 1450,
       "volumes": [
         1,
@@ -1192,9 +1191,9 @@
       "nameRu": "Гайана",
       "flagEmoji": "🇬🇾",
       "local_count": 7,
-      "regional_count": 6,
+      "regional_count": 3,
       "daily_count": 4,
-      "total_count": 17,
+      "total_count": 14,
       "min_price_rub": 1100,
       "volumes": [
         1,
@@ -1996,10 +1995,10 @@
       "slug": "jordan",
       "nameRu": "Иордания",
       "flagEmoji": "🇯🇴",
-      "local_count": 6,
+      "local_count": 3,
       "regional_count": 6,
       "daily_count": 5,
-      "total_count": 17,
+      "total_count": 14,
       "min_price_rub": 450,
       "volumes": [
         1,
@@ -2324,10 +2323,10 @@
       "slug": "canada",
       "nameRu": "Канада",
       "flagEmoji": "🇨🇦",
-      "local_count": 9,
-      "regional_count": 8,
+      "local_count": 8,
+      "regional_count": 7,
       "daily_count": 7,
-      "total_count": 24,
+      "total_count": 22,
       "min_price_rub": 350,
       "volumes": [
         1,
@@ -2335,11 +2334,9 @@
         3,
         5,
         10,
-        15,
         20,
-        25,
         35,
-        60,
+        50,
         75
       ],
       "daily_gb": [
@@ -2515,10 +2512,10 @@
       "slug": "colombia",
       "nameRu": "Колумбия",
       "flagEmoji": "🇨🇴",
-      "local_count": 7,
-      "regional_count": 8,
-      "daily_count": 7,
-      "total_count": 22,
+      "local_count": 6,
+      "regional_count": 7,
+      "daily_count": 4,
+      "total_count": 17,
       "min_price_rub": 400,
       "volumes": [
         1,
@@ -2526,9 +2523,7 @@
         3,
         5,
         10,
-        20,
-        30,
-        50
+        20
       ],
       "daily_gb": [
         0.49,
@@ -2599,10 +2594,10 @@
       "slug": "costa-rica",
       "nameRu": "Коста-Рика",
       "flagEmoji": "🇨🇷",
-      "local_count": 7,
-      "regional_count": 8,
-      "daily_count": 7,
-      "total_count": 22,
+      "local_count": 3,
+      "regional_count": 7,
+      "daily_count": 4,
+      "total_count": 14,
       "min_price_rub": 450,
       "volumes": [
         1,
@@ -2610,9 +2605,7 @@
         3,
         5,
         10,
-        20,
-        30,
-        50
+        20
       ],
       "daily_gb": [
         0.49,
@@ -3229,9 +3222,9 @@
       "nameRu": "Мартиника",
       "flagEmoji": "🇲🇶",
       "local_count": 6,
-      "regional_count": 5,
+      "regional_count": 3,
       "daily_count": 5,
-      "total_count": 16,
+      "total_count": 14,
       "min_price_rub": 150,
       "volumes": [
         1,
@@ -3257,9 +3250,9 @@
       "nameRu": "Мексика",
       "flagEmoji": "🇲🇽",
       "local_count": 9,
-      "regional_count": 8,
-      "daily_count": 10,
-      "total_count": 27,
+      "regional_count": 7,
+      "daily_count": 7,
+      "total_count": 23,
       "min_price_rub": 350,
       "volumes": [
         1,
@@ -3267,11 +3260,9 @@
         3,
         5,
         10,
-        15,
         20,
         30,
-        50,
-        60
+        50
       ],
       "daily_gb": [
         0.49,
@@ -3775,10 +3766,10 @@
       "slug": "panama",
       "nameRu": "Панама",
       "flagEmoji": "🇵🇦",
-      "local_count": 6,
+      "local_count": 4,
       "regional_count": 7,
       "daily_count": 6,
-      "total_count": 19,
+      "total_count": 17,
       "min_price_rub": 800,
       "volumes": [
         1,
@@ -3862,10 +3853,10 @@
       "slug": "peru",
       "nameRu": "Перу",
       "flagEmoji": "🇵🇪",
-      "local_count": 7,
+      "local_count": 6,
       "regional_count": 8,
-      "daily_count": 9,
-      "total_count": 24,
+      "daily_count": 6,
+      "total_count": 20,
       "min_price_rub": 400,
       "volumes": [
         1,
@@ -4078,9 +4069,9 @@
       "nameRu": "Сальвадор",
       "flagEmoji": "🇸🇻",
       "local_count": 4,
-      "regional_count": 8,
-      "daily_count": 4,
-      "total_count": 16,
+      "regional_count": 7,
+      "daily_count": 1,
+      "total_count": 12,
       "min_price_rub": 400,
       "volumes": [
         1,
@@ -4088,12 +4079,9 @@
         3,
         5,
         10,
-        20,
-        30,
-        50
+        20
       ],
       "daily_gb": [
-        1,
         3
       ],
       "strategy": "LOCAL",
@@ -4164,10 +4152,10 @@
       "slug": "saudi-arabia",
       "nameRu": "Саудовская Аравия",
       "flagEmoji": "🇸🇦",
-      "local_count": 8,
+      "local_count": 7,
       "regional_count": 8,
       "daily_count": 6,
-      "total_count": 22,
+      "total_count": 21,
       "min_price_rub": 400,
       "volumes": [
         1,
@@ -4274,9 +4262,9 @@
       "nameRu": "Сен-Бартелеми",
       "flagEmoji": "🇧🇱",
       "local_count": 6,
-      "regional_count": 5,
+      "regional_count": 3,
       "daily_count": 5,
-      "total_count": 16,
+      "total_count": 14,
       "min_price_rub": 150,
       "volumes": [
         1,
@@ -4302,9 +4290,9 @@
       "nameRu": "Сен-Мартен",
       "flagEmoji": "🇲🇫",
       "local_count": 6,
-      "regional_count": 5,
+      "regional_count": 3,
       "daily_count": 5,
-      "total_count": 16,
+      "total_count": 14,
       "min_price_rub": 150,
       "volumes": [
         1,
@@ -4610,9 +4598,9 @@
       "nameRu": "Суринам",
       "flagEmoji": "🇸🇷",
       "local_count": 7,
-      "regional_count": 6,
+      "regional_count": 3,
       "daily_count": 5,
-      "total_count": 18,
+      "total_count": 15,
       "min_price_rub": 950,
       "volumes": [
         1,
@@ -4876,9 +4864,9 @@
       "nameRu": "Тринидад и Тобаго",
       "flagEmoji": "🇹🇹",
       "local_count": 7,
-      "regional_count": 6,
+      "regional_count": 3,
       "daily_count": 3,
-      "total_count": 16,
+      "total_count": 13,
       "min_price_rub": 1050,
       "volumes": [
         1,
@@ -4928,10 +4916,10 @@
       "slug": "turkey",
       "nameRu": "Турция",
       "flagEmoji": "🇹🇷",
-      "local_count": 10,
+      "local_count": 9,
       "regional_count": 8,
       "daily_count": 6,
-      "total_count": 24,
+      "total_count": 23,
       "min_price_rub": 150,
       "volumes": [
         1,
@@ -4943,8 +4931,7 @@
         15,
         20,
         25,
-        50,
-        100
+        50
       ],
       "daily_gb": [
         0.49,
@@ -5023,8 +5010,8 @@
       "flagEmoji": "🇺🇾",
       "local_count": 7,
       "regional_count": 8,
-      "daily_count": 9,
-      "total_count": 24,
+      "daily_count": 6,
+      "total_count": 21,
       "min_price_rub": 500,
       "volumes": [
         1,
@@ -5210,9 +5197,9 @@
       "nameRu": "Французская Гвиана",
       "flagEmoji": "🇬🇫",
       "local_count": 6,
-      "regional_count": 7,
-      "daily_count": 9,
-      "total_count": 22,
+      "regional_count": 3,
+      "daily_count": 6,
+      "total_count": 15,
       "min_price_rub": 150,
       "volumes": [
         1,
@@ -5220,8 +5207,7 @@
         3,
         5,
         10,
-        20,
-        50
+        20
       ],
       "daily_gb": [
         0.49,
@@ -5413,8 +5399,8 @@
       "flagEmoji": "🇨🇱",
       "local_count": 7,
       "regional_count": 8,
-      "daily_count": 8,
-      "total_count": 23,
+      "daily_count": 5,
+      "total_count": 20,
       "min_price_rub": 400,
       "volumes": [
         1,
@@ -5539,8 +5525,8 @@
       "flagEmoji": "🇪🇨",
       "local_count": 6,
       "regional_count": 8,
-      "daily_count": 8,
-      "total_count": 22,
+      "daily_count": 5,
+      "total_count": 19,
       "min_price_rub": 400,
       "volumes": [
         1,
@@ -5778,6 +5764,6 @@
     }
   ],
   "unnamed": [],
-  "fetched_at": "2026-12-18T06:01:31.778Z",
+  "fetched_at": "2026-12-18T09:01:28.287Z",
   "source": "assets/catalog.json"
 }
