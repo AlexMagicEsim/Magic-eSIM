@@ -15,7 +15,7 @@ import { createHash } from 'node:crypto';
 import { execFileSync } from 'node:child_process';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { legacyRedirects, legacyPaths, redirectPage, fileOfPath, isLegacyRedirectFile } from './build-legacy-redirects.mjs';
+import { legacyRedirects, legacyPaths, redirectPage, fileOfPath, isLegacyRedirectFile, WITHDRAWN_AFTER_SWITCH } from './build-legacy-redirects.mjs';
 import { newPath } from './url-migration.mjs';
 import { planArtifact } from '../scripts/build-pages-artifact.mjs';
 import { restoredScope } from './publication-scope.mjs'; // the pages as published once the scope is lifted
@@ -23,7 +23,10 @@ import { restoredScope } from './publication-scope.mjs'; // the pages as publish
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = 'https://magicesim.store';
 const read = (rel) => readFileSync(join(ROOT, rel), 'utf8');
-const ALL = legacyRedirects();
+// INVENTORY: every old address of the frozen inventory; ALL: those whose redirect page must exist (the inventory minus the
+// old addresses of a country declared withdrawn after the switch — WITHDRAWN_AFTER_SWITCH, checked below).
+const INVENTORY = legacyRedirects();
+const ALL = INVENTORY.filter((r) => !r.withdrawn);
 const PUBLISHED = new Set(planArtifact(ROOT, { scope: restoredScope() }).publish);
 
 /** What a redirect page says, read from its markup. */
@@ -58,9 +61,9 @@ test('the frozen inventory: the old tree\'s pages, noindex ones included; «/» 
 test('every moved legacy path has its redirect page; refresh, canonical and script all name newPath()', () => {
   const bad = redirectPage('/esim/x/', '/ru/esim/x/').replace('url=/ru/esim/x/', 'url=/ru/esim/y/');
   assert.notEqual(readRedirect(bad).refresh, newPath('/esim/x/'), 'the rule fires on a refresh that names another page');
-  assert.ok(ALL.length > 400, `${ALL.length} old addresses moved`);
+  assert.ok(INVENTORY.length > 400, `${INVENTORY.length} old addresses moved`);
   const fams = {};
-  for (const r of ALL) {
+  for (const r of INVENTORY) {
     const fam = r.path.startsWith('/en/esim/') ? '/en/esim/…' : r.path.startsWith('/en/guides/') ? '/en/guides/…' : r.path.startsWith('/esim/') ? '/esim/…' : r.path;
     fams[fam] = (fams[fam] || 0) + 1;
   }
@@ -132,4 +135,30 @@ test('no page outside the redirect pages links to one — the old addresses are 
     }
   }
   assert.deepEqual(linked.slice(0, 20), [], `${linked.length} link(s) to an old address (only the Terms text «Website: …/en/» may)`);
+});
+
+// A country withdrawn after the switch (seo/build-legacy-redirects.mjs WITHDRAWN_AFTER_SWITCH): declared, never derived.
+// Each entry must still be true — out of the catalogue, its pages and their redirect pages gone, its old addresses in the
+// inventory — so the list can never hide a page that exists or excuse one lost by accident.
+test('a country withdrawn after the switch: declared, out of the catalogue, its targets and redirect pages gone', () => {
+  const CATALOGUE = JSON.parse(read('assets/catalog.json'));
+  const countries = new Set(Object.keys(CATALOGUE.assortment.countries));
+  assert.ok(countries.size > 150, 'the proof: the catalogue layout was read');
+  for (const w of WITHDRAWN_AFTER_SWITCH) {
+    assert.match(w.iso, /^[A-Z]{2}$/);
+    assert.match(w.date, /^\d{4}-\d{2}-\d{2}$/);
+    assert.ok(w.reason && w.reason.length > 20, `${w.iso}: a reason`);
+    assert.ok(!countries.has(w.iso), `${w.iso} is in the catalogue again — bring its pages back and take it out of WITHDRAWN_AFTER_SWITCH`);
+    for (const t of w.targets) {
+      assert.ok(!existsSync(join(ROOT, fileOfPath(t))), `${t}: declared withdrawn, but the page exists`);
+      const olds = INVENTORY.filter((r) => r.target === t);
+      assert.ok(olds.length > 0, `${t}: no old address of the inventory leads there — nothing to declare`);
+      for (const r of olds) {
+        assert.ok(r.withdrawn && r.missingTarget, `${r.path}: marked withdrawn`);
+        assert.ok(!existsSync(join(ROOT, r.file)), `${r.file}: the redirect page of a withdrawn target must be removed (git rm)`);
+      }
+    }
+  }
+  // Every gone target is declared: a missing page that is NOT declared still fails the test above.
+  assert.deepEqual(INVENTORY.filter((r) => r.missingTarget && !r.withdrawn).map((r) => r.path), []);
 });

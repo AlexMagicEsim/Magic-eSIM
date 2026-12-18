@@ -41,7 +41,6 @@ window.MagicZhDestinations = [
   { iso: "PL", slug: "poland", name: "波兰" },
   { iso: "BA", slug: "bosnia-and-herzegovina", name: "波斯尼亚和黑塞哥维那" },
   { iso: "BO", slug: "bolivia", name: "玻利维亚" },
-  { iso: "BZ", slug: "belize", name: "伯利兹" },
   { iso: "BW", slug: "botswana", name: "博茨瓦纳" },
   { iso: "BT", slug: "bhutan", name: "不丹" },
   { iso: "BF", slug: "burkina-faso", name: "布基纳法索" },

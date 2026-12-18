@@ -23,7 +23,6 @@ window.MagicFrDestinations = [
   { iso: "BD", slug: "bangladesh", name: "Bangladesh" },
   { iso: "BB", slug: "barbados", name: "Barbade" },
   { iso: "BE", slug: "belgium", name: "Belgique" },
-  { iso: "BZ", slug: "belize", name: "Belize" },
   { iso: "BJ", slug: "benin", name: "Bénin" },
   { iso: "BM", slug: "bermuda", name: "Bermudes" },
   { iso: "BT", slug: "bhutan", name: "Bhoutan" },

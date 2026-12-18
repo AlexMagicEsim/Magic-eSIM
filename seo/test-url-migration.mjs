@@ -12,6 +12,7 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { RULES, STAYS, newPath, countryQueryTargets, RU_BASE, EN_CATALOGUE_BASE } from './url-migration.mjs';
 import { nowAt } from '../scripts/url-migration-switch.mjs';
+import { WITHDRAWN_AFTER_SWITCH } from './build-legacy-redirects.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = 'https://magicesim.store';
@@ -108,8 +109,13 @@ test('the switch: every old sitemap URL lands on exactly one URL of the current 
   assert.ok(now.length > 200, `the proof: the current sitemap was read (${now.length})`);
   for (const u of ADDED_AFTER_SWITCH) assert.ok(now.includes(u), `${u}: declared as added, but not in the sitemap`);
   const moved = now.filter((u) => !ADDED_AFTER_SWITCH.includes(u));
-  assert.equal(SWITCH.pairs.length, moved.length, 'the same number of URLs before and after the move (pages added since are declared)');
-  assert.deepEqual(SWITCH.pairs.map(([, n]) => n).sort(), [...moved].sort(), 'one to one: nothing lost, nothing added but the declared pages');
+  // A country withdrawn after the switch (declared in seo/build-legacy-redirects.mjs) left the sitemap on purpose.
+  const withdrawn = new Set(WITHDRAWN_AFTER_SWITCH.flatMap((w) => w.targets).map((t) => SITE + t));
+  for (const u of withdrawn) assert.ok(!now.includes(u), `${u}: declared withdrawn, but still in the sitemap`);
+  const pairs = SWITCH.pairs.filter(([, n]) => !withdrawn.has(n));
+  assert.equal(SWITCH.pairs.length - pairs.length, [...withdrawn].filter((u) => SWITCH.pairs.some(([, n]) => n === u)).length);
+  assert.equal(pairs.length, moved.length, 'the same number of URLs before and after the move (pages added and withdrawn since are declared)');
+  assert.deepEqual(pairs.map(([, n]) => n).sort(), [...moved].sort(), 'one to one: nothing lost but the declared withdrawals, nothing added but the declared pages');
   for (const [old, n] of SWITCH.pairs) assert.equal(n, nowAt(old), `${old}: the record follows the map`);
   for (const u of now) assert.equal(newPath(u.replace(SITE, '')), null, `${u} is a final URL, never a redirect source`);
   assert.ok(now.includes(`${SITE}/`) && now.includes(`${SITE}/ru/`), 'both homes');

@@ -22,7 +22,6 @@ window.MagicEsDestinations = [
   { iso: "BB", slug: "barbados", name: "Barbados" },
   { iso: "BH", slug: "bahrain", name: "Baréin" },
   { iso: "BE", slug: "belgium", name: "Bélgica" },
-  { iso: "BZ", slug: "belize", name: "Belice" },
   { iso: "BJ", slug: "benin", name: "Benín" },
   { iso: "BM", slug: "bermuda", name: "Bermudas" },
   { iso: "BO", slug: "bolivia", name: "Bolivia" },
