@@ -492,7 +492,7 @@ test('review B1–B16: a NEW product that falsifies «все/ни один» is 
     ['usa', 'Europe and USA 15 GB', { name: 'Europe and USA 25 GB', data_gb: 25, coverage_country_codes: [...WORLD.packages.find((p) => p.name === 'Europe and USA 15 GB').coverage_country_codes, 'CA'] }, 'a «Европа и США» card with Canada'],
     // 2026-10-25: new — the Costa Rica page says every volume «Латинская
     // Америка» covers Costa Rica with Colombia and Peru.
-    ['costa-rica', 'Latin America 10 GB', { name: 'Latin America 15 GB', data_gb: 15, coverage_country_codes: ['CR', 'PA', 'NI', 'PE'] }, 'a «Латинская Америка» pack without Colombia', 'latam-pa-ni-some'],
+    ['costa-rica', 'Latin America 10 GB', { name: 'Latin America 15 GB', data_gb: 15, coverage_country_codes: ['CR', 'PA', 'NI', 'PE'] }, 'a «Латинская Америка» pack without Colombia', 'latam-cr-co-pe'],
   ];
   for (const [slug, tpl, over, why, claimId] of cases) {
     const c = clone(WORLD.packages); newPkg(c, tpl, over);
@@ -522,11 +522,18 @@ test('review B9/B11/B12: same-id changes that falsify the sentence are caught', 
   // «all/none» sentences on Mauritius, the Dominican Republic and Costa Rica.
   c = clone(WORLD.packages); addCodes(c, /^Africa/i, ['RE']);
   redBy('mauritius', c, 'all', '«Реюньон есть только в части пакетов на Африку» — every Africa pack now has RE');
-  // 2026-10-25 (R4): the Dominican sentence is now «Арубы в пакетах на Карибы нет»; a Caribbean pack gaining AW falsifies it.
-  c = clone(WORLD.packages); addCodes(c, /^caribbean/i, ['AW']);
-  redBy('dominican-republic', c, 'caribbean-no-aw', '«Арубы в пакетах на Карибы нет» — every Caribbean pack now has AW');
-  c = clone(WORLD.packages); addCodes(c, /^(latam|latin america)\b/i, ['PA', 'NI']);
-  redBy('costa-rica', c, 'latam-pa-ni-some', '«Панаму и Никарагуа — только часть из них» — every «Латинская Америка» pack now has both');
+  // 2026-12-18: «Арубу покрывают не все пакеты на Карибы» left the Dominican page
+  // (on the 09:01 catalogue the one Caribbean pack has AW). The same-id change
+  // now aimed at the page: a Caribbean pack gaining Cuba falsifies «Кубу не
+  // покрывает ни один региональный тариф».
+  c = clone(WORLD.packages); addCodes(c, /^caribbean/i, ['CU']);
+  redBy('dominican-republic', c, 'all', '«Кубу не покрывает ни один тариф» — the Caribbean packs now have CU');
+  // 2026-12-18: Costa Rica no longer says «Панаму и Никарагуа — только часть»
+  // (every «Latin America» pack has both on 09:01); it says at least one has
+  // them — every pack losing both falsifies it.
+  c = clone(WORLD.packages);
+  for (const p of byName(c, /^(latam|latin america)\b/i)) { p.coverage_country_codes = p.coverage_country_codes.filter((x) => x !== 'PA' && x !== 'NI'); p.region = p.coverage_country_codes.join(', '); }
+  redBy('costa-rica', c, 'latam-cr-co-pe', '«Панаму и Никарагуа сверяйте» rests on at least one pack with both — every «Латинская Америка» pack lost them');
   // 2026-10-25: new — the France page rests on «самые широкие региональные
   // тарифы … несколько десятков стран» (the «Europe and USA» family); its
   // withdrawal must not leave the sentence green.

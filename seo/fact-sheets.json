@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-18T06:01:31.778Z",
+  "fetched_at": "2026-12-18T09:01:28.287Z",
   "source": "assets/catalog.json",
   "countries": 200,
   "sheets": {
@@ -570,7 +570,7 @@
       "daily_count": 4,
       "total_count": 19,
       "min_price_rub": 950,
-      "max_price_rub": 11450,
+      "max_price_rub": 12600,
       "validity_days_min": 0,
       "validity_days_max": 30,
       "volumes_gb": [
@@ -659,7 +659,7 @@
         10050,
         10150,
         10450,
-        11450,
+        12600,
         14000,
         15050,
         15800,
@@ -735,7 +735,7 @@
       "daily_count": 4,
       "total_count": 19,
       "min_price_rub": 950,
-      "max_price_rub": 11450,
+      "max_price_rub": 12600,
       "validity_days_min": 0,
       "validity_days_max": 30,
       "volumes_gb": [
@@ -824,7 +824,7 @@
         10050,
         10150,
         10450,
-        11450,
+        12600,
         14000,
         15050,
         15800,
@@ -1538,8 +1538,8 @@
       "strategy": "LOCAL",
       "local_count": 7,
       "regional_count": 8,
-      "daily_count": 8,
-      "total_count": 23,
+      "daily_count": 5,
+      "total_count": 20,
       "min_price_rub": 400,
       "max_price_rub": 16350,
       "validity_days_min": 0,
@@ -1555,7 +1555,7 @@
         30,
         50
       ],
-      "has_unlimited": true,
+      "has_unlimited": false,
       "regional_reach_max": 17,
       "offers": [
         {
@@ -1621,7 +1621,6 @@
         950,
         1050,
         1100,
-        1150,
         1300,
         1350,
         1400,
@@ -1632,7 +1631,6 @@
         2550,
         2600,
         2700,
-        2750,
         2800,
         2850,
         3400,
@@ -1674,9 +1672,6 @@
       ],
       "validity_days_all": [
         0,
-        1,
-        3,
-        5,
         7,
         14,
         15,
@@ -1711,12 +1706,11 @@
         ]
       },
       "networks_rows": 17,
-      "rows_total": 23,
+      "rows_total": 20,
       "fup_policies": [
         "1 Mbps",
         "384 Kbps",
-        "512 Kbps",
-        "In case of exceeding daily 1 GB high-speed allowance, speed will be limited to 512 Kbps for the remainder of the day, which may impact your experience with video streaming and other data-intensive applications."
+        "512 Kbps"
       ],
       "activation_policies": [
         "first_data_usage",
@@ -1726,8 +1720,8 @@
         "с первого использования интернета",
         "с первого подключения к сети"
       ],
-      "topup_yes": 20,
-      "topup_no": 3,
+      "topup_yes": 19,
+      "topup_no": 1,
       "daily_reset_confirmed": false,
       "daily_reset_partial": false,
       "daily_throttle_continues": false,
@@ -2915,7 +2909,7 @@
       "daily_count": 4,
       "total_count": 19,
       "min_price_rub": 950,
-      "max_price_rub": 11450,
+      "max_price_rub": 12600,
       "validity_days_min": 0,
       "validity_days_max": 30,
       "volumes_gb": [
@@ -3002,8 +2996,8 @@
         10000,
         10050,
         10700,
-        11450,
         11600,
+        12600,
         14000,
         15050,
         15800,
@@ -4464,11 +4458,11 @@
       "name_ru": "Сен-Бартелеми",
       "strategy": "LOCAL",
       "local_count": 6,
-      "regional_count": 5,
+      "regional_count": 3,
       "daily_count": 5,
-      "total_count": 16,
+      "total_count": 14,
       "min_price_rub": 150,
-      "max_price_rub": 11450,
+      "max_price_rub": 2800,
       "validity_days_min": 0,
       "validity_days_max": 30,
       "volumes_gb": [
@@ -4546,7 +4540,6 @@
         2100,
         2150,
         2350,
-        2550,
         2600,
         2650,
         2700,
@@ -4562,7 +4555,6 @@
         7300,
         8800,
         9550,
-        11450,
         17550
       ],
       "term_days": [
@@ -4602,7 +4594,7 @@
         ]
       },
       "networks_rows": 11,
-      "rows_total": 16,
+      "rows_total": 14,
       "fup_policies": [
         "1 Mbps",
         "512 Kbps"
@@ -4615,7 +4607,7 @@
         "с первого использования интернета",
         "с первого подключения к сети"
       ],
-      "topup_yes": 16,
+      "topup_yes": 14,
       "topup_no": 0,
       "daily_reset_confirmed": false,
       "daily_reset_partial": false,
@@ -4628,9 +4620,9 @@
       "name_ru": "Бермуды",
       "strategy": "LOCAL",
       "local_count": 6,
-      "regional_count": 6,
+      "regional_count": 3,
       "daily_count": 3,
-      "total_count": 15,
+      "total_count": 12,
       "min_price_rub": 1050,
       "max_price_rub": 15550,
       "validity_days_min": 0,
@@ -4685,9 +4677,9 @@
         },
         {
           "data_gb": 20,
-          "price_rub": 11450,
+          "price_rub": 15550,
           "validity_days": 30,
-          "kind": "regional"
+          "kind": "local"
         }
       ],
       "all_purchasable_prices": [
@@ -4695,7 +4687,6 @@
         1450,
         1750,
         2050,
-        2550,
         2650,
         2750,
         2850,
@@ -4703,7 +4694,6 @@
         4050,
         4100,
         4700,
-        4750,
         5000,
         5600,
         5650,
@@ -4712,7 +4702,6 @@
         7900,
         7950,
         11100,
-        11450,
         11650,
         12950,
         15350,
@@ -4756,7 +4745,7 @@
         ]
       },
       "networks_rows": 9,
-      "rows_total": 15,
+      "rows_total": 12,
       "fup_policies": [
         "512 Kbps"
       ],
@@ -4768,7 +4757,7 @@
         "с первого использования интернета",
         "с первого подключения к сети"
       ],
-      "topup_yes": 14,
+      "topup_yes": 11,
       "topup_no": 1,
       "daily_reset_confirmed": false,
       "daily_reset_partial": false,
@@ -5231,8 +5220,8 @@
         10000,
         10750,
         10850,
-        11450,
         12500,
+        12600,
         12750,
         13650,
         14000,
@@ -5321,8 +5310,8 @@
       "strategy": "LOCAL",
       "local_count": 7,
       "regional_count": 8,
-      "daily_count": 8,
-      "total_count": 23,
+      "daily_count": 5,
+      "total_count": 20,
       "min_price_rub": 300,
       "max_price_rub": 16350,
       "validity_days_min": 0,
@@ -5338,7 +5327,7 @@
         30,
         50
       ],
-      "has_unlimited": true,
+      "has_unlimited": false,
       "regional_reach_max": 17,
       "offers": [
         {
@@ -5385,8 +5374,8 @@
         },
         {
           "data_gb": 30,
-          "price_rub": 6300,
-          "validity_days": 15,
+          "price_rub": 9600,
+          "validity_days": 30,
           "kind": "regional"
         },
         {
@@ -5413,7 +5402,6 @@
         2300,
         2550,
         2700,
-        2750,
         2800,
         2850,
         3550,
@@ -5426,12 +5414,12 @@
         5400,
         5600,
         5700,
-        6300,
         6750,
         7000,
         7750,
         7950,
         8100,
+        9600,
         10500,
         11000,
         14900,
@@ -5457,9 +5445,6 @@
       ],
       "validity_days_all": [
         0,
-        1,
-        3,
-        5,
         7,
         14,
         15,
@@ -5490,13 +5475,12 @@
           "TIM"
         ]
       },
-      "networks_rows": 16,
-      "rows_total": 23,
+      "networks_rows": 17,
+      "rows_total": 20,
       "fup_policies": [
         "1 Mbps",
         "384 Kbps",
-        "512 Kbps",
-        "In case of exceeding daily 1 GB high-speed allowance, speed will be limited to 512 Kbps for the remainder of the day, which may impact your experience with video streaming and other data-intensive applications."
+        "512 Kbps"
       ],
       "activation_policies": [
         "first_data_usage",
@@ -5506,8 +5490,8 @@
         "с первого использования интернета",
         "с первого подключения к сети"
       ],
-      "topup_yes": 21,
-      "topup_no": 2,
+      "topup_yes": 20,
+      "topup_no": 0,
       "daily_reset_confirmed": false,
       "daily_reset_partial": false,
       "daily_throttle_continues": false,
@@ -6035,12 +6019,12 @@
       "iso": "CA",
       "name_ru": "Канада",
       "strategy": "LOCAL",
-      "local_count": 9,
-      "regional_count": 8,
+      "local_count": 8,
+      "regional_count": 7,
       "daily_count": 7,
-      "total_count": 24,
+      "total_count": 22,
       "min_price_rub": 350,
-      "max_price_rub": 7700,
+      "max_price_rub": 12550,
       "validity_days_min": 0,
       "validity_days_max": 365,
       "volumes_gb": [
@@ -6050,15 +6034,13 @@
         3,
         5,
         10,
-        15,
         20,
-        25,
         35,
-        60,
+        50,
         75
       ],
       "has_unlimited": false,
-      "regional_reach_max": 6,
+      "regional_reach_max": 172,
       "offers": [
         {
           "data_gb": 0,
@@ -6097,20 +6079,8 @@
           "kind": "local"
         },
         {
-          "data_gb": 15,
-          "price_rub": 2800,
-          "validity_days": 15,
-          "kind": "regional"
-        },
-        {
           "data_gb": 20,
           "price_rub": 3800,
-          "validity_days": 30,
-          "kind": "local"
-        },
-        {
-          "data_gb": 25,
-          "price_rub": 4600,
           "validity_days": 30,
           "kind": "local"
         },
@@ -6121,9 +6091,9 @@
           "kind": "regional"
         },
         {
-          "data_gb": 60,
-          "price_rub": 7700,
-          "validity_days": 15,
+          "data_gb": 50,
+          "price_rub": 12550,
+          "validity_days": 180,
           "kind": "regional"
         },
         {
@@ -6136,6 +6106,7 @@
       "all_purchasable_prices": [
         350,
         450,
+        500,
         550,
         650,
         800,
@@ -6155,8 +6126,6 @@
         2400,
         2450,
         2600,
-        2650,
-        2800,
         2950,
         3150,
         3250,
@@ -6165,23 +6134,22 @@
         3900,
         4050,
         4150,
-        4500,
-        4600,
         4750,
         4800,
         5050,
+        5600,
         5700,
         5950,
         6100,
         6200,
         7650,
-        7700,
         8550,
         8650,
         8700,
         10650,
         11200,
         11950,
+        12550,
         14750,
         15700,
         17900,
@@ -6211,6 +6179,7 @@
         7,
         15,
         30,
+        180,
         365
       ],
       "speeds": [
@@ -6231,6 +6200,8 @@
           "Telus"
         ],
         "regional": [
+          "AT&T",
+          "Movistar",
           "Rogers Wireless",
           "T-Mobile",
           "Verizon"
@@ -6242,8 +6213,8 @@
           "Verizon"
         ]
       },
-      "networks_rows": 18,
-      "rows_total": 24,
+      "networks_rows": 20,
+      "rows_total": 22,
       "fup_policies": [
         "128 Kbps",
         "384 Kbps",
@@ -6260,7 +6231,7 @@
         "с первого использования интернета",
         "с первого подключения к сети"
       ],
-      "topup_yes": 21,
+      "topup_yes": 19,
       "topup_no": 3,
       "daily_reset_confirmed": false,
       "daily_reset_partial": false,
@@ -7135,8 +7106,8 @@
       "strategy": "LOCAL",
       "local_count": 7,
       "regional_count": 8,
-      "daily_count": 8,
-      "total_count": 23,
+      "daily_count": 5,
+      "total_count": 20,
       "min_price_rub": 400,
       "max_price_rub": 16350,
       "validity_days_min": 0,
@@ -7152,7 +7123,7 @@
         30,
         50
       ],
-      "has_unlimited": true,
+      "has_unlimited": false,
       "regional_reach_max": 172,
       "offers": [
         {
@@ -7199,8 +7170,8 @@
         },
         {
           "data_gb": 30,
-          "price_rub": 6300,
-          "validity_days": 15,
+          "price_rub": 9600,
+          "validity_days": 30,
           "kind": "regional"
         },
         {
@@ -7218,7 +7189,6 @@
         950,
         1050,
         1100,
-        1150,
         1350,
         1400,
         1450,
@@ -7235,16 +7205,15 @@
         3750,
         3950,
         4200,
-        4450,
         5050,
         5100,
         5500,
         5600,
         5950,
         6250,
-        6300,
         7600,
         8000,
+        9600,
         10900,
         11200,
         11400,
@@ -7271,9 +7240,6 @@
       ],
       "validity_days_all": [
         0,
-        1,
-        3,
-        5,
         7,
         15,
         30,
@@ -7303,13 +7269,12 @@
           "WOM"
         ]
       },
-      "networks_rows": 17,
-      "rows_total": 23,
+      "networks_rows": 18,
+      "rows_total": 20,
       "fup_policies": [
         "1 Mbps",
         "384 Kbps",
-        "512 Kbps",
-        "In case of exceeding daily 1 GB high-speed allowance, speed will be limited to 512 Kbps for the remainder of the day, which may impact your experience with video streaming and other data-intensive applications."
+        "512 Kbps"
       ],
       "activation_policies": [
         "first_data_usage",
@@ -7319,8 +7284,8 @@
         "с первого использования интернета",
         "с первого подключения к сети"
       ],
-      "topup_yes": 20,
-      "topup_no": 3,
+      "topup_yes": 19,
+      "topup_no": 1,
       "daily_reset_confirmed": false,
       "daily_reset_partial": false,
       "daily_throttle_continues": false,
@@ -7712,12 +7677,12 @@
       "iso": "CO",
       "name_ru": "Колумбия",
       "strategy": "LOCAL",
-      "local_count": 7,
-      "regional_count": 8,
-      "daily_count": 7,
-      "total_count": 22,
+      "local_count": 6,
+      "regional_count": 7,
+      "daily_count": 4,
+      "total_count": 17,
       "min_price_rub": 400,
-      "max_price_rub": 21700,
+      "max_price_rub": 5600,
       "validity_days_min": 0,
       "validity_days_max": 30,
       "volumes_gb": [
@@ -7727,12 +7692,10 @@
         3,
         5,
         10,
-        20,
-        30,
-        50
+        20
       ],
-      "has_unlimited": true,
-      "regional_reach_max": 17,
+      "has_unlimited": false,
+      "regional_reach_max": 172,
       "offers": [
         {
           "data_gb": 0,
@@ -7766,27 +7729,15 @@
         },
         {
           "data_gb": 10,
-          "price_rub": 3100,
+          "price_rub": 3800,
           "validity_days": 30,
-          "kind": "local"
+          "kind": "regional"
         },
         {
           "data_gb": 20,
           "price_rub": 4450,
           "validity_days": 30,
           "kind": "local"
-        },
-        {
-          "data_gb": 30,
-          "price_rub": 6300,
-          "validity_days": 15,
-          "kind": "regional"
-        },
-        {
-          "data_gb": 50,
-          "price_rub": 21700,
-          "validity_days": 30,
-          "kind": "regional"
         }
       ],
       "all_purchasable_prices": [
@@ -7795,7 +7746,6 @@
         900,
         950,
         1050,
-        1150,
         1250,
         1350,
         1450,
@@ -7807,10 +7757,8 @@
         2450,
         2550,
         2700,
-        2750,
         2850,
         3050,
-        3100,
         3250,
         3400,
         3800,
@@ -7820,11 +7768,9 @@
         5600,
         5950,
         6250,
-        6300,
         8900,
         10900,
-        16350,
-        21700
+        16350
       ],
       "term_days": [
         3,
@@ -7842,9 +7788,6 @@
       ],
       "validity_days_all": [
         0,
-        1,
-        3,
-        5,
         7,
         15,
         30
@@ -7868,10 +7811,9 @@
         ]
       },
       "networks_rows": 10,
-      "rows_total": 22,
+      "rows_total": 17,
       "fup_policies": [
-        "512 Kbps",
-        "In case of exceeding daily 1 GB high-speed allowance, speed will be limited to 512 Kbps for the remainder of the day, which may impact your experience with video streaming and other data-intensive applications."
+        "512 Kbps"
       ],
       "activation_policies": [
         "first_data_usage",
@@ -7881,8 +7823,8 @@
         "с первого использования интернета",
         "с первого подключения к сети"
       ],
-      "topup_yes": 19,
-      "topup_no": 3,
+      "topup_yes": 16,
+      "topup_no": 1,
       "daily_reset_confirmed": false,
       "daily_reset_partial": false,
       "daily_throttle_continues": false,
@@ -7893,12 +7835,12 @@
       "iso": "CR",
       "name_ru": "Коста-Рика",
       "strategy": "LOCAL",
-      "local_count": 7,
-      "regional_count": 8,
-      "daily_count": 7,
-      "total_count": 22,
+      "local_count": 3,
+      "regional_count": 7,
+      "daily_count": 4,
+      "total_count": 14,
       "min_price_rub": 450,
-      "max_price_rub": 21700,
+      "max_price_rub": 5600,
       "validity_days_min": 0,
       "validity_days_max": 30,
       "volumes_gb": [
@@ -7908,12 +7850,10 @@
         3,
         5,
         10,
-        20,
-        30,
-        50
+        20
       ],
-      "has_unlimited": true,
-      "regional_reach_max": 17,
+      "has_unlimited": false,
+      "regional_reach_max": 172,
       "offers": [
         {
           "data_gb": 0,
@@ -7941,66 +7881,46 @@
         },
         {
           "data_gb": 5,
-          "price_rub": 1300,
+          "price_rub": 2700,
           "validity_days": 30,
-          "kind": "local"
-        },
-        {
-          "data_gb": 10,
-          "price_rub": 1750,
-          "validity_days": 30,
-          "kind": "local"
-        },
-        {
-          "data_gb": 20,
-          "price_rub": 2850,
-          "validity_days": 30,
-          "kind": "local"
-        },
-        {
-          "data_gb": 30,
-          "price_rub": 6300,
-          "validity_days": 15,
           "kind": "regional"
         },
         {
-          "data_gb": 50,
+          "data_gb": 10,
+          "price_rub": 3800,
+          "validity_days": 30,
+          "kind": "regional"
+        },
+        {
+          "data_gb": 20,
           "price_rub": 5600,
           "validity_days": 30,
-          "kind": "local"
+          "kind": "regional"
         }
       ],
       "all_purchasable_prices": [
         450,
         700,
         800,
-        900,
         1000,
         1050,
-        1150,
         1250,
-        1300,
         1400,
         1450,
-        1750,
         1900,
         1950,
         2000,
         2400,
         2700,
-        2750,
         2800,
-        2850,
         2900,
         3400,
         3450,
         3800,
         4400,
-        4450,
         4750,
         5150,
         5600,
-        6300,
         6550,
         7000,
         9450,
@@ -8008,7 +7928,6 @@
         13550,
         18000,
         20300,
-        21700,
         37350
       ],
       "term_days": [
@@ -8027,9 +7946,6 @@
       ],
       "validity_days_all": [
         0,
-        1,
-        3,
-        5,
         7,
         15,
         30
@@ -8050,11 +7966,10 @@
         ]
       },
       "networks_rows": 7,
-      "rows_total": 22,
+      "rows_total": 14,
       "fup_policies": [
         "1 Mbps",
-        "512 Kbps",
-        "In case of exceeding daily 1 GB high-speed allowance, speed will be limited to 512 Kbps for the remainder of the day, which may impact your experience with video streaming and other data-intensive applications."
+        "512 Kbps"
       ],
       "activation_policies": [
         "first_data_usage",
@@ -8064,8 +7979,8 @@
         "с первого использования интернета",
         "с первого подключения к сети"
       ],
-      "topup_yes": 19,
-      "topup_no": 3,
+      "topup_yes": 13,
+      "topup_no": 1,
       "daily_reset_confirmed": false,
       "daily_reset_partial": false,
       "daily_throttle_continues": false,
@@ -8234,7 +8149,7 @@
       "daily_count": 4,
       "total_count": 19,
       "min_price_rub": 950,
-      "max_price_rub": 11450,
+      "max_price_rub": 12600,
       "validity_days_min": 0,
       "validity_days_max": 30,
       "volumes_gb": [
@@ -8320,8 +8235,8 @@
         8600,
         10000,
         10050,
-        11450,
         12100,
+        12600,
         14000,
         15050,
         15800,
@@ -9495,7 +9410,7 @@
       "daily_count": 3,
       "total_count": 18,
       "min_price_rub": 950,
-      "max_price_rub": 11450,
+      "max_price_rub": 12600,
       "validity_days_min": 0,
       "validity_days_max": 30,
       "volumes_gb": [
@@ -9582,7 +9497,7 @@
         10050,
         10150,
         10450,
-        11450,
+        12600,
         15050,
         15800,
         27700
@@ -9652,7 +9567,7 @@
       "daily_count": 6,
       "total_count": 20,
       "min_price_rub": 400,
-      "max_price_rub": 11450,
+      "max_price_rub": 12600,
       "validity_days_min": 0,
       "validity_days_max": 30,
       "volumes_gb": [
@@ -9747,7 +9662,7 @@
         10200,
         10600,
         11150,
-        11450,
+        12600,
         13400,
         14250,
         15900,
@@ -10026,8 +9941,8 @@
       "strategy": "LOCAL",
       "local_count": 6,
       "regional_count": 8,
-      "daily_count": 8,
-      "total_count": 22,
+      "daily_count": 5,
+      "total_count": 19,
       "min_price_rub": 400,
       "max_price_rub": 16350,
       "validity_days_min": 0,
@@ -10043,7 +9958,7 @@
         30,
         50
       ],
-      "has_unlimited": true,
+      "has_unlimited": false,
       "regional_reach_max": 172,
       "offers": [
         {
@@ -10090,8 +10005,8 @@
         },
         {
           "data_gb": 30,
-          "price_rub": 6300,
-          "validity_days": 15,
+          "price_rub": 9600,
+          "validity_days": 30,
           "kind": "regional"
         },
         {
@@ -10118,7 +10033,6 @@
         2200,
         2300,
         2550,
-        2750,
         2800,
         2850,
         2950,
@@ -10132,9 +10046,9 @@
         5600,
         5950,
         6250,
-        6300,
         7600,
         7950,
+        9600,
         10900,
         11100,
         11400,
@@ -10161,9 +10075,6 @@
       ],
       "validity_days_all": [
         0,
-        1,
-        3,
-        5,
         7,
         15,
         30,
@@ -10196,13 +10107,12 @@
           "Movistar"
         ]
       },
-      "networks_rows": 16,
-      "rows_total": 22,
+      "networks_rows": 17,
+      "rows_total": 19,
       "fup_policies": [
         "1 Mbps",
         "384 Kbps",
-        "512 Kbps",
-        "In case of exceeding daily 1 GB high-speed allowance, speed will be limited to 512 Kbps for the remainder of the day, which may impact your experience with video streaming and other data-intensive applications."
+        "512 Kbps"
       ],
       "activation_policies": [
         "first_data_usage",
@@ -10212,8 +10122,8 @@
         "с первого использования интернета",
         "с первого подключения к сети"
       ],
-      "topup_yes": 19,
-      "topup_no": 3,
+      "topup_yes": 18,
+      "topup_no": 1,
       "daily_reset_confirmed": false,
       "daily_reset_partial": false,
       "daily_throttle_continues": false,
@@ -12255,12 +12165,12 @@
       "iso": "GB",
       "name_ru": "Великобритания",
       "strategy": "LOCAL",
-      "local_count": 9,
+      "local_count": 8,
       "regional_count": 8,
       "daily_count": 8,
-      "total_count": 25,
+      "total_count": 24,
       "min_price_rub": 150,
-      "max_price_rub": 7000,
+      "max_price_rub": 4350,
       "validity_days_min": 0,
       "validity_days_max": 180,
       "volumes_gb": [
@@ -12274,8 +12184,7 @@
         20,
         25,
         30,
-        50,
-        999
+        50
       ],
       "has_unlimited": true,
       "regional_reach_max": 41,
@@ -12345,12 +12254,6 @@
           "price_rub": 3000,
           "validity_days": 30,
           "kind": "local"
-        },
-        {
-          "data_gb": 999,
-          "price_rub": 7000,
-          "validity_days": 30,
-          "kind": "local"
         }
       ],
       "all_purchasable_prices": [
@@ -12393,7 +12296,6 @@
         4800,
         5400,
         6350,
-        7000,
         8800,
         9550,
         17550
@@ -12514,7 +12416,7 @@
         ]
       },
       "networks_rows": 19,
-      "rows_total": 25,
+      "rows_total": 24,
       "fup_policies": [
         "1 Mbps",
         "3GB/day at 20Mbps high speed. Up to 1 Mbps speed limit afterwards, resets every 24 hours. Fair usage policy applies.",
@@ -12529,7 +12431,7 @@
         "с первого использования интернета",
         "с первого подключения к сети"
       ],
-      "topup_yes": 22,
+      "topup_yes": 21,
       "topup_no": 3,
       "daily_reset_confirmed": false,
       "daily_reset_partial": true,
@@ -12546,7 +12448,7 @@
       "daily_count": 3,
       "total_count": 18,
       "min_price_rub": 950,
-      "max_price_rub": 11450,
+      "max_price_rub": 12600,
       "validity_days_min": 0,
       "validity_days_max": 30,
       "volumes_gb": [
@@ -12631,7 +12533,7 @@
         10050,
         10150,
         10500,
-        11450,
+        12600,
         15050,
         15800,
         27700
@@ -12872,11 +12774,11 @@
       "name_ru": "Французская Гвиана",
       "strategy": "LOCAL",
       "local_count": 6,
-      "regional_count": 7,
-      "daily_count": 9,
-      "total_count": 22,
+      "regional_count": 3,
+      "daily_count": 6,
+      "total_count": 15,
       "min_price_rub": 150,
-      "max_price_rub": 21700,
+      "max_price_rub": 2800,
       "validity_days_min": 0,
       "validity_days_max": 30,
       "volumes_gb": [
@@ -12886,10 +12788,9 @@
         3,
         5,
         10,
-        20,
-        50
+        20
       ],
-      "has_unlimited": true,
+      "has_unlimited": false,
       "regional_reach_max": 172,
       "offers": [
         {
@@ -12933,12 +12834,6 @@
           "price_rub": 1650,
           "validity_days": 30,
           "kind": "local"
-        },
-        {
-          "data_gb": 50,
-          "price_rub": 21700,
-          "validity_days": 30,
-          "kind": "regional"
         }
       ],
       "all_purchasable_prices": [
@@ -12949,40 +12844,32 @@
         550,
         650,
         800,
-        900,
         950,
         1050,
         1100,
-        1150,
         1200,
         1300,
         1450,
-        1500,
         1550,
         1650,
         1800,
         1850,
-        2050,
         2150,
         2350,
         2600,
         2650,
-        2750,
         2800,
         3200,
         3300,
         3950,
         4350,
-        4450,
         4600,
         4800,
         6350,
         7300,
         8800,
         9550,
-        9650,
-        17550,
-        21700
+        17550
       ],
       "term_days": [
         3,
@@ -13002,35 +12889,57 @@
       ],
       "validity_days_all": [
         0,
-        1,
-        3,
-        5,
         7,
         15,
         30
       ],
       "speeds": [
+        "4G/5G",
         "5G"
       ],
       "networks": [
-        "Orange"
+        "C&W",
+        "Chippie",
+        "Claro",
+        "Digicel",
+        "FLOW",
+        "Liberty",
+        "Movistar",
+        "Orange",
+        "Personal",
+        "TIM",
+        "VIVA",
+        "free",
+        "movistar"
       ],
       "networks_by_block": {
         "local": [
           "Orange"
         ],
-        "regional": [],
+        "regional": [
+          "C&W",
+          "Chippie",
+          "Claro",
+          "Digicel",
+          "FLOW",
+          "Liberty",
+          "Movistar",
+          "Personal",
+          "TIM",
+          "VIVA",
+          "free",
+          "movistar"
+        ],
         "daily": [
           "Orange"
         ]
       },
-      "networks_rows": 12,
-      "rows_total": 22,
+      "networks_rows": 13,
+      "rows_total": 15,
       "fup_policies": [
         "1 Mbps",
         "500 Kbps",
-        "512 Kbps",
-        "In case of exceeding daily 1 GB high-speed allowance, speed will be limited to 512 Kbps for the remainder of the day, which may impact your experience with video streaming and other data-intensive applications."
+        "512 Kbps"
       ],
       "activation_policies": [
         "first_data_usage",
@@ -13040,8 +12949,8 @@
         "с первого использования интернета",
         "с первого подключения к сети"
       ],
-      "topup_yes": 19,
-      "topup_no": 3,
+      "topup_yes": 14,
+      "topup_no": 1,
       "daily_reset_confirmed": false,
       "daily_reset_partial": false,
       "daily_throttle_continues": false,
@@ -15052,9 +14961,9 @@
       "name_ru": "Гайана",
       "strategy": "LOCAL",
       "local_count": 7,
-      "regional_count": 6,
+      "regional_count": 3,
       "daily_count": 4,
-      "total_count": 17,
+      "total_count": 14,
       "min_price_rub": 1100,
       "max_price_rub": 13100,
       "validity_days_min": 0,
@@ -15109,9 +15018,9 @@
         },
         {
           "data_gb": 20,
-          "price_rub": 11450,
+          "price_rub": 13100,
           "validity_days": 30,
-          "kind": "regional"
+          "kind": "local"
         }
       ],
       "all_purchasable_prices": [
@@ -15120,14 +15029,12 @@
         1750,
         1800,
         2400,
-        2550,
         2650,
         2700,
         2800,
         2900,
         3500,
         4100,
-        4750,
         4800,
         4850,
         5600,
@@ -15138,7 +15045,6 @@
         7900,
         9100,
         10800,
-        11450,
         11850,
         13100,
         13200,
@@ -15188,7 +15094,7 @@
         ]
       },
       "networks_rows": 11,
-      "rows_total": 17,
+      "rows_total": 14,
       "fup_policies": [
         "1 Mbps",
         "512 Kbps"
@@ -15201,7 +15107,7 @@
         "с первого использования интернета",
         "с первого подключения к сети"
       ],
-      "topup_yes": 16,
+      "topup_yes": 13,
       "topup_no": 1,
       "daily_reset_confirmed": false,
       "daily_reset_partial": false,
@@ -15916,9 +15822,9 @@
       "name_ru": "Гаити",
       "strategy": "LOCAL",
       "local_count": 7,
-      "regional_count": 6,
+      "regional_count": 3,
       "daily_count": 4,
-      "total_count": 17,
+      "total_count": 14,
       "min_price_rub": 1450,
       "max_price_rub": 22950,
       "validity_days_min": 0,
@@ -15949,9 +15855,9 @@
         },
         {
           "data_gb": 2,
-          "price_rub": 2550,
+          "price_rub": 2700,
           "validity_days": 15,
-          "kind": "regional"
+          "kind": "local"
         },
         {
           "data_gb": 3,
@@ -15961,9 +15867,9 @@
         },
         {
           "data_gb": 5,
-          "price_rub": 4750,
+          "price_rub": 6150,
           "validity_days": 30,
-          "kind": "regional"
+          "kind": "local"
         },
         {
           "data_gb": 10,
@@ -15973,27 +15879,24 @@
         },
         {
           "data_gb": 20,
-          "price_rub": 11450,
+          "price_rub": 22950,
           "validity_days": 30,
-          "kind": "regional"
+          "kind": "local"
         }
       ],
       "all_purchasable_prices": [
         1450,
         1550,
-        2550,
         2650,
         2700,
         3700,
         3900,
         4000,
-        4750,
         5600,
         6150,
         6350,
         7950,
         8900,
-        11450,
         11900,
         12250,
         12650,
@@ -16051,7 +15954,7 @@
         ]
       },
       "networks_rows": 11,
-      "rows_total": 17,
+      "rows_total": 14,
       "fup_policies": [
         "1 Mbps",
         "384 Kbps"
@@ -16064,7 +15967,7 @@
         "с первого использования интернета",
         "с первого подключения к сети"
       ],
-      "topup_yes": 17,
+      "topup_yes": 14,
       "topup_no": 0,
       "daily_reset_confirmed": false,
       "daily_reset_partial": false,
@@ -18432,7 +18335,7 @@
       "daily_count": 2,
       "total_count": 18,
       "min_price_rub": 950,
-      "max_price_rub": 11450,
+      "max_price_rub": 12600,
       "validity_days_min": 0,
       "validity_days_max": 30,
       "volumes_gb": [
@@ -18515,8 +18418,8 @@
         7100,
         9500,
         11250,
-        11450,
         11600,
+        12600,
         14250,
         26200
       ],
@@ -18602,10 +18505,10 @@
       "iso": "JO",
       "name_ru": "Иордания",
       "strategy": "LOCAL",
-      "local_count": 6,
+      "local_count": 3,
       "regional_count": 6,
       "daily_count": 5,
-      "total_count": 17,
+      "total_count": 14,
       "min_price_rub": 450,
       "max_price_rub": 5800,
       "validity_days_min": 0,
@@ -18642,27 +18545,27 @@
         },
         {
           "data_gb": 3,
-          "price_rub": 1050,
-          "validity_days": 30,
+          "price_rub": 1100,
+          "validity_days": 15,
           "kind": "local"
         },
         {
           "data_gb": 5,
-          "price_rub": 1300,
+          "price_rub": 1850,
           "validity_days": 30,
-          "kind": "local"
+          "kind": "regional"
         },
         {
           "data_gb": 10,
-          "price_rub": 2350,
+          "price_rub": 3000,
           "validity_days": 30,
-          "kind": "local"
+          "kind": "regional"
         },
         {
           "data_gb": 20,
-          "price_rub": 3500,
+          "price_rub": 5200,
           "validity_days": 30,
-          "kind": "local"
+          "kind": "regional"
         }
       ],
       "all_purchasable_prices": [
@@ -18685,7 +18588,6 @@
         2900,
         3000,
         3050,
-        3500,
         4250,
         4300,
         4350,
@@ -18741,8 +18643,8 @@
           "Zain"
         ]
       },
-      "networks_rows": 7,
-      "rows_total": 17,
+      "networks_rows": 8,
+      "rows_total": 14,
       "fup_policies": [
         "1 Mbps",
         "500 Kbps",
@@ -18756,7 +18658,7 @@
         "с первого использования интернета",
         "с первого подключения к сети"
       ],
-      "topup_yes": 16,
+      "topup_yes": 13,
       "topup_no": 1,
       "daily_reset_confirmed": false,
       "daily_reset_partial": false,
@@ -19773,7 +19675,7 @@
       "daily_count": 3,
       "total_count": 17,
       "min_price_rub": 950,
-      "max_price_rub": 11450,
+      "max_price_rub": 12600,
       "validity_days_min": 0,
       "validity_days_max": 30,
       "volumes_gb": [
@@ -19858,7 +19760,7 @@
         10050,
         10150,
         10450,
-        11450,
+        12600,
         15050,
         15800,
         27700
@@ -20600,7 +20502,7 @@
       "daily_count": 3,
       "total_count": 18,
       "min_price_rub": 950,
-      "max_price_rub": 11450,
+      "max_price_rub": 12600,
       "validity_days_min": 0,
       "validity_days_max": 30,
       "volumes_gb": [
@@ -20687,7 +20589,7 @@
         10050,
         10150,
         11250,
-        11450,
+        12600,
         15050,
         15800,
         27700
@@ -21230,7 +21132,7 @@
       "daily_count": 3,
       "total_count": 18,
       "min_price_rub": 950,
-      "max_price_rub": 11450,
+      "max_price_rub": 12600,
       "validity_days_min": 0,
       "validity_days_max": 30,
       "volumes_gb": [
@@ -21316,7 +21218,7 @@
         10050,
         10150,
         10450,
-        11450,
+        12600,
         15050,
         15800,
         27700
@@ -23734,11 +23636,11 @@
       "name_ru": "Сен-Мартен",
       "strategy": "LOCAL",
       "local_count": 6,
-      "regional_count": 5,
+      "regional_count": 3,
       "daily_count": 5,
-      "total_count": 16,
+      "total_count": 14,
       "min_price_rub": 150,
-      "max_price_rub": 11450,
+      "max_price_rub": 2800,
       "validity_days_min": 0,
       "validity_days_max": 30,
       "volumes_gb": [
@@ -23816,7 +23718,6 @@
         2100,
         2150,
         2350,
-        2550,
         2600,
         2650,
         2700,
@@ -23832,7 +23733,6 @@
         7300,
         8800,
         9550,
-        11450,
         17550
       ],
       "term_days": [
@@ -23872,7 +23772,7 @@
         ]
       },
       "networks_rows": 11,
-      "rows_total": 16,
+      "rows_total": 14,
       "fup_policies": [
         "1 Mbps",
         "512 Kbps"
@@ -23885,7 +23785,7 @@
         "с первого использования интернета",
         "с первого подключения к сети"
       ],
-      "topup_yes": 16,
+      "topup_yes": 14,
       "topup_no": 0,
       "daily_reset_confirmed": false,
       "daily_reset_partial": false,
@@ -24885,11 +24785,11 @@
       "name_ru": "Мартиника",
       "strategy": "LOCAL",
       "local_count": 6,
-      "regional_count": 5,
+      "regional_count": 3,
       "daily_count": 5,
-      "total_count": 16,
+      "total_count": 14,
       "min_price_rub": 150,
-      "max_price_rub": 11450,
+      "max_price_rub": 2800,
       "validity_days_min": 0,
       "validity_days_max": 30,
       "volumes_gb": [
@@ -24966,7 +24866,6 @@
         2100,
         2150,
         2350,
-        2550,
         2600,
         2650,
         2700,
@@ -24981,7 +24880,6 @@
         7300,
         8800,
         9550,
-        11450,
         17550
       ],
       "term_days": [
@@ -25021,7 +24919,7 @@
         ]
       },
       "networks_rows": 11,
-      "rows_total": 16,
+      "rows_total": 14,
       "fup_policies": [
         "1 Mbps",
         "512 Kbps"
@@ -25034,7 +24932,7 @@
         "с первого использования интернета",
         "с первого подключения к сети"
       ],
-      "topup_yes": 16,
+      "topup_yes": 14,
       "topup_no": 0,
       "daily_reset_confirmed": false,
       "daily_reset_partial": false,
@@ -25210,7 +25108,7 @@
       "daily_count": 3,
       "total_count": 17,
       "min_price_rub": 950,
-      "max_price_rub": 11450,
+      "max_price_rub": 12600,
       "validity_days_min": 0,
       "validity_days_max": 30,
       "volumes_gb": [
@@ -25294,7 +25192,7 @@
         10050,
         10150,
         10450,
-        11450,
+        12600,
         15050,
         15800,
         27700
@@ -26168,13 +26066,13 @@
       "name_ru": "Мексика",
       "strategy": "LOCAL",
       "local_count": 9,
-      "regional_count": 8,
-      "daily_count": 10,
-      "total_count": 27,
+      "regional_count": 7,
+      "daily_count": 7,
+      "total_count": 23,
       "min_price_rub": 350,
-      "max_price_rub": 10750,
+      "max_price_rub": 12550,
       "validity_days_min": 0,
-      "validity_days_max": 30,
+      "validity_days_max": 180,
       "volumes_gb": [
         0,
         1,
@@ -26182,14 +26080,12 @@
         3,
         5,
         10,
-        15,
         20,
         30,
-        50,
-        60
+        50
       ],
-      "has_unlimited": true,
-      "regional_reach_max": 11,
+      "has_unlimited": false,
+      "regional_reach_max": 17,
       "offers": [
         {
           "data_gb": 0,
@@ -26223,15 +26119,9 @@
         },
         {
           "data_gb": 10,
-          "price_rub": 2650,
+          "price_rub": 2700,
           "validity_days": 30,
-          "kind": "regional"
-        },
-        {
-          "data_gb": 15,
-          "price_rub": 2800,
-          "validity_days": 15,
-          "kind": "regional"
+          "kind": "local"
         },
         {
           "data_gb": 20,
@@ -26241,32 +26131,26 @@
         },
         {
           "data_gb": 30,
-          "price_rub": 6300,
-          "validity_days": 15,
-          "kind": "regional"
+          "price_rub": 6700,
+          "validity_days": 30,
+          "kind": "local"
         },
         {
           "data_gb": 50,
           "price_rub": 10750,
           "validity_days": 30,
           "kind": "local"
-        },
-        {
-          "data_gb": 60,
-          "price_rub": 7700,
-          "validity_days": 15,
-          "kind": "regional"
         }
       ],
       "all_purchasable_prices": [
         350,
         450,
+        500,
         650,
         700,
         950,
         1000,
         1050,
-        1150,
         1250,
         1400,
         1500,
@@ -26278,24 +26162,22 @@
         2550,
         2650,
         2700,
-        2750,
         2800,
         2950,
         3500,
+        3800,
         3850,
         3900,
         4000,
         4100,
         4150,
         4300,
-        4450,
-        4500,
         5200,
         5550,
+        5600,
         5800,
         6100,
         6200,
-        6300,
         6450,
         6700,
         7700,
@@ -26307,6 +26189,7 @@
         11500,
         11650,
         11950,
+        12550,
         16100,
         17900,
         21200,
@@ -26333,12 +26216,10 @@
       ],
       "validity_days_all": [
         0,
-        1,
-        3,
-        5,
         7,
         15,
-        30
+        30,
+        180
       ],
       "speeds": [
         "4G/5G"
@@ -26369,12 +26250,11 @@
           "Verizon"
         ]
       },
-      "networks_rows": 18,
-      "rows_total": 27,
+      "networks_rows": 20,
+      "rows_total": 23,
       "fup_policies": [
         "384 Kbps",
-        "512 Kbps",
-        "In case of exceeding daily 1 GB high-speed allowance, speed will be limited to 512 Kbps for the remainder of the day, which may impact your experience with video streaming and other data-intensive applications."
+        "512 Kbps"
       ],
       "activation_policies": [
         "first_data_usage",
@@ -26384,8 +26264,8 @@
         "с первого использования интернета",
         "с первого подключения к сети"
       ],
-      "topup_yes": 22,
-      "topup_no": 5,
+      "topup_yes": 20,
+      "topup_no": 3,
       "daily_reset_confirmed": false,
       "daily_reset_partial": false,
       "daily_throttle_continues": false,
@@ -28644,10 +28524,10 @@
       "iso": "PA",
       "name_ru": "Панама",
       "strategy": "LOCAL",
-      "local_count": 6,
+      "local_count": 4,
       "regional_count": 7,
       "daily_count": 6,
-      "total_count": 19,
+      "total_count": 17,
       "min_price_rub": 800,
       "max_price_rub": 12850,
       "validity_days_min": 0,
@@ -28685,21 +28565,21 @@
         },
         {
           "data_gb": 3,
-          "price_rub": 1750,
-          "validity_days": 30,
+          "price_rub": 1900,
+          "validity_days": 15,
           "kind": "local"
         },
         {
           "data_gb": 5,
           "price_rub": 2700,
           "validity_days": 30,
-          "kind": "local"
+          "kind": "regional"
         },
         {
           "data_gb": 10,
-          "price_rub": 3650,
+          "price_rub": 3800,
           "validity_days": 30,
-          "kind": "local"
+          "kind": "regional"
         },
         {
           "data_gb": 20,
@@ -28720,14 +28600,12 @@
         1150,
         1300,
         1450,
-        1750,
         1850,
         1900,
         2550,
         2700,
         3150,
         3200,
-        3650,
         3800,
         4700,
         5100,
@@ -28797,8 +28675,8 @@
           "TIGO(Movistar)"
         ]
       },
-      "networks_rows": 7,
-      "rows_total": 19,
+      "networks_rows": 8,
+      "rows_total": 17,
       "fup_policies": [
         "1 Mbps",
         "512 Kbps"
@@ -28811,7 +28689,7 @@
         "с первого использования интернета",
         "с первого подключения к сети"
       ],
-      "topup_yes": 18,
+      "topup_yes": 16,
       "topup_no": 1,
       "daily_reset_confirmed": false,
       "daily_reset_partial": false,
@@ -28823,10 +28701,10 @@
       "iso": "PE",
       "name_ru": "Перу",
       "strategy": "LOCAL",
-      "local_count": 7,
+      "local_count": 6,
       "regional_count": 8,
-      "daily_count": 9,
-      "total_count": 24,
+      "daily_count": 6,
+      "total_count": 20,
       "min_price_rub": 400,
       "max_price_rub": 16350,
       "validity_days_min": 0,
@@ -28842,7 +28720,7 @@
         30,
         50
       ],
-      "has_unlimited": true,
+      "has_unlimited": false,
       "regional_reach_max": 172,
       "offers": [
         {
@@ -28883,14 +28761,14 @@
         },
         {
           "data_gb": 20,
-          "price_rub": 5150,
+          "price_rub": 5600,
           "validity_days": 30,
-          "kind": "local"
+          "kind": "regional"
         },
         {
           "data_gb": 30,
-          "price_rub": 6300,
-          "validity_days": 15,
+          "price_rub": 9600,
+          "validity_days": 30,
           "kind": "regional"
         },
         {
@@ -28918,7 +28796,6 @@
         2300,
         2550,
         2600,
-        2750,
         2850,
         2900,
         3200,
@@ -28926,7 +28803,6 @@
         3650,
         3750,
         3950,
-        4450,
         5050,
         5100,
         5150,
@@ -28934,10 +28810,10 @@
         5600,
         5950,
         6250,
-        6300,
         7100,
         7150,
         8000,
+        9600,
         9700,
         9850,
         10600,
@@ -28969,9 +28845,6 @@
       ],
       "validity_days_all": [
         0,
-        1,
-        3,
-        5,
         7,
         15,
         30,
@@ -29004,13 +28877,12 @@
           "Movistar"
         ]
       },
-      "networks_rows": 17,
-      "rows_total": 24,
+      "networks_rows": 18,
+      "rows_total": 20,
       "fup_policies": [
         "1 Mbps",
         "384 Kbps",
-        "512 Kbps",
-        "In case of exceeding daily 1 GB high-speed allowance, speed will be limited to 512 Kbps for the remainder of the day, which may impact your experience with video streaming and other data-intensive applications."
+        "512 Kbps"
       ],
       "activation_policies": [
         "first_data_usage",
@@ -29020,8 +28892,8 @@
         "с первого использования интернета",
         "с первого подключения к сети"
       ],
-      "topup_yes": 21,
-      "topup_no": 3,
+      "topup_yes": 19,
+      "topup_no": 1,
       "daily_reset_confirmed": false,
       "daily_reset_partial": false,
       "daily_throttle_continues": false,
@@ -31887,10 +31759,10 @@
       "iso": "SA",
       "name_ru": "Саудовская Аравия",
       "strategy": "LOCAL",
-      "local_count": 8,
+      "local_count": 7,
       "regional_count": 8,
       "daily_count": 6,
-      "total_count": 22,
+      "total_count": 21,
       "min_price_rub": 400,
       "max_price_rub": 10850,
       "validity_days_min": 0,
@@ -31952,9 +31824,9 @@
         },
         {
           "data_gb": 50,
-          "price_rub": 9650,
-          "validity_days": 30,
-          "kind": "local"
+          "price_rub": 10850,
+          "validity_days": 180,
+          "kind": "regional"
         }
       ],
       "all_purchasable_prices": [
@@ -31993,7 +31865,6 @@
         7550,
         8150,
         8600,
-        9650,
         10850,
         11200,
         11300,
@@ -32127,23 +31998,21 @@
         ]
       },
       "networks_rows": 20,
-      "rows_total": 22,
+      "rows_total": 21,
       "fup_policies": [
         "1 Mbps",
         "384 Kbps",
         "512 Kbps"
       ],
       "activation_policies": [
-        "first_data_usage",
         "installation",
         "unknown"
       ],
       "activation_labels": [
         "после установки eSIM",
-        "с первого использования интернета",
         "с первого подключения к сети"
       ],
-      "topup_yes": 21,
+      "topup_yes": 20,
       "topup_no": 1,
       "daily_reset_confirmed": false,
       "daily_reset_partial": false,
@@ -34074,9 +33943,9 @@
       "name_ru": "Суринам",
       "strategy": "LOCAL",
       "local_count": 7,
-      "regional_count": 6,
+      "regional_count": 3,
       "daily_count": 5,
-      "total_count": 18,
+      "total_count": 15,
       "min_price_rub": 950,
       "max_price_rub": 12750,
       "validity_days_min": 0,
@@ -34143,14 +34012,12 @@
         2100,
         2150,
         2200,
-        2550,
         2650,
         2750,
         3000,
         3250,
         3750,
         4150,
-        4750,
         5200,
         5450,
         5600,
@@ -34163,7 +34030,6 @@
         10050,
         10400,
         10700,
-        11450,
         12750,
         14000,
         15050,
@@ -34215,7 +34081,7 @@
         ]
       },
       "networks_rows": 12,
-      "rows_total": 18,
+      "rows_total": 15,
       "fup_policies": [
         "1 Mbps",
         "384 Kbps",
@@ -34229,7 +34095,7 @@
         "с первого использования интернета",
         "с первого подключения к сети"
       ],
-      "topup_yes": 17,
+      "topup_yes": 14,
       "topup_no": 1,
       "daily_reset_confirmed": false,
       "daily_reset_partial": false,
@@ -34242,11 +34108,11 @@
       "name_ru": "Сальвадор",
       "strategy": "LOCAL",
       "local_count": 4,
-      "regional_count": 8,
-      "daily_count": 4,
-      "total_count": 16,
+      "regional_count": 7,
+      "daily_count": 1,
+      "total_count": 12,
       "min_price_rub": 400,
-      "max_price_rub": 21700,
+      "max_price_rub": 5600,
       "validity_days_min": 0,
       "validity_days_max": 30,
       "volumes_gb": [
@@ -34256,18 +34122,16 @@
         3,
         5,
         10,
-        20,
-        30,
-        50
+        20
       ],
-      "has_unlimited": true,
-      "regional_reach_max": 17,
+      "has_unlimited": false,
+      "regional_reach_max": 172,
       "offers": [
         {
           "data_gb": 0,
-          "price_rub": 1150,
-          "validity_days": 1,
-          "kind": "regional"
+          "price_rub": 2800,
+          "validity_days": 0,
+          "kind": "local"
         },
         {
           "data_gb": 1,
@@ -34304,41 +34168,25 @@
           "price_rub": 5600,
           "validity_days": 30,
           "kind": "regional"
-        },
-        {
-          "data_gb": 30,
-          "price_rub": 6300,
-          "validity_days": 15,
-          "kind": "regional"
-        },
-        {
-          "data_gb": 50,
-          "price_rub": 21700,
-          "validity_days": 30,
-          "kind": "regional"
         }
       ],
       "all_purchasable_prices": [
         400,
         700,
         900,
-        1150,
+        1050,
         1250,
         1450,
         1900,
         2700,
-        2750,
         2800,
         3800,
         3950,
-        4450,
         5500,
         5600,
-        6300,
         7600,
         11400,
-        21000,
-        21700
+        21000
       ],
       "term_days": [
         3,
@@ -34349,14 +34197,10 @@
         30
       ],
       "daily_gb": [
-        1,
         3
       ],
       "validity_days_all": [
         0,
-        1,
-        3,
-        5,
         7,
         15,
         30
@@ -34380,10 +34224,9 @@
         ]
       },
       "networks_rows": 5,
-      "rows_total": 16,
+      "rows_total": 12,
       "fup_policies": [
-        "1 Mbps",
-        "In case of exceeding daily 1 GB high-speed allowance, speed will be limited to 512 Kbps for the remainder of the day, which may impact your experience with video streaming and other data-intensive applications."
+        "1 Mbps"
       ],
       "activation_policies": [
         "first_data_usage",
@@ -34393,13 +34236,13 @@
         "с первого использования интернета",
         "с первого подключения к сети"
       ],
-      "topup_yes": 14,
-      "topup_no": 2,
+      "topup_yes": 12,
+      "topup_no": 0,
       "daily_reset_confirmed": false,
       "daily_reset_partial": false,
       "daily_throttle_continues": false,
       "min_volume_price_rub": 400,
-      "min_daily_price_rub": 1150
+      "min_daily_price_rub": 2800
     },
     "sint-maarten": {
       "iso": "SX",
@@ -34732,7 +34575,7 @@
         },
         {
           "data_gb": 20,
-          "price_rub": 11450,
+          "price_rub": 12600,
           "validity_days": 30,
           "kind": "regional"
         }
@@ -34761,7 +34604,7 @@
         9900,
         10250,
         10750,
-        11450,
+        12600,
         12750,
         13650,
         18900,
@@ -36081,12 +35924,12 @@
       "iso": "TR",
       "name_ru": "Турция",
       "strategy": "LOCAL",
-      "local_count": 10,
+      "local_count": 9,
       "regional_count": 8,
       "daily_count": 6,
-      "total_count": 24,
+      "total_count": 23,
       "min_price_rub": 150,
-      "max_price_rub": 7000,
+      "max_price_rub": 3350,
       "validity_days_min": 0,
       "validity_days_max": 180,
       "volumes_gb": [
@@ -36100,8 +35943,7 @@
         15,
         20,
         25,
-        50,
-        100
+        50
       ],
       "has_unlimited": false,
       "regional_reach_max": 41,
@@ -36171,12 +36013,6 @@
           "price_rub": 2550,
           "validity_days": 30,
           "kind": "local"
-        },
-        {
-          "data_gb": 100,
-          "price_rub": 7000,
-          "validity_days": 30,
-          "kind": "local"
         }
       ],
       "all_purchasable_prices": [
@@ -36220,7 +36056,6 @@
         4200,
         5550,
         6050,
-        7000,
         7750,
         11150
       ],
@@ -36267,7 +36102,7 @@
         ]
       },
       "networks_rows": 15,
-      "rows_total": 24,
+      "rows_total": 23,
       "fup_policies": [
         "1 Mbps",
         "500 Kbps",
@@ -36281,7 +36116,7 @@
         "с первого использования интернета",
         "с первого подключения к сети"
       ],
-      "topup_yes": 23,
+      "topup_yes": 22,
       "topup_no": 1,
       "daily_reset_confirmed": false,
       "daily_reset_partial": false,
@@ -36294,9 +36129,9 @@
       "name_ru": "Тринидад и Тобаго",
       "strategy": "LOCAL",
       "local_count": 7,
-      "regional_count": 6,
+      "regional_count": 3,
       "daily_count": 3,
-      "total_count": 16,
+      "total_count": 13,
       "min_price_rub": 1050,
       "max_price_rub": 14850,
       "validity_days_min": 0,
@@ -36351,9 +36186,9 @@
         },
         {
           "data_gb": 20,
-          "price_rub": 11450,
+          "price_rub": 14850,
           "validity_days": 30,
-          "kind": "regional"
+          "kind": "local"
         }
       ],
       "all_purchasable_prices": [
@@ -36362,14 +36197,12 @@
         1700,
         2450,
         2500,
-        2550,
         2650,
         2700,
         2850,
         3450,
         3750,
         4050,
-        4750,
         4800,
         4850,
         5600,
@@ -36380,7 +36213,6 @@
         7850,
         9950,
         10750,
-        11450,
         11750,
         14850,
         18300,
@@ -36423,7 +36255,7 @@
         ]
       },
       "networks_rows": 10,
-      "rows_total": 16,
+      "rows_total": 13,
       "fup_policies": [
         "512 Kbps"
       ],
@@ -36435,7 +36267,7 @@
         "с первого использования интернета",
         "с первого подключения к сети"
       ],
-      "topup_yes": 15,
+      "topup_yes": 12,
       "topup_no": 1,
       "daily_reset_confirmed": false,
       "daily_reset_partial": false,
@@ -37135,7 +36967,7 @@
       "daily_count": 7,
       "total_count": 26,
       "min_price_rub": 200,
-      "max_price_rub": 9750,
+      "max_price_rub": 12200,
       "validity_days_min": 0,
       "validity_days_max": 180,
       "volumes_gb": [
@@ -37216,8 +37048,8 @@
         },
         {
           "data_gb": 100,
-          "price_rub": 9750,
-          "validity_days": 30,
+          "price_rub": 12200,
+          "validity_days": 10,
           "kind": "local"
         }
       ],
@@ -37263,8 +37095,8 @@
         6900,
         7650,
         7700,
-        9750,
         11500,
+        12200,
         12750,
         21200
       ],
@@ -37288,6 +37120,7 @@
       "validity_days_all": [
         0,
         7,
+        10,
         15,
         30,
         90,
@@ -37317,7 +37150,7 @@
           "Verizon"
         ]
       },
-      "networks_rows": 18,
+      "networks_rows": 19,
       "rows_total": 26,
       "fup_policies": [
         "384 Kbps",
@@ -37345,8 +37178,8 @@
       "strategy": "LOCAL",
       "local_count": 7,
       "regional_count": 8,
-      "daily_count": 9,
-      "total_count": 24,
+      "daily_count": 6,
+      "total_count": 21,
       "min_price_rub": 500,
       "max_price_rub": 16350,
       "validity_days_min": 0,
@@ -37362,7 +37195,7 @@
         30,
         50
       ],
-      "has_unlimited": true,
+      "has_unlimited": false,
       "regional_reach_max": 172,
       "offers": [
         {
@@ -37425,7 +37258,6 @@
         600,
         900,
         950,
-        1150,
         1300,
         1350,
         1400,
@@ -37436,7 +37268,6 @@
         2300,
         2450,
         2500,
-        2750,
         2850,
         2950,
         3300,
@@ -37444,7 +37275,6 @@
         3550,
         3600,
         3750,
-        4450,
         4900,
         5050,
         5150,
@@ -37492,9 +37322,6 @@
       ],
       "validity_days_all": [
         0,
-        1,
-        3,
-        5,
         7,
         15,
         30,
@@ -37530,12 +37357,11 @@
         ]
       },
       "networks_rows": 19,
-      "rows_total": 24,
+      "rows_total": 21,
       "fup_policies": [
         "1 Mbps",
         "384 Kbps",
-        "512 Kbps",
-        "In case of exceeding daily 1 GB high-speed allowance, speed will be limited to 512 Kbps for the remainder of the day, which may impact your experience with video streaming and other data-intensive applications."
+        "512 Kbps"
       ],
       "activation_policies": [
         "first_data_usage",
@@ -37545,8 +37371,8 @@
         "с первого использования интернета",
         "с первого подключения к сети"
       ],
-      "topup_yes": 21,
-      "topup_no": 3,
+      "topup_yes": 20,
+      "topup_no": 1,
       "daily_reset_confirmed": false,
       "daily_reset_partial": false,
       "daily_throttle_continues": false,
@@ -38073,7 +37899,7 @@
         },
         {
           "data_gb": 20,
-          "price_rub": 11450,
+          "price_rub": 12600,
           "validity_days": 30,
           "kind": "regional"
         }
@@ -38100,8 +37926,8 @@
         7950,
         9350,
         9500,
-        11450,
         11600,
+        12600,
         13100,
         14250,
         15550,
@@ -38354,7 +38180,7 @@
       "daily_count": 3,
       "total_count": 18,
       "min_price_rub": 950,
-      "max_price_rub": 11450,
+      "max_price_rub": 12600,
       "validity_days_min": 0,
       "validity_days_max": 30,
       "volumes_gb": [
@@ -38441,7 +38267,7 @@
         10050,
         10150,
         11250,
-        11450,
+        12600,
         15050,
         15800,
         27700
