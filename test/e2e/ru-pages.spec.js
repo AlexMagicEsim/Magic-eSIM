@@ -44,8 +44,20 @@ async function axeViolations(page) {
     .violations.map((v) => `${v.id}: ${v.nodes.length}`));
 }
 
+// The fold needs a page with MORE than six daily cards, and which page has that is the day's assortment (2026-12-18:
+// Turkey fell to exactly six and this test went red though the fold was right). So the page is chosen from the catalogue
+// the pages were built from (seo/catalogue-countries.json, the published layout's counts): Turkey while it qualifies,
+// else the first page in slug order with all three blocks and more than six daily cards. Nothing else is relaxed.
+const COUNTRIES = JSON.parse(fs.readFileSync(path.join(__dirname, '..', '..', 'seo', 'catalogue-countries.json'), 'utf8')).countries;
+const foldsDaily = (c) => !c.renders_nothing && c.local_count > 0 && c.regional_count > 0 && c.daily_count > 6;
+const FOLD_PAGE = (() => {
+  const tr = COUNTRIES.find((c) => c.slug === 'turkey');
+  return tr && foldsDaily(tr) ? tr : COUNTRIES.filter(foldsDaily).sort((a, b) => a.slug.localeCompare(b.slug))[0];
+})();
+
 test('country page: local, regional, daily — the EN order (outside the SEO experiment), folded at six, with jump links', async ({ page }) => {
-  const st = await open(page, '/ru/esim/turkey/');
+  expect(FOLD_PAGE, 'some country page has all three blocks and more than six daily cards').toBeTruthy();
+  const st = await open(page, `/ru/esim/${FOLD_PAGE.slug}/`);
   await expect(page.locator('#dailyGrid .plan').first()).toBeVisible();
   const order = await page.evaluate(() => [...document.querySelectorAll('.plan-block:not([hidden])')].map((s) => s.id));
   expect(order).toEqual(['localBlock', 'regionalBlock', 'dailyBlock']);

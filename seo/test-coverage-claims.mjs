@@ -337,15 +337,19 @@ test('WORLD is a catalogue in which every authored claim holds — or a mutation
   assert.deepEqual(broken, [], 'test/fixtures/seo-test-catalogue.json must hold every claim; refresh it as the note above says');
 });
 
-test('mutation: Zambia removed from «Africa 5GB 30Days» turns South Africa red', () => {
+// 2026-12-18: was «Zambia removed from «Africa 5GB 30Days»» — the page no longer
+// says anything about Zambia in the Africa packs (the cards with Zambia left the
+// live catalogue). Same detector, a country the page still promises in EVERY
+// Africa pack: Eswatini (claim sz-bw-all-africa).
+test('mutation: Eswatini removed from «Africa 3 GB» turns South Africa red', () => {
   const c = clone(WORLD.packages);
   assert.deepEqual(liveRun('south-africa', c), [], 'baseline must be green');
-  const [af5] = byName(c, /^Africa 5GB 30Days$/);
-  af5.coverage_country_codes = af5.coverage_country_codes.filter((x) => x !== 'ZM');
-  af5.region = af5.coverage_country_codes.join(', ');
+  const af3 = byName(c, /^Africa 3 GB$/).find((p) => p.validity_days === 30);
+  af3.coverage_country_codes = af3.coverage_country_codes.filter((x) => x !== 'SZ');
+  af3.region = af3.coverage_country_codes.join(', ');
   const problems = liveRun('south-africa', c);
   assert.ok(problems.length > 0 && problems.every((p) => p.slug === 'south-africa'));
-  assert.ok(problems.some((p) => p.message.includes(af5.package_id)), problems.map(formatProblem).join('\n'));
+  assert.ok(problems.some((p) => p.message.includes(af3.package_id)), problems.map(formatProblem).join('\n'));
 });
 
 test('mutation: New Zealand removed from «Australia and NZ» turns Australia red', () => {
@@ -398,9 +402,12 @@ test('mutation: Lesotho added anywhere visible turns South Africa red (the «no 
 
 test('mutation: the product a story rests on is deleted, or its price zeroed', () => {
   for (const kill of [(c, id) => c.filter((p) => p.package_id !== id), (c, id) => c.map((p) => (p.package_id === id ? { ...p, price: 0 } : p))]) {
+    // 2026-12-18: the South Africa story no longer rests on one card; Brazil's
+    // «шестнадцать стран» rests on «Latin America 20 GB» (claim count-cov).
     const c0 = clone(WORLD.packages);
-    const [af5] = byName(c0, /^Africa 5GB 30Days$/);
-    assert.ok(liveRun('south-africa', kill(c0, af5.package_id)).length > 0);
+    const [la20] = byName(c0, /^Latin America 20 GB$/);
+    assert.deepEqual(liveRun('brazil', c0), [], 'baseline must be green');
+    assert.ok(liveRun('brazil', kill(c0, la20.package_id)).length > 0);
   }
 });
 
@@ -639,14 +646,16 @@ test('review over-strict: harmless catalogue moves keep the corpus green', () =>
   red('bahrain', c, 'the only Gulf daily card withdrawn — «все они включают Саудовскую Аравию» has nothing to stand on');
   c = clone(WORLD.packages); newPkg(c, 'Africa 3 GB', { coverage_country_codes: ['MA', 'ZA', 'SZ', 'BW', 'TZ', 'KE', 'RE', 'SC'] });
   green('morocco', c, 'a new Africa pack under «Региональные тарифы» is still African');
-  // 2026-11-02: the page now says «Замбию — только некоторые [пакеты на
-  // Африку]» (backend R2/R4 show a second 29-country pack with Zambia). A pack
-  // with Zambia more is harmless; every Africa pack covering Zambia falsifies
-  // «только некоторые»: red.
+  // 2026-12-18: the page no longer says which Africa packs carry Zambia (it
+  // sends the reader to the Zambia page), so Zambia in or out of a pack is
+  // harmless; Zimbabwe in a regional pack falsifies «Зимбабве не покрывает ни
+  // один региональный пакет»: red. (Was «Замбию — только некоторые», 2026-11-02.)
   c = clone(WORLD.packages); newPkg(c, 'Africa 5GB 30Days', { coverage_country_codes: ['ZA', 'ZM', 'SZ', 'BW'] });
-  green('south-africa', c, 'a four-country Africa pack with Zambia — still «только некоторые»');
+  green('south-africa', c, 'a four-country Africa pack with Zambia — the page says nothing about Zambia in a pack');
   c = clone(WORLD.packages); byName(c, /^Africa/i).forEach((p) => { if (!p.coverage_country_codes.includes('ZM')) p.coverage_country_codes = [...p.coverage_country_codes, 'ZM']; });
-  redBy('south-africa', c, 'zm-only-29', 'every Africa pack covers Zambia — «Замбию — только некоторые из них» is false');
+  green('south-africa', c, 'every Africa pack covers Zambia — still nothing on the page says otherwise');
+  c = clone(WORLD.packages); newPkg(c, 'Africa 5GB 30Days', { coverage_country_codes: ['ZA', 'ZW', 'SZ', 'BW'] });
+  redBy('south-africa', c, 'all-2', 'a regional pack with Zimbabwe — «Зимбабве не покрывает ни один региональный пакет» is false');
   // The harmless move for the new sentence: another Africa pack WITHOUT Zambia,
   // on the coverage of the 23-country «Africa 3 GB» (30 days, top-up) — Eswatini
   // and Botswana in, 7 GB within «от 1 до 10 ГБ», top-up marked.
@@ -746,12 +755,30 @@ test('the Node visibility and block rules are the browser rules, on every live p
   assert.deepEqual(off.slice(0, 10), [], `${off.length} packages disagree`);
 });
 
+// 2026-12-18: the named card «Africa 5GB 30Days» left the live catalogue and this
+// test stopped the SEO refresh, though pageBlocks itself was right. A card's
+// presence is the day's assortment — a WORLD fact (CLAUDE.md: «a test whose
+// threshold measures the day's assortment is a WORLD test»). The named-card check
+// runs on WORLD; on the live catalogue the test checks what the split guarantees
+// for EVERY card, whichever cards the providers sell today.
 test('pageBlocks splits a page exactly like the storefront does: every visible package in exactly one block', () => {
-  const { daily, regional, local } = pageBlocks(LIVE.packages, 'ZA');
+  const { daily, regional, local } = pageBlocks(WORLD.packages, 'ZA');
   const ids = [...daily, ...regional, ...local].map((p) => p.package_id);
   assert.equal(new Set(ids).size, ids.length);
   assert.ok(regional.some((p) => p.name === 'Africa 5GB 30Days'));
   assert.ok(![...daily, ...regional, ...local].some((p) => isGlobal(p) || isRussia(p)));
+});
+
+test('pageBlocks on the live catalogue: each card in one block, every card covers the page, none global or Russian', () => {
+  const { daily, regional, local } = pageBlocks(LIVE.packages, 'ZA');
+  const all = [...daily, ...regional, ...local];
+  const ids = all.map((p) => p.package_id);
+  assert.equal(new Set(ids).size, ids.length);
+  assert.ok(all.length > 0, 'the South Africa page sells something');
+  assert.ok(all.every((p) => coverageCodes(p).includes('ZA')), 'every card covers ZA');
+  assert.ok(regional.every((p) => isMultiCountry(p)), 'every regional card is multi-country');
+  assert.ok(local.every((p) => !isMultiCountry(p)), 'no local card is multi-country');
+  assert.ok(!all.some((p) => isGlobal(p) || isRussia(p)));
 });
 
 // ---------------------------------------------------------------- 5. WIRING

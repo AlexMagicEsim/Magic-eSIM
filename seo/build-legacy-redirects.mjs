@@ -85,17 +85,36 @@ export function redirectPage(path, target) {
 `;
 }
 
-/** Every redirect page the frozen inventory asks for: [{ path, file, target, html, missingTarget }]. */
+// Countries withdrawn from the catalogue AFTER the switch of 2026-11-07. Their pages are removed by a person (generators
+// never delete), so the old addresses that led to them get no redirect page. A country is DECLARED here on purpose —
+// never derived from a missing file — so a page lost by accident still fails seo/test-legacy-redirects.mjs. Every entry
+// is checked there: the country is out of the catalogue, its targets and their redirect pages are gone. A country that
+// comes back is taken out of this list in the same change that brings its pages back.
+export const WITHDRAWN_AFTER_SWITCH = Object.freeze([
+  Object.freeze({
+    iso: 'BZ',
+    targets: Object.freeze(['/ru/esim/belize/', '/destinations/belize/']),
+    date: '2026-12-18',
+    reason: 'the 06:00 provider sync of 2026-12-18 withdrew all 10 Belize plans (catalogue 2026-12-18T06:01:31Z: 200 countries)',
+  }),
+]);
+const WITHDRAWN_TARGETS = new Set(WITHDRAWN_AFTER_SWITCH.flatMap((w) => w.targets));
+
+/** Every redirect page the frozen inventory asks for: [{ path, file, target, html, missingTarget, withdrawn }]. */
 export function legacyRedirects(root = ROOT) {
   const out = [];
   for (const path of legacyPaths(root)) {
     const target = newPath(path);
     if (target === null) continue;
     const missingTarget = !existsSync(join(root, fileOfPath(target)));
-    out.push({ path, file: fileOfPath(path), target, html: missingTarget ? null : redirectPage(path, target), missingTarget });
+    const withdrawn = WITHDRAWN_TARGETS.has(target);
+    out.push({ path, file: fileOfPath(path), target, html: missingTarget ? null : redirectPage(path, target), missingTarget, withdrawn });
   }
   return out;
 }
+
+/** The redirect pages that must exist: the inventory minus the old addresses of a declared withdrawn country. */
+export const liveLegacyRedirects = (root = ROOT) => legacyRedirects(root).filter((r) => !r.withdrawn);
 
 let FILES = null;
 /** Is this repository file one of the redirect pages (for every reader that walks the tree for pages)? */

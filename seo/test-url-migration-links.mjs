@@ -74,7 +74,7 @@ test('no published page names an old (moved) address — links, assets, canonica
 test('every legacy path is a client-side redirect page, and nothing else is one', () => {
   const isRedirect = (html) => /<meta http-equiv="refresh"/i.test(html);
   assert.ok(isRedirect('<meta http-equiv="refresh" content="0; url=/ru/">'), 'the rule fires');
-  const expected = new Set(legacyRedirects().map((r) => r.file));
+  const expected = new Set(legacyRedirects().filter((r) => !r.withdrawn).map((r) => r.file));
   assert.ok(expected.size > 400, `the old addresses that moved (${expected.size})`);
   for (const rel of ['esim/index.html', 'esim/turkey/index.html', 'iphone.html', 'android.html', 'en/index.html', 'en/esim/index.html',
     'en/esim/turkey/index.html', 'en/guides/index.html', 'en/guides/iphone/index.html']) {

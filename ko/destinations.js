@@ -75,7 +75,6 @@ window.MagicKoDestinations = [
   { iso: "VE", slug: "venezuela", name: "베네수엘라" },
   { iso: "VN", slug: "vietnam", name: "베트남" },
   { iso: "BE", slug: "belgium", name: "벨기에" },
-  { iso: "BZ", slug: "belize", name: "벨리즈" },
   { iso: "BA", slug: "bosnia-and-herzegovina", name: "보스니아 헤르체고비나" },
   { iso: "BW", slug: "botswana", name: "보츠와나" },
   { iso: "BO", slug: "bolivia", name: "볼리비아" },

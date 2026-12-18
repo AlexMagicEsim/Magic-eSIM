@@ -21,7 +21,6 @@ window.MagicEnDestinations = [
   { iso: "BD", slug: "bangladesh", name: "Bangladesh" },
   { iso: "BB", slug: "barbados", name: "Barbados" },
   { iso: "BE", slug: "belgium", name: "Belgium" },
-  { iso: "BZ", slug: "belize", name: "Belize" },
   { iso: "BJ", slug: "benin", name: "Benin" },
   { iso: "BM", slug: "bermuda", name: "Bermuda" },
   { iso: "BT", slug: "bhutan", name: "Bhutan" },

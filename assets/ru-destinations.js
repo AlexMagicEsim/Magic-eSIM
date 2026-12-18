@@ -23,7 +23,6 @@ window.MagicRuDestinations = [
   { iso: "BD", slug: "bangladesh", name: "Бангладеш", en: "Bangladesh" },
   { iso: "BB", slug: "barbados", name: "Барбадос", en: "Barbados" },
   { iso: "BH", slug: "bahrain", name: "Бахрейн", en: "Bahrain", aliases: ["манама"] },
-  { iso: "BZ", slug: "belize", name: "Белиз", en: "Belize" },
   { iso: "BE", slug: "belgium", name: "Бельгия", en: "Belgium" },
   { iso: "BJ", slug: "benin", name: "Бенин", en: "Benin" },
   { iso: "BM", slug: "bermuda", name: "Бермуды", en: "Bermuda" },

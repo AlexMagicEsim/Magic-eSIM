@@ -74,7 +74,6 @@ export const FR_POUR = freeze({
   'Bangladesh': 'le Bangladesh',
   'Barbade': 'la Barbade',
   'Belgique': 'la Belgique',
-  'Belize': 'le Belize',
   'Bermudes': 'les Bermudes',
   'Bhoutan': 'le Bhoutan',
   'Bolivie': 'la Bolivie',
