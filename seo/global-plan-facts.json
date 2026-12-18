@@ -194,6 +194,7 @@
     "AI",
     "BB",
     "BQ",
+    "BS",
     "CW",
     "DM",
     "DO",
@@ -203,18 +204,17 @@
     "KY",
     "LC",
     "MS",
+    "SX",
     "TC",
     "VC",
     "VG",
-    "BS",
-    "SV",
-    "SX",
     "AR",
     "BO",
     "BR",
     "CL",
     "CO",
-    "CR"
+    "CR",
+    "EC"
    ],
    "daily": {
     "gb_per_day": [
@@ -253,6 +253,7 @@
     "AG",
     "BB",
     "BQ",
+    "BS",
     "CW",
     "DM",
     "DO",
@@ -262,18 +263,17 @@
     "KY",
     "LC",
     "MS",
+    "SX",
     "TC",
     "VC",
     "VG",
-    "BS",
-    "SV",
-    "SX",
     "AR",
     "BO",
     "BR",
     "CL",
     "CO",
-    "CR"
+    "CR",
+    "EC"
    ],
    "daily": {
     "gb_per_day": [
@@ -534,7 +534,6 @@
      10
     ],
     "days": [
-     1,
      3,
      5,
      7,
@@ -627,7 +626,11 @@
     ]
    },
    "also": [
-    "NZ"
+    "NZ",
+    "CA",
+    "GB",
+    "HK",
+    "US"
    ],
    "daily": {
     "gb_per_day": [
@@ -884,6 +887,7 @@
     "AG",
     "AI",
     "BQ",
+    "BS",
     "CW",
     "DM",
     "DO",
@@ -893,18 +897,17 @@
     "KY",
     "LC",
     "MS",
+    "SX",
     "TC",
     "VC",
     "VG",
-    "BS",
-    "SV",
-    "SX",
     "AR",
     "BO",
     "BR",
     "CL",
     "CO",
-    "CR"
+    "CR",
+    "EC"
    ],
    "daily": {
     "gb_per_day": [
@@ -1280,13 +1283,16 @@
    },
    "also": [
     "GF",
+    "GP",
     "MF",
     "MQ",
     "AG",
     "AI",
+    "AW",
     "BB",
     "BM",
     "BQ",
+    "BS",
     "CW",
     "DM",
     "DO",
@@ -1299,10 +1305,7 @@
     "LC",
     "MS",
     "SR",
-    "TC",
-    "TT",
-    "VC",
-    "VG"
+    "SX"
    ],
    "daily": {
     "gb_per_day": [
@@ -1341,14 +1344,17 @@
    "also": [
     "AG",
     "AI",
+    "AW",
     "BB",
     "BL",
     "BQ",
+    "BS",
     "CW",
     "DM",
     "DO",
     "GD",
     "GF",
+    "GP",
     "GY",
     "HT",
     "JM",
@@ -1359,10 +1365,7 @@
     "MQ",
     "MS",
     "SR",
-    "TC",
-    "TT",
-    "VC",
-    "VG"
+    "SX"
    ],
    "daily": {
     "gb_per_day": [
@@ -1517,6 +1520,7 @@
     "AG",
     "AI",
     "BB",
+    "BS",
     "CW",
     "DM",
     "DO",
@@ -1526,18 +1530,17 @@
     "KY",
     "LC",
     "MS",
+    "SX",
     "TC",
     "VC",
     "VG",
-    "BS",
-    "SV",
-    "SX",
     "AR",
     "BO",
     "BR",
     "CL",
     "CO",
-    "CR"
+    "CR",
+    "EC"
    ],
    "daily": {
     "gb_per_day": [
@@ -1579,16 +1582,16 @@
     "EC",
     "PE",
     "UY",
+    "BO",
     "CO",
     "CR",
-    "MX",
-    "SV",
-    "BO",
     "GT",
     "HN",
+    "MX",
     "NI",
     "PA",
     "PY",
+    "SV",
     "VE"
    ],
    "daily": {
@@ -1600,7 +1603,6 @@
      10
     ],
     "days": [
-     1,
      3,
      5,
      7,
@@ -1776,7 +1778,6 @@
      5,
      10,
      20,
-     25,
      75
     ],
     "days": [
@@ -1791,7 +1792,25 @@
     "AU",
     "GB",
     "HK",
-    "NZ"
+    "NZ",
+    "AD",
+    "AE",
+    "AG",
+    "AI",
+    "AL",
+    "AR",
+    "AT",
+    "AW",
+    "AZ",
+    "BA",
+    "BB",
+    "BE",
+    "BG",
+    "BH",
+    "BJ",
+    "BL",
+    "BM",
+    "BN"
    ],
    "daily": {
     "gb_per_day": [
@@ -2082,21 +2101,21 @@
     ]
    },
    "also": [
+    "AR",
     "BR",
     "EC",
     "PE",
-    "AR",
     "UY",
+    "BO",
     "CO",
     "CR",
-    "MX",
-    "SV",
-    "BO",
     "GT",
     "HN",
+    "MX",
     "NI",
     "PA",
     "PY",
+    "SV",
     "VE",
     "AD",
     "AE",
@@ -2116,7 +2135,6 @@
      10
     ],
     "days": [
-     1,
      3,
      5,
      7,
@@ -2234,7 +2252,6 @@
      2,
      3,
      5,
-     10,
      20
     ],
     "days": [
@@ -2244,23 +2261,30 @@
     ]
    },
    "also": [
+    "AR",
+    "BO",
     "BR",
     "CL",
     "CR",
     "EC",
-    "MX",
-    "PE",
-    "SV",
-    "AR",
-    "UY",
-    "BO",
     "GT",
     "HN",
+    "MX",
     "NI",
     "PA",
+    "PE",
     "PY",
+    "SV",
+    "UY",
     "VE",
-    "GF"
+    "AG",
+    "AI",
+    "BB",
+    "BQ",
+    "BS",
+    "CW",
+    "DM",
+    "DO"
    ],
    "daily": {
     "gb_per_day": [
@@ -2270,7 +2294,6 @@
      3
     ],
     "days": [
-     1,
      3,
      5,
      7,
@@ -2285,36 +2308,38 @@
     "gb": [
      1,
      2,
-     3,
-     5,
-     10,
-     20,
-     50
+     3
     ],
     "days": [
      7,
-     15,
-     30
+     15
     ]
    },
    "also": [
+    "AR",
+    "BO",
     "BR",
     "CL",
     "CO",
     "EC",
-    "MX",
-    "PE",
-    "SV",
-    "AR",
-    "UY",
-    "BO",
     "GT",
     "HN",
+    "MX",
     "NI",
     "PA",
+    "PE",
     "PY",
+    "SV",
+    "UY",
     "VE",
-    "GF"
+    "AG",
+    "AI",
+    "BB",
+    "BQ",
+    "BS",
+    "CW",
+    "DM",
+    "DO"
    ],
    "daily": {
     "gb_per_day": [
@@ -2324,7 +2349,6 @@
      3
     ],
     "days": [
-     1,
      3,
      5,
      7,
@@ -2389,6 +2413,7 @@
     "AI",
     "BB",
     "BQ",
+    "BS",
     "DM",
     "DO",
     "GD",
@@ -2397,18 +2422,17 @@
     "KY",
     "LC",
     "MS",
+    "SX",
     "TC",
     "VC",
     "VG",
-    "BS",
-    "SV",
-    "SX",
     "AR",
     "BO",
     "BR",
     "CL",
     "CO",
-    "CR"
+    "CR",
+    "EC"
    ],
    "daily": {
     "gb_per_day": [
@@ -2699,6 +2723,7 @@
     "AI",
     "BB",
     "BQ",
+    "BS",
     "CW",
     "DO",
     "GD",
@@ -2707,18 +2732,17 @@
     "KY",
     "LC",
     "MS",
+    "SX",
     "TC",
     "VC",
     "VG",
-    "BS",
-    "SV",
-    "SX",
     "AR",
     "BO",
     "BR",
     "CL",
     "CO",
-    "CR"
+    "CR",
+    "EC"
    ],
    "daily": {
     "gb_per_day": [
@@ -2756,6 +2780,7 @@
     "AI",
     "BB",
     "BQ",
+    "BS",
     "CW",
     "DM",
     "GD",
@@ -2764,18 +2789,17 @@
     "KY",
     "LC",
     "MS",
+    "SX",
     "TC",
     "VC",
     "VG",
-    "BS",
-    "SV",
-    "SX",
     "AR",
     "BO",
     "BR",
     "CL",
     "CO",
-    "CR"
+    "CR",
+    "EC"
    ],
    "daily": {
     "gb_per_day": [
@@ -2870,21 +2894,21 @@
     ]
    },
    "also": [
+    "AR",
     "BR",
     "CL",
     "PE",
-    "AR",
     "UY",
+    "BO",
     "CO",
     "CR",
-    "MX",
-    "SV",
-    "BO",
     "GT",
     "HN",
+    "MX",
     "NI",
     "PA",
     "PY",
+    "SV",
     "VE",
     "AD",
     "AE",
@@ -2904,7 +2928,6 @@
      10
     ],
     "days": [
-     1,
      3,
      5,
      7,
@@ -3457,8 +3480,7 @@
      5,
      10,
      20,
-     50,
-     999
+     50
     ],
     "days": [
      7,
@@ -3533,6 +3555,7 @@
     "AI",
     "BB",
     "BQ",
+    "BS",
     "CW",
     "DM",
     "DO",
@@ -3541,18 +3564,17 @@
     "KY",
     "LC",
     "MS",
+    "SX",
     "TC",
     "VC",
     "VG",
-    "BS",
-    "SV",
-    "SX",
     "AR",
     "BO",
     "BR",
     "CL",
     "CO",
-    "CR"
+    "CR",
+    "EC"
    ],
    "daily": {
     "gb_per_day": [
@@ -3646,30 +3668,30 @@
     ]
    },
    "also": [
-    "AR",
-    "BR",
-    "CL",
-    "CO",
-    "CR",
-    "EC",
-    "MX",
-    "PE",
-    "SV",
-    "UY",
-    "BL",
     "GP",
-    "MF",
-    "MQ",
     "AG",
     "AI",
-    "AW",
     "BB",
-    "BM",
-    "BQ",
-    "BS",
-    "CW",
+    "BL",
     "DM",
-    "DO"
+    "DO",
+    "GD",
+    "JM",
+    "KN",
+    "KY",
+    "LC",
+    "MF",
+    "MQ",
+    "MS",
+    "TC",
+    "VC",
+    "VG",
+    "AR",
+    "AW",
+    "BM",
+    "BO",
+    "BQ",
+    "BR"
    ],
    "daily": {
     "gb_per_day": [
@@ -3681,7 +3703,6 @@
      10
     ],
     "days": [
-     1,
      3,
      5,
      7,
@@ -4345,15 +4366,18 @@
    "also": [
     "AG",
     "AI",
+    "AW",
     "BB",
     "BL",
     "BM",
     "BQ",
+    "BS",
     "CW",
     "DM",
     "DO",
     "GD",
     "GF",
+    "GP",
     "HT",
     "JM",
     "KN",
@@ -4363,10 +4387,7 @@
     "MQ",
     "MS",
     "SR",
-    "TC",
-    "TT",
-    "VC",
-    "VG"
+    "SX"
    ],
    "daily": {
     "gb_per_day": [
@@ -4580,15 +4601,18 @@
    "also": [
     "AG",
     "AI",
+    "AW",
     "BB",
     "BL",
     "BM",
     "BQ",
+    "BS",
     "CW",
     "DM",
     "DO",
     "GD",
     "GF",
+    "GP",
     "GY",
     "JM",
     "KN",
@@ -4598,10 +4622,7 @@
     "MQ",
     "MS",
     "SR",
-    "TC",
-    "TT",
-    "VC",
-    "VG"
+    "SX"
    ],
    "daily": {
     "gb_per_day": [
@@ -5208,6 +5229,7 @@
     "AI",
     "BB",
     "BQ",
+    "BS",
     "CW",
     "DM",
     "DO",
@@ -5216,18 +5238,17 @@
     "KY",
     "LC",
     "MS",
+    "SX",
     "TC",
     "VC",
     "VG",
-    "BS",
-    "SV",
-    "SX",
     "AR",
     "BO",
     "BR",
     "CL",
     "CO",
-    "CR"
+    "CR",
+    "EC"
    ],
    "daily": {
     "gb_per_day": [
@@ -5249,15 +5270,11 @@
     "gb": [
      1,
      2,
-     3,
-     5,
-     10,
-     20
+     3
     ],
     "days": [
      7,
-     15,
-     30
+     15
     ]
    },
    "also": [
@@ -5557,6 +5574,7 @@
     "AI",
     "BB",
     "BQ",
+    "BS",
     "CW",
     "DM",
     "DO",
@@ -5565,18 +5583,17 @@
     "KY",
     "LC",
     "MS",
+    "SX",
     "TC",
     "VC",
     "VG",
-    "BS",
-    "SV",
-    "SX",
     "AR",
     "BO",
     "BR",
     "CL",
     "CO",
-    "CR"
+    "CR",
+    "EC"
    ],
    "daily": {
     "gb_per_day": [
@@ -5772,6 +5789,7 @@
     "AI",
     "BB",
     "BQ",
+    "BS",
     "CW",
     "DM",
     "DO",
@@ -5780,18 +5798,17 @@
     "KN",
     "LC",
     "MS",
+    "SX",
     "TC",
     "VC",
     "VG",
-    "BS",
-    "SV",
-    "SX",
     "AR",
     "BO",
     "BR",
     "CL",
     "CO",
-    "CR"
+    "CR",
+    "EC"
    ],
    "daily": {
     "gb_per_day": [
@@ -5951,6 +5968,7 @@
     "AI",
     "BB",
     "BQ",
+    "BS",
     "CW",
     "DM",
     "DO",
@@ -5959,18 +5977,17 @@
     "KN",
     "KY",
     "MS",
+    "SX",
     "TC",
     "VC",
     "VG",
-    "BS",
-    "SV",
-    "SX",
     "AR",
     "BO",
     "BR",
     "CL",
     "CO",
-    "CR"
+    "CR",
+    "EC"
    ],
    "daily": {
     "gb_per_day": [
@@ -6632,12 +6649,15 @@
    "also": [
     "BL",
     "GF",
+    "GP",
     "MQ",
     "AG",
     "AI",
+    "AW",
     "BB",
     "BM",
     "BQ",
+    "BS",
     "CW",
     "DM",
     "DO",
@@ -6650,10 +6670,7 @@
     "LC",
     "MS",
     "SR",
-    "TC",
-    "TT",
-    "VC",
-    "VG"
+    "SX"
    ],
    "daily": {
     "gb_per_day": [
@@ -6974,12 +6991,15 @@
    "also": [
     "BL",
     "GF",
+    "GP",
     "MF",
     "AG",
     "AI",
+    "AW",
     "BB",
     "BM",
     "BQ",
+    "BS",
     "CW",
     "DM",
     "DO",
@@ -6992,10 +7012,7 @@
     "LC",
     "MS",
     "SR",
-    "TC",
-    "TT",
-    "VC",
-    "VG"
+    "SX"
    ],
    "daily": {
     "gb_per_day": [
@@ -7094,6 +7111,7 @@
     "AI",
     "BB",
     "BQ",
+    "BS",
     "CW",
     "DM",
     "DO",
@@ -7102,18 +7120,17 @@
     "KN",
     "KY",
     "LC",
+    "SX",
     "TC",
     "VC",
     "VG",
-    "BS",
-    "SV",
-    "SX",
     "AR",
     "BO",
     "BR",
     "CL",
     "CO",
-    "CR"
+    "CR",
+    "EC"
    ],
    "daily": {
     "gb_per_day": [
@@ -7362,13 +7379,22 @@
    "also": [
     "CA",
     "US",
+    "AR",
+    "BO",
     "BR",
     "CL",
     "CO",
     "CR",
     "EC",
+    "GT",
+    "HN",
+    "NI",
+    "PA",
     "PE",
-    "SV"
+    "PY",
+    "SV",
+    "UY",
+    "VE"
    ],
    "daily": {
     "gb_per_day": [
@@ -7381,7 +7407,6 @@
      10
     ],
     "days": [
-     1,
      3,
      5,
      7,
@@ -7871,7 +7896,11 @@
     ]
    },
    "also": [
-    "AU"
+    "AU",
+    "CA",
+    "GB",
+    "HK",
+    "US"
    ],
    "daily": {
     "gb_per_day": [
@@ -7959,8 +7988,6 @@
      1,
      2,
      3,
-     5,
-     10,
      25
     ],
     "days": [
@@ -8022,7 +8049,6 @@
      3,
      5,
      10,
-     20,
      50
     ],
     "days": [
@@ -8032,21 +8058,21 @@
     ]
    },
    "also": [
+    "AR",
     "BR",
     "CL",
     "EC",
-    "AR",
     "UY",
+    "BO",
     "CO",
     "CR",
-    "MX",
-    "SV",
-    "BO",
     "GT",
     "HN",
+    "MX",
     "NI",
     "PA",
     "PY",
+    "SV",
     "VE",
     "AD",
     "AE",
@@ -8067,7 +8093,6 @@
      10
     ],
     "days": [
-     1,
      3,
      5,
      7,
@@ -8833,8 +8858,7 @@
      3,
      5,
      10,
-     20,
-     50
+     20
     ],
     "days": [
      7,
@@ -9392,15 +9416,18 @@
    "also": [
     "AG",
     "AI",
+    "AW",
     "BB",
     "BL",
     "BM",
     "BQ",
+    "BS",
     "CW",
     "DM",
     "DO",
     "GD",
     "GF",
+    "GP",
     "GY",
     "HT",
     "JM",
@@ -9410,10 +9437,7 @@
     "MF",
     "MQ",
     "MS",
-    "TC",
-    "TT",
-    "VC",
-    "VG"
+    "SX"
    ],
    "daily": {
     "gb_per_day": [
@@ -9448,31 +9472,36 @@
     ]
    },
    "also": [
+    "AR",
+    "BO",
     "BR",
     "CL",
     "CO",
     "CR",
     "EC",
-    "MX",
-    "PE",
-    "AR",
-    "UY",
-    "BO",
     "GT",
     "HN",
+    "MX",
     "NI",
     "PA",
+    "PE",
     "PY",
+    "UY",
     "VE",
-    "GF"
+    "AG",
+    "AI",
+    "BB",
+    "BQ",
+    "BS",
+    "CW",
+    "DM",
+    "DO"
    ],
    "daily": {
     "gb_per_day": [
-     1,
      3
     ],
     "days": [
-     1,
      3,
      5,
      7,
@@ -9597,6 +9626,7 @@
     "AI",
     "BB",
     "BQ",
+    "BS",
     "CW",
     "DM",
     "DO",
@@ -9606,17 +9636,16 @@
     "KY",
     "LC",
     "MS",
+    "SX",
     "VC",
     "VG",
-    "BS",
-    "SV",
-    "SX",
     "AR",
     "BO",
     "BR",
     "CL",
     "CO",
-    "CR"
+    "CR",
+    "EC"
    ],
    "daily": {
     "gb_per_day": [
@@ -9945,8 +9974,7 @@
      5,
      10,
      20,
-     50,
-     100
+     50
     ],
     "days": [
      7,
@@ -10019,15 +10047,18 @@
    "also": [
     "AG",
     "AI",
+    "AW",
     "BB",
     "BL",
     "BM",
     "BQ",
+    "BS",
     "CW",
     "DM",
     "DO",
     "GD",
     "GF",
+    "GP",
     "GY",
     "HT",
     "JM",
@@ -10037,10 +10068,7 @@
     "MF",
     "MQ",
     "MS",
-    "SR",
-    "TC",
-    "VC",
-    "VG"
+    "SR"
    ],
    "daily": {
     "gb_per_day": [
@@ -10252,6 +10280,7 @@
     ],
     "days": [
      7,
+     10,
      15,
      30,
      90,
@@ -10356,7 +10385,6 @@
      10
     ],
     "days": [
-     1,
      3,
      5,
      7,
@@ -10505,6 +10533,7 @@
     "AI",
     "BB",
     "BQ",
+    "BS",
     "CW",
     "DM",
     "DO",
@@ -10514,17 +10543,16 @@
     "KY",
     "LC",
     "MS",
+    "SX",
     "TC",
     "VG",
-    "BS",
-    "SV",
-    "SX",
     "AR",
     "BO",
     "BR",
     "CL",
     "CO",
-    "CR"
+    "CR",
+    "EC"
    ],
    "daily": {
     "gb_per_day": [
@@ -10620,6 +10648,7 @@
     "AI",
     "BB",
     "BQ",
+    "BS",
     "CW",
     "DM",
     "DO",
@@ -10629,17 +10658,16 @@
     "KY",
     "LC",
     "MS",
+    "SX",
     "TC",
     "VC",
-    "BS",
-    "SV",
-    "SX",
     "AR",
     "BO",
     "BR",
     "CL",
     "CO",
-    "CR"
+    "CR",
+    "EC"
    ],
    "daily": {
     "gb_per_day": [
@@ -12041,7 +12069,10 @@
       "BO",
       "BQ",
       "BS",
+      "CA",
       "CL",
+      "CO",
+      "CR",
       "CW",
       "DM",
       "DO",
@@ -12075,6 +12106,7 @@
       "SC",
       "SL",
       "SR",
+      "SV",
       "SX",
       "TC",
       "TT",
