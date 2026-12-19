@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-18T09:01:28.287Z",
+  "fetched_at": "2026-12-18T12:01:33.650Z",
   "source": "assets/catalog.json",
   "countries": 200,
   "sheets": {
@@ -6040,7 +6040,7 @@
         75
       ],
       "has_unlimited": false,
-      "regional_reach_max": 172,
+      "regional_reach_max": 6,
       "offers": [
         {
           "data_gb": 0,
@@ -6134,10 +6134,10 @@
         3900,
         4050,
         4150,
+        4200,
         4750,
         4800,
         5050,
-        5600,
         5700,
         5950,
         6100,
