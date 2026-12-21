@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T09:01:34.588Z",
+  "generated_at": "2026-12-21T12:01:44.320Z",
   "source": "production-public-api",
   "package_count": 2453,
   "packages": [
@@ -51582,14 +51582,14 @@
       "price": 150,
       "networks": [
         {
-          "operator": "Starhub",
-          "type": "4G"
+          "operator": "StarHub",
+          "type": "5G"
         }
       ],
       "network_technologies": [
-        "4G"
+        "5G"
       ],
-      "speed": "4G",
+      "speed": "5G",
       "speed_note": "",
       "fup_policy": "512 Kbps",
       "hotspot_supported": null,
@@ -97251,14 +97251,14 @@
       "price": 1250,
       "networks": [
         {
-          "operator": "Starhub",
-          "type": "4G"
+          "operator": "StarHub",
+          "type": "5G"
         }
       ],
       "network_technologies": [
-        "4G"
+        "5G"
       ],
-      "speed": "4G",
+      "speed": "5G",
       "speed_note": "",
       "fup_policy": "512 Kbps",
       "hotspot_supported": null,
