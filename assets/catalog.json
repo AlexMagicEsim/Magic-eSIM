@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T12:01:44.048Z",
+  "generated_at": "2026-12-22T19:25:42.757Z",
   "source": "production-public-api",
-  "package_count": 2455,
+  "package_count": 2458,
   "packages": [
     {
       "package_id": "0010f663-ee62-495f-989b-3fbefe130366",
@@ -50038,6 +50038,59 @@
           "price": 8200
         }
       ]
+    },
+    {
+      "package_id": "60bb1ee4-08b6-4872-84b6-ca8d0f31c87e",
+      "name": "Caribbean 2 GB",
+      "country_code": "AI",
+      "region": "AI, AG, BB, BM, BQ, VG, KY, CW, DM, GD, GY, HT, JM, MQ, MS, BL, KN, LC, MF, VC, SR, TT, TC",
+      "coverage_country_codes": [
+        "AI",
+        "AG",
+        "BB",
+        "BM",
+        "BQ",
+        "VG",
+        "KY",
+        "CW",
+        "DM",
+        "GD",
+        "GY",
+        "HT",
+        "JM",
+        "MQ",
+        "MS",
+        "BL",
+        "KN",
+        "LC",
+        "MF",
+        "VC",
+        "SR",
+        "TT",
+        "TC"
+      ],
+      "coverage_flags": "🇦🇮 🇦🇬 🇧🇧 🇧🇲 🇧🇶 🇻🇬 🇰🇾 🇨🇼 🇩🇲 🇬🇩 🇬🇾 🇭🇹 🇯🇲 🇲🇶 🇲🇸 🇧🇱 🇰🇳 🇱🇨 🇲🇫 🇻🇨 🇸🇷 🇹🇹 🇹🇨",
+      "data_gb": 2,
+      "validity_days": 15,
+      "price": 2550,
+      "networks": [],
+      "network_technologies": [
+        "4G"
+      ],
+      "speed": "",
+      "speed_note": "Full data speeds - no daily limits, no throttling",
+      "fup_policy": "",
+      "hotspot_supported": true,
+      "activation_policy": "first_data_usage",
+      "topup_available": true,
+      "ip_export": [],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
     },
     {
       "package_id": "60d3a51d-75fd-4db4-bd36-a246606941e0",
@@ -101474,6 +101527,59 @@
       "sellable_days": []
     },
     {
+      "package_id": "bf0c8dfa-9965-4b76-9478-eb5b4dd41694",
+      "name": "Caribbean 5 GB",
+      "country_code": "AI",
+      "region": "AI, AG, BB, BM, BQ, VG, KY, CW, DM, GD, GY, HT, JM, MQ, MS, BL, KN, LC, MF, VC, SR, TT, TC",
+      "coverage_country_codes": [
+        "AI",
+        "AG",
+        "BB",
+        "BM",
+        "BQ",
+        "VG",
+        "KY",
+        "CW",
+        "DM",
+        "GD",
+        "GY",
+        "HT",
+        "JM",
+        "MQ",
+        "MS",
+        "BL",
+        "KN",
+        "LC",
+        "MF",
+        "VC",
+        "SR",
+        "TT",
+        "TC"
+      ],
+      "coverage_flags": "🇦🇮 🇦🇬 🇧🇧 🇧🇲 🇧🇶 🇻🇬 🇰🇾 🇨🇼 🇩🇲 🇬🇩 🇬🇾 🇭🇹 🇯🇲 🇲🇶 🇲🇸 🇧🇱 🇰🇳 🇱🇨 🇲🇫 🇻🇨 🇸🇷 🇹🇹 🇹🇨",
+      "data_gb": 5,
+      "validity_days": 30,
+      "price": 4750,
+      "networks": [],
+      "network_technologies": [
+        "4G"
+      ],
+      "speed": "",
+      "speed_note": "Full data speeds - no daily limits, no throttling",
+      "fup_policy": "",
+      "hotspot_supported": true,
+      "activation_policy": "first_data_usage",
+      "topup_available": true,
+      "ip_export": [],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
       "package_id": "bf14a2ae-d906-4fa3-b9b6-3c24e7ab3174",
       "name": "Seychelles 20GB 30Days",
       "country_code": "SC",
@@ -133647,6 +133753,59 @@
       ]
     },
     {
+      "package_id": "f94920d6-b11c-49ef-ab0f-f3c574ea55fc",
+      "name": "Caribbean 20 GB",
+      "country_code": "AI",
+      "region": "AI, AG, BB, BM, BQ, VG, KY, CW, DM, GD, GY, HT, JM, MQ, MS, BL, KN, LC, MF, VC, SR, TT, TC",
+      "coverage_country_codes": [
+        "AI",
+        "AG",
+        "BB",
+        "BM",
+        "BQ",
+        "VG",
+        "KY",
+        "CW",
+        "DM",
+        "GD",
+        "GY",
+        "HT",
+        "JM",
+        "MQ",
+        "MS",
+        "BL",
+        "KN",
+        "LC",
+        "MF",
+        "VC",
+        "SR",
+        "TT",
+        "TC"
+      ],
+      "coverage_flags": "🇦🇮 🇦🇬 🇧🇧 🇧🇲 🇧🇶 🇻🇬 🇰🇾 🇨🇼 🇩🇲 🇬🇩 🇬🇾 🇭🇹 🇯🇲 🇲🇶 🇲🇸 🇧🇱 🇰🇳 🇱🇨 🇲🇫 🇻🇨 🇸🇷 🇹🇹 🇹🇨",
+      "data_gb": 20,
+      "validity_days": 30,
+      "price": 11450,
+      "networks": [],
+      "network_technologies": [
+        "4G"
+      ],
+      "speed": "",
+      "speed_note": "Full data speeds - no daily limits, no throttling",
+      "fup_policy": "",
+      "hotspot_supported": true,
+      "activation_policy": "first_data_usage",
+      "topup_available": true,
+      "ip_export": [],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
       "package_id": "f96bed52-7162-442e-8666-46b671376f46",
       "name": "Ethiopia 10GB 30Days",
       "country_code": "ET",
@@ -136952,7 +137111,7 @@
           "932ff010-cf18-4972-9b95-67f33b640619",
           "181b1661-acd9-426a-a571-3a8c9c53474a",
           "04262a42-912e-42df-a29e-46c97d9fa708",
-          "5e8adb58-f041-4b78-92e3-e52e79a6c121"
+          "f94920d6-b11c-49ef-ab0f-f3c574ea55fc"
         ],
         "daily": [
           "3cc37b06-77ed-4289-9093-375320576906",
@@ -136978,7 +137137,7 @@
           "82b5007a-c0bc-427b-9773-5d5561635adb",
           "932ff010-cf18-4972-9b95-67f33b640619",
           "181b1661-acd9-426a-a571-3a8c9c53474a",
-          "5e8adb58-f041-4b78-92e3-e52e79a6c121",
+          "f94920d6-b11c-49ef-ab0f-f3c574ea55fc",
           "11a60754-5c6c-4bc1-ae08-fdb1830d69a4",
           "04262a42-912e-42df-a29e-46c97d9fa708"
         ],
@@ -137291,7 +137450,7 @@
           "932ff010-cf18-4972-9b95-67f33b640619",
           "181b1661-acd9-426a-a571-3a8c9c53474a",
           "04262a42-912e-42df-a29e-46c97d9fa708",
-          "5e8adb58-f041-4b78-92e3-e52e79a6c121"
+          "f94920d6-b11c-49ef-ab0f-f3c574ea55fc"
         ],
         "daily": [
           "4a15043a-71a2-442e-9737-14df374de980",
@@ -137483,8 +137642,10 @@
         ],
         "regional": [
           "11a60754-5c6c-4bc1-ae08-fdb1830d69a4",
+          "60bb1ee4-08b6-4872-84b6-ca8d0f31c87e",
           "599d62d8-67f9-4f24-8dd3-e0a966b1a106",
-          "ba83e15d-21b5-4a22-a750-3fecfaa81e03"
+          "ba83e15d-21b5-4a22-a750-3fecfaa81e03",
+          "f94920d6-b11c-49ef-ab0f-f3c574ea55fc"
         ],
         "daily": [
           "8e056b20-2d2d-4ecc-bbf2-1c2576886c8a",
@@ -137506,8 +137667,11 @@
         ],
         "regional": [
           "11a60754-5c6c-4bc1-ae08-fdb1830d69a4",
+          "60bb1ee4-08b6-4872-84b6-ca8d0f31c87e",
           "599d62d8-67f9-4f24-8dd3-e0a966b1a106",
-          "04262a42-912e-42df-a29e-46c97d9fa708"
+          "bf0c8dfa-9965-4b76-9478-eb5b4dd41694",
+          "04262a42-912e-42df-a29e-46c97d9fa708",
+          "f94920d6-b11c-49ef-ab0f-f3c574ea55fc"
         ],
         "daily": [
           "d5a75ce9-912a-483c-ae37-91fc8a75fc50",
@@ -137585,7 +137749,7 @@
           "932ff010-cf18-4972-9b95-67f33b640619",
           "181b1661-acd9-426a-a571-3a8c9c53474a",
           "04262a42-912e-42df-a29e-46c97d9fa708",
-          "5e8adb58-f041-4b78-92e3-e52e79a6c121"
+          "f94920d6-b11c-49ef-ab0f-f3c574ea55fc"
         ],
         "daily": [
           "0082cde2-b8d7-4ffe-acdb-188dd41d2595",
@@ -138028,7 +138192,7 @@
           "932ff010-cf18-4972-9b95-67f33b640619",
           "181b1661-acd9-426a-a571-3a8c9c53474a",
           "04262a42-912e-42df-a29e-46c97d9fa708",
-          "5e8adb58-f041-4b78-92e3-e52e79a6c121"
+          "f94920d6-b11c-49ef-ab0f-f3c574ea55fc"
         ],
         "daily": [
           "4a3bb69a-2271-4425-831b-6068205e2e4c",
@@ -138185,7 +138349,7 @@
           "932ff010-cf18-4972-9b95-67f33b640619",
           "181b1661-acd9-426a-a571-3a8c9c53474a",
           "04262a42-912e-42df-a29e-46c97d9fa708",
-          "5e8adb58-f041-4b78-92e3-e52e79a6c121"
+          "f94920d6-b11c-49ef-ab0f-f3c574ea55fc"
         ],
         "daily": [
           "19d955ad-8366-45dc-87b8-db3bfd3ca162",
@@ -138605,7 +138769,7 @@
           "932ff010-cf18-4972-9b95-67f33b640619",
           "181b1661-acd9-426a-a571-3a8c9c53474a",
           "04262a42-912e-42df-a29e-46c97d9fa708",
-          "5e8adb58-f041-4b78-92e3-e52e79a6c121"
+          "f94920d6-b11c-49ef-ab0f-f3c574ea55fc"
         ],
         "daily": [
           "e8d4ca81-9b18-4893-abf2-f6b5bd825672",
@@ -138951,8 +139115,11 @@
         ],
         "regional": [
           "11a60754-5c6c-4bc1-ae08-fdb1830d69a4",
+          "60bb1ee4-08b6-4872-84b6-ca8d0f31c87e",
           "599d62d8-67f9-4f24-8dd3-e0a966b1a106",
-          "04262a42-912e-42df-a29e-46c97d9fa708"
+          "bf0c8dfa-9965-4b76-9478-eb5b4dd41694",
+          "04262a42-912e-42df-a29e-46c97d9fa708",
+          "f94920d6-b11c-49ef-ab0f-f3c574ea55fc"
         ],
         "daily": [
           "674a90d9-9de2-4ec6-95c9-85ae525fc8fa",
@@ -139068,8 +139235,11 @@
         ],
         "regional": [
           "11a60754-5c6c-4bc1-ae08-fdb1830d69a4",
+          "60bb1ee4-08b6-4872-84b6-ca8d0f31c87e",
           "599d62d8-67f9-4f24-8dd3-e0a966b1a106",
-          "04262a42-912e-42df-a29e-46c97d9fa708"
+          "bf0c8dfa-9965-4b76-9478-eb5b4dd41694",
+          "04262a42-912e-42df-a29e-46c97d9fa708",
+          "f94920d6-b11c-49ef-ab0f-f3c574ea55fc"
         ],
         "daily": [
           "6f764a21-a116-4f17-9b2e-606b159714b6",
@@ -139388,7 +139558,7 @@
           "932ff010-cf18-4972-9b95-67f33b640619",
           "181b1661-acd9-426a-a571-3a8c9c53474a",
           "04262a42-912e-42df-a29e-46c97d9fa708",
-          "5e8adb58-f041-4b78-92e3-e52e79a6c121"
+          "f94920d6-b11c-49ef-ab0f-f3c574ea55fc"
         ],
         "daily": [
           "4a15043a-71a2-442e-9737-14df374de980",
@@ -139574,7 +139744,7 @@
           "932ff010-cf18-4972-9b95-67f33b640619",
           "181b1661-acd9-426a-a571-3a8c9c53474a",
           "04262a42-912e-42df-a29e-46c97d9fa708",
-          "5e8adb58-f041-4b78-92e3-e52e79a6c121"
+          "f94920d6-b11c-49ef-ab0f-f3c574ea55fc"
         ],
         "daily": [
           "937b5376-5646-42d2-af14-9bf0ef3ee7cb",
@@ -139686,7 +139856,7 @@
           "932ff010-cf18-4972-9b95-67f33b640619",
           "181b1661-acd9-426a-a571-3a8c9c53474a",
           "04262a42-912e-42df-a29e-46c97d9fa708",
-          "5e8adb58-f041-4b78-92e3-e52e79a6c121"
+          "f94920d6-b11c-49ef-ab0f-f3c574ea55fc"
         ],
         "daily": [
           "8208dec1-72a6-4d6b-9cdc-84ca5a9e11bc",
@@ -139772,7 +139942,7 @@
           "932ff010-cf18-4972-9b95-67f33b640619",
           "181b1661-acd9-426a-a571-3a8c9c53474a",
           "04262a42-912e-42df-a29e-46c97d9fa708",
-          "5e8adb58-f041-4b78-92e3-e52e79a6c121"
+          "f94920d6-b11c-49ef-ab0f-f3c574ea55fc"
         ],
         "daily": [
           "5fa6c7ef-16ef-4880-89a8-5aed5bdd4583",
@@ -140094,8 +140264,10 @@
         ],
         "regional": [
           "11a60754-5c6c-4bc1-ae08-fdb1830d69a4",
+          "60bb1ee4-08b6-4872-84b6-ca8d0f31c87e",
           "599d62d8-67f9-4f24-8dd3-e0a966b1a106",
-          "ba83e15d-21b5-4a22-a750-3fecfaa81e03"
+          "ba83e15d-21b5-4a22-a750-3fecfaa81e03",
+          "f94920d6-b11c-49ef-ab0f-f3c574ea55fc"
         ],
         "daily": [
           "370a34b5-24a7-47dd-a5e4-c1a3c6af93c5",
@@ -140255,8 +140427,10 @@
         ],
         "regional": [
           "11a60754-5c6c-4bc1-ae08-fdb1830d69a4",
+          "60bb1ee4-08b6-4872-84b6-ca8d0f31c87e",
           "599d62d8-67f9-4f24-8dd3-e0a966b1a106",
-          "ba83e15d-21b5-4a22-a750-3fecfaa81e03"
+          "ba83e15d-21b5-4a22-a750-3fecfaa81e03",
+          "f94920d6-b11c-49ef-ab0f-f3c574ea55fc"
         ],
         "daily": [
           "75a635d5-21fb-4086-94f0-0a1fa8b312c5",
@@ -140307,7 +140481,7 @@
           "932ff010-cf18-4972-9b95-67f33b640619",
           "181b1661-acd9-426a-a571-3a8c9c53474a",
           "04262a42-912e-42df-a29e-46c97d9fa708",
-          "5e8adb58-f041-4b78-92e3-e52e79a6c121"
+          "f94920d6-b11c-49ef-ab0f-f3c574ea55fc"
         ],
         "daily": [
           "436a360e-ad47-447f-9928-6bb0e6f6c4fe",
@@ -141498,8 +141672,11 @@
         ],
         "regional": [
           "11a60754-5c6c-4bc1-ae08-fdb1830d69a4",
+          "60bb1ee4-08b6-4872-84b6-ca8d0f31c87e",
           "599d62d8-67f9-4f24-8dd3-e0a966b1a106",
-          "04262a42-912e-42df-a29e-46c97d9fa708"
+          "bf0c8dfa-9965-4b76-9478-eb5b4dd41694",
+          "04262a42-912e-42df-a29e-46c97d9fa708",
+          "f94920d6-b11c-49ef-ab0f-f3c574ea55fc"
         ],
         "daily": [
           "0b31e9ce-7421-4560-b405-4c17a4af6c8f",
@@ -141589,7 +141766,7 @@
           "932ff010-cf18-4972-9b95-67f33b640619",
           "181b1661-acd9-426a-a571-3a8c9c53474a",
           "04262a42-912e-42df-a29e-46c97d9fa708",
-          "5e8adb58-f041-4b78-92e3-e52e79a6c121"
+          "f94920d6-b11c-49ef-ab0f-f3c574ea55fc"
         ],
         "daily": [
           "29dfa5a9-dde1-4982-8891-e99a233b733e",
@@ -141815,8 +141992,11 @@
         ],
         "regional": [
           "11a60754-5c6c-4bc1-ae08-fdb1830d69a4",
+          "60bb1ee4-08b6-4872-84b6-ca8d0f31c87e",
           "599d62d8-67f9-4f24-8dd3-e0a966b1a106",
-          "04262a42-912e-42df-a29e-46c97d9fa708"
+          "bf0c8dfa-9965-4b76-9478-eb5b4dd41694",
+          "04262a42-912e-42df-a29e-46c97d9fa708",
+          "f94920d6-b11c-49ef-ab0f-f3c574ea55fc"
         ],
         "daily": [
           "6c55f62a-9f54-4153-be58-61e828c9d450",
@@ -142048,7 +142228,7 @@
           "932ff010-cf18-4972-9b95-67f33b640619",
           "181b1661-acd9-426a-a571-3a8c9c53474a",
           "04262a42-912e-42df-a29e-46c97d9fa708",
-          "5e8adb58-f041-4b78-92e3-e52e79a6c121"
+          "f94920d6-b11c-49ef-ab0f-f3c574ea55fc"
         ],
         "daily": [
           "4a15043a-71a2-442e-9737-14df374de980",
@@ -142099,7 +142279,7 @@
           "932ff010-cf18-4972-9b95-67f33b640619",
           "181b1661-acd9-426a-a571-3a8c9c53474a",
           "04262a42-912e-42df-a29e-46c97d9fa708",
-          "5e8adb58-f041-4b78-92e3-e52e79a6c121"
+          "f94920d6-b11c-49ef-ab0f-f3c574ea55fc"
         ],
         "daily": [
           "abf04277-6055-4fe3-8e7b-c7eb6d768e67",
