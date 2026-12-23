@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T19:25:42.757Z",
+  "generated_at": "2026-12-23T15:01:42.156Z",
   "source": "production-public-api",
-  "package_count": 2458,
+  "package_count": 2459,
   "packages": [
     {
       "package_id": "0010f663-ee62-495f-989b-3fbefe130366",
@@ -11500,6 +11500,37 @@
           "price": 6100
         }
       ]
+    },
+    {
+      "package_id": "12d19dc6-3dec-4b29-9885-db8118c1b6ee",
+      "name": "Mongolia 3 GB",
+      "country_code": "MN",
+      "region": "MN",
+      "coverage_country_codes": [
+        "MN"
+      ],
+      "coverage_flags": "🇲🇳",
+      "data_gb": 3,
+      "validity_days": 30,
+      "price": 1050,
+      "networks": [],
+      "network_technologies": [
+        "4G"
+      ],
+      "speed": "",
+      "speed_note": "Full data speeds - no daily limits, no throttling",
+      "fup_policy": "",
+      "hotspot_supported": true,
+      "activation_policy": "first_data_usage",
+      "topup_available": true,
+      "ip_export": [],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
     },
     {
       "package_id": "12ef3e9a-4234-4adb-8d65-49f027ebfbe8",
@@ -45347,6 +45378,39 @@
       "sellable_days": []
     },
     {
+      "package_id": "56def90a-3b4c-4727-b594-09f3f49664ff",
+      "name": "Mongolia Unlimited 7 Days",
+      "country_code": "MN",
+      "region": "MN",
+      "coverage_country_codes": [
+        "MN"
+      ],
+      "coverage_flags": "🇲🇳",
+      "data_gb": 0,
+      "validity_days": 7,
+      "price": 3100,
+      "networks": [],
+      "network_technologies": [
+        "4G"
+      ],
+      "speed": "",
+      "speed_note": "3GB/day at 20Mbps high speed. Up to 1 Mbps speed limit afterwards, resets every 24 hours. Fair usage policy applies.",
+      "fup_policy": "3GB/day at 20Mbps high speed. Up to 1 Mbps speed limit afterwards, resets every 24 hours. Fair usage policy applies.",
+      "hotspot_supported": true,
+      "activation_policy": "first_data_usage",
+      "topup_available": false,
+      "ip_export": [],
+      "plan_type": "DAILY",
+      "daily_gb": 3,
+      "daily_term_mode": "FIXED_TERM",
+      "daily_throttle_label": "1 Mbps",
+      "daily_throttle_continues": true,
+      "daily_reset_confirmed": true,
+      "sellable_days": [
+        7
+      ]
+    },
+    {
       "package_id": "56e71ff7-dce9-4243-ab73-aea0a1cee15f",
       "name": "Japan 10GB 30Days (IIJ)",
       "country_code": "JP",
@@ -45788,6 +45852,39 @@
           "days": 30,
           "price": 13900
         }
+      ]
+    },
+    {
+      "package_id": "584a1029-677e-4efb-8098-4e5c6069743b",
+      "name": "Mongolia Unlimited 5 Days",
+      "country_code": "MN",
+      "region": "MN",
+      "coverage_country_codes": [
+        "MN"
+      ],
+      "coverage_flags": "🇲🇳",
+      "data_gb": 0,
+      "validity_days": 5,
+      "price": 2700,
+      "networks": [],
+      "network_technologies": [
+        "4G"
+      ],
+      "speed": "",
+      "speed_note": "3GB/day at 20Mbps high speed. Up to 1 Mbps speed limit afterwards, resets every 24 hours. Fair usage policy applies.",
+      "fup_policy": "3GB/day at 20Mbps high speed. Up to 1 Mbps speed limit afterwards, resets every 24 hours. Fair usage policy applies.",
+      "hotspot_supported": true,
+      "activation_policy": "first_data_usage",
+      "topup_available": false,
+      "ip_export": [],
+      "plan_type": "DAILY",
+      "daily_gb": 3,
+      "daily_term_mode": "FIXED_TERM",
+      "daily_throttle_label": "1 Mbps",
+      "daily_throttle_continues": true,
+      "daily_reset_confirmed": true,
+      "sellable_days": [
+        5
       ]
     },
     {
@@ -51272,44 +51369,6 @@
       "networks": [
         {
           "operator": "TashiCell",
-          "type": "4G"
-        }
-      ],
-      "network_technologies": [
-        "4G"
-      ],
-      "speed": "4G",
-      "speed_note": "",
-      "fup_policy": "",
-      "hotspot_supported": null,
-      "activation_policy": "unknown",
-      "topup_available": true,
-      "ip_export": [
-        "SG"
-      ],
-      "plan_type": "FIXED_VOLUME",
-      "daily_gb": null,
-      "daily_term_mode": null,
-      "daily_throttle_label": null,
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": []
-    },
-    {
-      "package_id": "63ed524e-3ff0-4ca4-abc8-e807b97fbb0f",
-      "name": "Mongolia 3GB 15Days",
-      "country_code": "MN",
-      "region": "MN",
-      "coverage_country_codes": [
-        "MN"
-      ],
-      "coverage_flags": "🇲🇳",
-      "data_gb": 3,
-      "validity_days": 15,
-      "price": 1450,
-      "networks": [
-        {
-          "operator": "Mobicom",
           "type": "4G"
         }
       ],
@@ -60528,82 +60587,6 @@
           "price": 1550
         }
       ]
-    },
-    {
-      "package_id": "7586d704-f028-40e4-8f43-be2ece951879",
-      "name": "Mongolia 10GB 30Days",
-      "country_code": "MN",
-      "region": "MN",
-      "coverage_country_codes": [
-        "MN"
-      ],
-      "coverage_flags": "🇲🇳",
-      "data_gb": 10,
-      "validity_days": 30,
-      "price": 3650,
-      "networks": [
-        {
-          "operator": "Mobicom",
-          "type": "4G"
-        }
-      ],
-      "network_technologies": [
-        "4G"
-      ],
-      "speed": "4G",
-      "speed_note": "",
-      "fup_policy": "",
-      "hotspot_supported": null,
-      "activation_policy": "unknown",
-      "topup_available": true,
-      "ip_export": [
-        "SG"
-      ],
-      "plan_type": "FIXED_VOLUME",
-      "daily_gb": null,
-      "daily_term_mode": null,
-      "daily_throttle_label": null,
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": []
-    },
-    {
-      "package_id": "759c1d77-f701-4227-af98-7451d7fdb74c",
-      "name": "Mongolia 5GB 30Days",
-      "country_code": "MN",
-      "region": "MN",
-      "coverage_country_codes": [
-        "MN"
-      ],
-      "coverage_flags": "🇲🇳",
-      "data_gb": 5,
-      "validity_days": 30,
-      "price": 2450,
-      "networks": [
-        {
-          "operator": "Mobicom",
-          "type": "4G"
-        }
-      ],
-      "network_technologies": [
-        "4G"
-      ],
-      "speed": "4G",
-      "speed_note": "",
-      "fup_policy": "",
-      "hotspot_supported": null,
-      "activation_policy": "unknown",
-      "topup_available": true,
-      "ip_export": [
-        "SG"
-      ],
-      "plan_type": "FIXED_VOLUME",
-      "daily_gb": null,
-      "daily_term_mode": null,
-      "daily_throttle_label": null,
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": []
     },
     {
       "package_id": "75a635d5-21fb-4086-94f0-0a1fa8b312c5",
@@ -80464,6 +80447,39 @@
       ]
     },
     {
+      "package_id": "99a3df77-8667-4dc9-a72a-57adfc48f68e",
+      "name": "Mongolia Unlimited 3 Days",
+      "country_code": "MN",
+      "region": "MN",
+      "coverage_country_codes": [
+        "MN"
+      ],
+      "coverage_flags": "🇲🇳",
+      "data_gb": 0,
+      "validity_days": 3,
+      "price": 1750,
+      "networks": [],
+      "network_technologies": [
+        "4G"
+      ],
+      "speed": "",
+      "speed_note": "3GB/day at 20Mbps high speed. Up to 1 Mbps speed limit afterwards, resets every 24 hours. Fair usage policy applies.",
+      "fup_policy": "3GB/day at 20Mbps high speed. Up to 1 Mbps speed limit afterwards, resets every 24 hours. Fair usage policy applies.",
+      "hotspot_supported": true,
+      "activation_policy": "first_data_usage",
+      "topup_available": false,
+      "ip_export": [],
+      "plan_type": "DAILY",
+      "daily_gb": 3,
+      "daily_term_mode": "FIXED_TERM",
+      "daily_throttle_label": "1 Mbps",
+      "daily_throttle_continues": true,
+      "daily_reset_confirmed": true,
+      "sellable_days": [
+        3
+      ]
+    },
+    {
       "package_id": "99be98f0-a671-4f96-9e35-5fdcfc54e068",
       "name": "Israel 3GB 30Days",
       "country_code": "IL",
@@ -84724,44 +84740,6 @@
       "sellable_days": []
     },
     {
-      "package_id": "a14063ca-9761-4541-9658-f613a839bea8",
-      "name": "Mongolia 3GB 30Days",
-      "country_code": "MN",
-      "region": "MN",
-      "coverage_country_codes": [
-        "MN"
-      ],
-      "coverage_flags": "🇲🇳",
-      "data_gb": 3,
-      "validity_days": 30,
-      "price": 1550,
-      "networks": [
-        {
-          "operator": "Mobicom",
-          "type": "4G"
-        }
-      ],
-      "network_technologies": [
-        "4G"
-      ],
-      "speed": "4G",
-      "speed_note": "",
-      "fup_policy": "",
-      "hotspot_supported": null,
-      "activation_policy": "unknown",
-      "topup_available": true,
-      "ip_export": [
-        "SG"
-      ],
-      "plan_type": "FIXED_VOLUME",
-      "daily_gb": null,
-      "daily_term_mode": null,
-      "daily_throttle_label": null,
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": []
-    },
-    {
       "package_id": "a16341c2-c5c9-4c55-84a1-e0d9da6df335",
       "name": "Cote d'Ivoire 2GB/Day",
       "country_code": "CI",
@@ -88061,44 +88039,6 @@
         "FR",
         "NL",
         "UK"
-      ],
-      "plan_type": "FIXED_VOLUME",
-      "daily_gb": null,
-      "daily_term_mode": null,
-      "daily_throttle_label": null,
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": []
-    },
-    {
-      "package_id": "a79c6d4e-d6f3-47c5-8cc4-fa4f3c50b83b",
-      "name": "Mongolia 2GB 15Days",
-      "country_code": "MN",
-      "region": "MN",
-      "coverage_country_codes": [
-        "MN"
-      ],
-      "coverage_flags": "🇲🇳",
-      "data_gb": 2,
-      "validity_days": 15,
-      "price": 1100,
-      "networks": [
-        {
-          "operator": "Mobicom",
-          "type": "4G"
-        }
-      ],
-      "network_technologies": [
-        "4G"
-      ],
-      "speed": "4G",
-      "speed_note": "",
-      "fup_policy": "",
-      "hotspot_supported": null,
-      "activation_policy": "unknown",
-      "topup_available": true,
-      "ip_export": [
-        "SG"
       ],
       "plan_type": "FIXED_VOLUME",
       "daily_gb": null,
@@ -94643,44 +94583,6 @@
         "FR",
         "NL",
         "UK"
-      ],
-      "plan_type": "FIXED_VOLUME",
-      "daily_gb": null,
-      "daily_term_mode": null,
-      "daily_throttle_label": null,
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": []
-    },
-    {
-      "package_id": "b20bbd20-9818-4a5f-8eca-c1371535f553",
-      "name": "Mongolia 20GB 30Days",
-      "country_code": "MN",
-      "region": "MN",
-      "coverage_country_codes": [
-        "MN"
-      ],
-      "coverage_flags": "🇲🇳",
-      "data_gb": 20,
-      "validity_days": 30,
-      "price": 7000,
-      "networks": [
-        {
-          "operator": "Mobicom",
-          "type": "4G"
-        }
-      ],
-      "network_technologies": [
-        "4G"
-      ],
-      "speed": "4G",
-      "speed_note": "",
-      "fup_policy": "",
-      "hotspot_supported": null,
-      "activation_policy": "unknown",
-      "topup_available": true,
-      "ip_export": [
-        "SG"
       ],
       "plan_type": "FIXED_VOLUME",
       "daily_gb": null,
@@ -102000,6 +101902,37 @@
         "NL",
         "UK"
       ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
+      "package_id": "bfd90e67-f53b-445e-8224-dc4de87a8030",
+      "name": "Mongolia 20 GB",
+      "country_code": "MN",
+      "region": "MN",
+      "coverage_country_codes": [
+        "MN"
+      ],
+      "coverage_flags": "🇲🇳",
+      "data_gb": 20,
+      "validity_days": 30,
+      "price": 3500,
+      "networks": [],
+      "network_technologies": [
+        "4G"
+      ],
+      "speed": "",
+      "speed_note": "Full data speeds - no daily limits, no throttling",
+      "fup_policy": "",
+      "hotspot_supported": true,
+      "activation_policy": "first_data_usage",
+      "topup_available": true,
+      "ip_export": [],
       "plan_type": "FIXED_VOLUME",
       "daily_gb": null,
       "daily_term_mode": null,
@@ -117338,6 +117271,37 @@
       "sellable_days": []
     },
     {
+      "package_id": "db237735-e6fa-4338-b413-5f42b0265d6a",
+      "name": "Mongolia 10 GB",
+      "country_code": "MN",
+      "region": "MN",
+      "coverage_country_codes": [
+        "MN"
+      ],
+      "coverage_flags": "🇲🇳",
+      "data_gb": 10,
+      "validity_days": 30,
+      "price": 2350,
+      "networks": [],
+      "network_technologies": [
+        "4G"
+      ],
+      "speed": "",
+      "speed_note": "Full data speeds - no daily limits, no throttling",
+      "fup_policy": "",
+      "hotspot_supported": true,
+      "activation_policy": "first_data_usage",
+      "topup_available": true,
+      "ip_export": [],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
       "package_id": "db267336-df09-4700-a585-d5250c810e40",
       "name": "Brunei Darussalam 1GB 7Days",
       "country_code": "BN",
@@ -131094,6 +131058,37 @@
       "sellable_days": []
     },
     {
+      "package_id": "f3a95f62-9147-4465-846c-54dbca5bbba2",
+      "name": "Mongolia 5 GB",
+      "country_code": "MN",
+      "region": "MN",
+      "coverage_country_codes": [
+        "MN"
+      ],
+      "coverage_flags": "🇲🇳",
+      "data_gb": 5,
+      "validity_days": 30,
+      "price": 1450,
+      "networks": [],
+      "network_technologies": [
+        "4G"
+      ],
+      "speed": "",
+      "speed_note": "Full data speeds - no daily limits, no throttling",
+      "fup_policy": "",
+      "hotspot_supported": true,
+      "activation_policy": "first_data_usage",
+      "topup_available": true,
+      "ip_export": [],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
       "package_id": "f3b69886-860c-44b5-8840-4f46288b25db",
       "name": "Montserrat 3GB 30Days",
       "country_code": "MS",
@@ -140352,12 +140347,10 @@
       "MN": {
         "local": [
           "e10fb28a-0c7c-4471-abad-cb7da5dcd2e6",
-          "a79c6d4e-d6f3-47c5-8cc4-fa4f3c50b83b",
-          "63ed524e-3ff0-4ca4-abc8-e807b97fbb0f",
-          "a14063ca-9761-4541-9658-f613a839bea8",
-          "759c1d77-f701-4227-af98-7451d7fdb74c",
-          "7586d704-f028-40e4-8f43-be2ece951879",
-          "b20bbd20-9818-4a5f-8eca-c1371535f553"
+          "12d19dc6-3dec-4b29-9885-db8118c1b6ee",
+          "f3a95f62-9147-4465-846c-54dbca5bbba2",
+          "db237735-e6fa-4338-b413-5f42b0265d6a",
+          "bfd90e67-f53b-445e-8224-dc4de87a8030"
         ],
         "regional": [],
         "daily": [
@@ -140365,9 +140358,12 @@
           "61581671-6bbe-4500-8a19-ccedfbfd6191",
           "90d7a15d-d63a-4a9d-8efc-3a95003241fb",
           "6d18f5e2-0c53-43ee-ab40-258f254de565",
-          "d77198da-cefb-4fbd-a456-4a8cb36e9cda"
+          "d77198da-cefb-4fbd-a456-4a8cb36e9cda",
+          "99a3df77-8667-4dc9-a72a-57adfc48f68e",
+          "584a1029-677e-4efb-8098-4e5c6069743b",
+          "56def90a-3b4c-4727-b594-09f3f49664ff"
         ],
-        "best": "7586d704-f028-40e4-8f43-be2ece951879"
+        "best": "db237735-e6fa-4338-b413-5f42b0265d6a"
       },
       "MO": {
         "local": [

@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "source": "production-public-api?market=global",
  "countries": {
   "AD": {
@@ -6846,7 +6846,6 @@
    "local": {
     "gb": [
      1,
-     2,
      3,
      5,
      10,
@@ -6854,7 +6853,6 @@
     ],
     "days": [
      7,
-     15,
      30
     ]
    },
