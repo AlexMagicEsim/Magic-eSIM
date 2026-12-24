@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T06:01:40.239Z",
+  "generated_at": "2026-12-24T09:01:39.875Z",
   "source": "production-public-api",
-  "package_count": 2447,
+  "package_count": 2449,
   "packages": [
     {
       "package_id": "0010f663-ee62-495f-989b-3fbefe130366",
@@ -61713,6 +61713,215 @@
       "sellable_days": []
     },
     {
+      "package_id": "765c5415-f358-4740-9df4-1b46201eabd2",
+      "name": "Africa (23 areas) 1GB 7Days",
+      "country_code": "AF-23",
+      "region": "CD,GH,EG,CG,BF,CI,TZ,ZA,MW,TD,UG,ZM,RE,MA,BW,NE,NG,GA,KE,TN,MG,SN,ML",
+      "coverage_country_codes": [
+        "CD",
+        "GH",
+        "EG",
+        "CG",
+        "BF",
+        "CI",
+        "TZ",
+        "ZA",
+        "MW",
+        "TD",
+        "UG",
+        "ZM",
+        "RE",
+        "MA",
+        "BW",
+        "NE",
+        "NG",
+        "GA",
+        "KE",
+        "TN",
+        "MG",
+        "SN",
+        "ML"
+      ],
+      "coverage_flags": "🇨🇩 🇬🇭 🇪🇬 🇨🇬 🇧🇫 🇨🇮 🇹🇿 🇿🇦 🇲🇼 🇹🇩 🇺🇬 🇿🇲 🇷🇪 🇲🇦 🇧🇼 🇳🇪 🇳🇬 🇬🇦 🇰🇪 🇹🇳 🇲🇬 🇸🇳 🇲🇱",
+      "data_gb": 1,
+      "validity_days": 7,
+      "price": 800,
+      "networks": [
+        {
+          "operator": "Orange",
+          "type": "4G"
+        },
+        {
+          "operator": "beMobile",
+          "type": "4G"
+        },
+        {
+          "operator": "Orange",
+          "type": "4G"
+        },
+        {
+          "operator": "Airtel",
+          "type": "4G"
+        },
+        {
+          "operator": "Orange",
+          "type": "4G"
+        },
+        {
+          "operator": "Airtel",
+          "type": "4G"
+        },
+        {
+          "operator": "Orange",
+          "type": "5G"
+        },
+        {
+          "operator": "Etisalat",
+          "type": "5G"
+        },
+        {
+          "operator": "Vodafone",
+          "type": "5G"
+        },
+        {
+          "operator": "Airtel",
+          "type": "4G"
+        },
+        {
+          "operator": "AirtelTigo",
+          "type": "4G"
+        },
+        {
+          "operator": "Airtel",
+          "type": "5G"
+        },
+        {
+          "operator": "Airtel",
+          "type": "4G"
+        },
+        {
+          "operator": "Telma",
+          "type": "4G"
+        },
+        {
+          "operator": "Airtel",
+          "type": "4G"
+        },
+        {
+          "operator": "Access",
+          "type": "4G"
+        },
+        {
+          "operator": "Orange",
+          "type": "4G"
+        },
+        {
+          "operator": "Orange Morocco",
+          "type": "5G"
+        },
+        {
+          "operator": "INWI",
+          "type": "5G"
+        },
+        {
+          "operator": "IAM",
+          "type": "5G"
+        },
+        {
+          "operator": "Airtel",
+          "type": "4G"
+        },
+        {
+          "operator": "Airtel",
+          "type": "5G"
+        },
+        {
+          "operator": "Glo",
+          "type": "4G"
+        },
+        {
+          "operator": "Airtel",
+          "type": "4G"
+        },
+        {
+          "operator": "Orange",
+          "type": "5G"
+        },
+        {
+          "operator": "Only",
+          "type": "5G"
+        },
+        {
+          "operator": "Orange",
+          "type": "5G"
+        },
+        {
+          "operator": "Free",
+          "type": "4G"
+        },
+        {
+          "operator": "Telkom",
+          "type": "4G"
+        },
+        {
+          "operator": "Vodacom",
+          "type": "5G"
+        },
+        {
+          "operator": "Airtel",
+          "type": "5G"
+        },
+        {
+          "operator": "Vodacom",
+          "type": "5G"
+        },
+        {
+          "operator": "tiGO",
+          "type": "4G"
+        },
+        {
+          "operator": "Orange",
+          "type": "5G"
+        },
+        {
+          "operator": "OOREDOO TN",
+          "type": "5G"
+        },
+        {
+          "operator": "Tunicell",
+          "type": "4G"
+        },
+        {
+          "operator": "Airtel",
+          "type": "5G"
+        },
+        {
+          "operator": "Airtel",
+          "type": "5G"
+        }
+      ],
+      "network_technologies": [
+        "4G",
+        "5G"
+      ],
+      "speed": "4G/5G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "UK"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
       "package_id": "76637155-3d78-4e2f-b730-3c9960d7c862",
       "name": "Ghana 2GB 15Days",
       "country_code": "GH",
@@ -68451,6 +68660,215 @@
         "4G"
       ],
       "speed": "4G",
+      "speed_note": "",
+      "fup_policy": "",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "UK"
+      ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
+      "package_id": "828a088b-aa74-4973-8d99-2a18fe9f0211",
+      "name": "Africa (23 areas) 5GB 30Days",
+      "country_code": "AF-23",
+      "region": "CD,GH,EG,CG,BF,CI,TZ,ZA,MW,TD,UG,ZM,RE,MA,BW,NE,NG,GA,KE,TN,MG,SN,ML",
+      "coverage_country_codes": [
+        "CD",
+        "GH",
+        "EG",
+        "CG",
+        "BF",
+        "CI",
+        "TZ",
+        "ZA",
+        "MW",
+        "TD",
+        "UG",
+        "ZM",
+        "RE",
+        "MA",
+        "BW",
+        "NE",
+        "NG",
+        "GA",
+        "KE",
+        "TN",
+        "MG",
+        "SN",
+        "ML"
+      ],
+      "coverage_flags": "🇨🇩 🇬🇭 🇪🇬 🇨🇬 🇧🇫 🇨🇮 🇹🇿 🇿🇦 🇲🇼 🇹🇩 🇺🇬 🇿🇲 🇷🇪 🇲🇦 🇧🇼 🇳🇪 🇳🇬 🇬🇦 🇰🇪 🇹🇳 🇲🇬 🇸🇳 🇲🇱",
+      "data_gb": 5,
+      "validity_days": 30,
+      "price": 2700,
+      "networks": [
+        {
+          "operator": "Orange",
+          "type": "4G"
+        },
+        {
+          "operator": "beMobile",
+          "type": "4G"
+        },
+        {
+          "operator": "Orange",
+          "type": "4G"
+        },
+        {
+          "operator": "Airtel",
+          "type": "4G"
+        },
+        {
+          "operator": "Orange",
+          "type": "4G"
+        },
+        {
+          "operator": "Airtel",
+          "type": "4G"
+        },
+        {
+          "operator": "Orange",
+          "type": "5G"
+        },
+        {
+          "operator": "Etisalat",
+          "type": "5G"
+        },
+        {
+          "operator": "Vodafone",
+          "type": "5G"
+        },
+        {
+          "operator": "Airtel",
+          "type": "4G"
+        },
+        {
+          "operator": "AirtelTigo",
+          "type": "4G"
+        },
+        {
+          "operator": "Airtel",
+          "type": "5G"
+        },
+        {
+          "operator": "Airtel",
+          "type": "4G"
+        },
+        {
+          "operator": "Telma",
+          "type": "4G"
+        },
+        {
+          "operator": "Airtel",
+          "type": "4G"
+        },
+        {
+          "operator": "Access",
+          "type": "4G"
+        },
+        {
+          "operator": "Orange",
+          "type": "4G"
+        },
+        {
+          "operator": "Orange Morocco",
+          "type": "5G"
+        },
+        {
+          "operator": "INWI",
+          "type": "5G"
+        },
+        {
+          "operator": "IAM",
+          "type": "5G"
+        },
+        {
+          "operator": "Airtel",
+          "type": "4G"
+        },
+        {
+          "operator": "Airtel",
+          "type": "5G"
+        },
+        {
+          "operator": "Glo",
+          "type": "4G"
+        },
+        {
+          "operator": "Airtel",
+          "type": "4G"
+        },
+        {
+          "operator": "Orange",
+          "type": "5G"
+        },
+        {
+          "operator": "Only",
+          "type": "5G"
+        },
+        {
+          "operator": "Orange",
+          "type": "5G"
+        },
+        {
+          "operator": "Free",
+          "type": "4G"
+        },
+        {
+          "operator": "Telkom",
+          "type": "4G"
+        },
+        {
+          "operator": "Vodacom",
+          "type": "5G"
+        },
+        {
+          "operator": "Airtel",
+          "type": "5G"
+        },
+        {
+          "operator": "Vodacom",
+          "type": "5G"
+        },
+        {
+          "operator": "tiGO",
+          "type": "4G"
+        },
+        {
+          "operator": "Orange",
+          "type": "5G"
+        },
+        {
+          "operator": "OOREDOO TN",
+          "type": "5G"
+        },
+        {
+          "operator": "Tunicell",
+          "type": "4G"
+        },
+        {
+          "operator": "Airtel",
+          "type": "5G"
+        },
+        {
+          "operator": "Airtel",
+          "type": "5G"
+        }
+      ],
+      "network_technologies": [
+        "4G",
+        "5G"
+      ],
+      "speed": "4G/5G",
       "speed_note": "",
       "fup_policy": "",
       "hotspot_supported": null,
@@ -137695,8 +138113,10 @@
           "b8c64361-b10f-4896-b1a2-b84795d3d36b"
         ],
         "regional": [
+          "765c5415-f358-4740-9df4-1b46201eabd2",
           "44f01f29-b6b1-40a2-973b-4fc22a583d7f",
           "43dbbac3-b957-4969-b88b-d16b78ef4dbc",
+          "828a088b-aa74-4973-8d99-2a18fe9f0211",
           "8c066da8-0d09-48fc-a437-70793724913d",
           "1f5bfa33-95cc-4a66-86d2-5784441b3863"
         ],
@@ -138018,10 +138438,12 @@
           "6529931f-a141-4986-8461-bd17e0d045f9"
         ],
         "regional": [
+          "765c5415-f358-4740-9df4-1b46201eabd2",
           "4abc0d69-7a91-40f6-ad53-aa9b720d3488",
           "44f01f29-b6b1-40a2-973b-4fc22a583d7f",
           "43dbbac3-b957-4969-b88b-d16b78ef4dbc",
           "3e49b06c-2dc0-4c90-9f0e-31be42d23049",
+          "828a088b-aa74-4973-8d99-2a18fe9f0211",
           "8c066da8-0d09-48fc-a437-70793724913d",
           "1f5bfa33-95cc-4a66-86d2-5784441b3863"
         ],
@@ -138076,13 +138498,13 @@
           "9c3785ed-ffdc-4fc8-a2f5-89b8944b7ba2"
         ],
         "regional": [
-          "ad3001e5-9412-450f-acc3-9cdd19f8d268",
+          "765c5415-f358-4740-9df4-1b46201eabd2",
           "44f01f29-b6b1-40a2-973b-4fc22a583d7f",
           "43dbbac3-b957-4969-b88b-d16b78ef4dbc",
           "2d7811e5-cd4a-4c76-97b1-94c9d2b1dd7d",
-          "40f3fab4-2bec-47ac-aa8b-977263398ea8",
+          "fd269fbf-3e23-4210-b9ff-1354149f4722",
+          "828a088b-aa74-4973-8d99-2a18fe9f0211",
           "ce137620-76ba-4ad2-be6e-7c2ff5481a9b",
-          "8c066da8-0d09-48fc-a437-70793724913d",
           "1f5bfa33-95cc-4a66-86d2-5784441b3863"
         ],
         "daily": [
@@ -138116,10 +138538,12 @@
           "b0aa1a15-ba70-4767-a7b9-65575a4f18b2"
         ],
         "regional": [
+          "765c5415-f358-4740-9df4-1b46201eabd2",
           "4abc0d69-7a91-40f6-ad53-aa9b720d3488",
           "44f01f29-b6b1-40a2-973b-4fc22a583d7f",
           "43dbbac3-b957-4969-b88b-d16b78ef4dbc",
           "3e49b06c-2dc0-4c90-9f0e-31be42d23049",
+          "828a088b-aa74-4973-8d99-2a18fe9f0211",
           "8c066da8-0d09-48fc-a437-70793724913d",
           "1f5bfa33-95cc-4a66-86d2-5784441b3863"
         ],
@@ -138173,10 +138597,12 @@
           "1d367c54-c6dd-4192-a213-3a13f9fc75cf"
         ],
         "regional": [
+          "765c5415-f358-4740-9df4-1b46201eabd2",
           "4abc0d69-7a91-40f6-ad53-aa9b720d3488",
           "44f01f29-b6b1-40a2-973b-4fc22a583d7f",
           "43dbbac3-b957-4969-b88b-d16b78ef4dbc",
           "3e49b06c-2dc0-4c90-9f0e-31be42d23049",
+          "828a088b-aa74-4973-8d99-2a18fe9f0211",
           "8c066da8-0d09-48fc-a437-70793724913d",
           "1f5bfa33-95cc-4a66-86d2-5784441b3863"
         ],
@@ -138875,12 +139301,12 @@
           "69b0d782-2a5a-4e4b-98e1-f4b8f8c56227"
         ],
         "regional": [
-          "ad3001e5-9412-450f-acc3-9cdd19f8d268",
+          "765c5415-f358-4740-9df4-1b46201eabd2",
           "11a60754-5c6c-4bc1-ae08-fdb1830d69a4",
           "44f01f29-b6b1-40a2-973b-4fc22a583d7f",
           "43dbbac3-b957-4969-b88b-d16b78ef4dbc",
           "2d7811e5-cd4a-4c76-97b1-94c9d2b1dd7d",
-          "40f3fab4-2bec-47ac-aa8b-977263398ea8",
+          "828a088b-aa74-4973-8d99-2a18fe9f0211",
           "ce137620-76ba-4ad2-be6e-7c2ff5481a9b",
           "1f5bfa33-95cc-4a66-86d2-5784441b3863"
         ],
@@ -139041,12 +139467,12 @@
           "01b7088d-ea56-48e8-a4d2-b2c423170f03"
         ],
         "regional": [
-          "ad3001e5-9412-450f-acc3-9cdd19f8d268",
+          "765c5415-f358-4740-9df4-1b46201eabd2",
           "4abc0d69-7a91-40f6-ad53-aa9b720d3488",
           "44f01f29-b6b1-40a2-973b-4fc22a583d7f",
           "43dbbac3-b957-4969-b88b-d16b78ef4dbc",
           "2d7811e5-cd4a-4c76-97b1-94c9d2b1dd7d",
-          "40f3fab4-2bec-47ac-aa8b-977263398ea8",
+          "828a088b-aa74-4973-8d99-2a18fe9f0211",
           "ce137620-76ba-4ad2-be6e-7c2ff5481a9b",
           "1f5bfa33-95cc-4a66-86d2-5784441b3863"
         ],
@@ -139820,12 +140246,12 @@
           "a13b3e1b-6e34-4e53-b655-e83476b79b77"
         ],
         "regional": [
-          "ad3001e5-9412-450f-acc3-9cdd19f8d268",
+          "765c5415-f358-4740-9df4-1b46201eabd2",
           "11a60754-5c6c-4bc1-ae08-fdb1830d69a4",
           "44f01f29-b6b1-40a2-973b-4fc22a583d7f",
           "43dbbac3-b957-4969-b88b-d16b78ef4dbc",
           "2d7811e5-cd4a-4c76-97b1-94c9d2b1dd7d",
-          "40f3fab4-2bec-47ac-aa8b-977263398ea8",
+          "828a088b-aa74-4973-8d99-2a18fe9f0211",
           "ce137620-76ba-4ad2-be6e-7c2ff5481a9b",
           "1f5bfa33-95cc-4a66-86d2-5784441b3863"
         ],
@@ -140464,12 +140890,12 @@
           "bab8ff54-57f9-4dbf-bdcb-b9d0c4e9f89c"
         ],
         "regional": [
-          "ad3001e5-9412-450f-acc3-9cdd19f8d268",
+          "765c5415-f358-4740-9df4-1b46201eabd2",
           "4abc0d69-7a91-40f6-ad53-aa9b720d3488",
           "44f01f29-b6b1-40a2-973b-4fc22a583d7f",
           "43dbbac3-b957-4969-b88b-d16b78ef4dbc",
           "2d7811e5-cd4a-4c76-97b1-94c9d2b1dd7d",
-          "40f3fab4-2bec-47ac-aa8b-977263398ea8",
+          "828a088b-aa74-4973-8d99-2a18fe9f0211",
           "ce137620-76ba-4ad2-be6e-7c2ff5481a9b",
           "1f5bfa33-95cc-4a66-86d2-5784441b3863"
         ],
@@ -140518,10 +140944,12 @@
           "460c0d4e-e67a-48f1-be06-d79429ef94f1"
         ],
         "regional": [
+          "765c5415-f358-4740-9df4-1b46201eabd2",
           "4abc0d69-7a91-40f6-ad53-aa9b720d3488",
           "44f01f29-b6b1-40a2-973b-4fc22a583d7f",
           "43dbbac3-b957-4969-b88b-d16b78ef4dbc",
           "3e49b06c-2dc0-4c90-9f0e-31be42d23049",
+          "828a088b-aa74-4973-8d99-2a18fe9f0211",
           "8c066da8-0d09-48fc-a437-70793724913d",
           "1f5bfa33-95cc-4a66-86d2-5784441b3863"
         ],
@@ -140762,13 +141190,13 @@
           "d26de485-841a-4f73-8e35-bdd69291d8b6"
         ],
         "regional": [
-          "ad3001e5-9412-450f-acc3-9cdd19f8d268",
+          "765c5415-f358-4740-9df4-1b46201eabd2",
           "44f01f29-b6b1-40a2-973b-4fc22a583d7f",
           "43dbbac3-b957-4969-b88b-d16b78ef4dbc",
           "2d7811e5-cd4a-4c76-97b1-94c9d2b1dd7d",
-          "40f3fab4-2bec-47ac-aa8b-977263398ea8",
+          "fd269fbf-3e23-4210-b9ff-1354149f4722",
+          "828a088b-aa74-4973-8d99-2a18fe9f0211",
           "ce137620-76ba-4ad2-be6e-7c2ff5481a9b",
-          "8c066da8-0d09-48fc-a437-70793724913d",
           "1f5bfa33-95cc-4a66-86d2-5784441b3863"
         ],
         "daily": [
@@ -140873,13 +141301,13 @@
           "e78a4e59-ab77-488b-88de-50582ae19666"
         ],
         "regional": [
-          "ad3001e5-9412-450f-acc3-9cdd19f8d268",
+          "765c5415-f358-4740-9df4-1b46201eabd2",
           "44f01f29-b6b1-40a2-973b-4fc22a583d7f",
           "43dbbac3-b957-4969-b88b-d16b78ef4dbc",
           "2d7811e5-cd4a-4c76-97b1-94c9d2b1dd7d",
-          "40f3fab4-2bec-47ac-aa8b-977263398ea8",
+          "fd269fbf-3e23-4210-b9ff-1354149f4722",
+          "828a088b-aa74-4973-8d99-2a18fe9f0211",
           "ce137620-76ba-4ad2-be6e-7c2ff5481a9b",
-          "8c066da8-0d09-48fc-a437-70793724913d",
           "1f5bfa33-95cc-4a66-86d2-5784441b3863"
         ],
         "daily": [
@@ -140903,12 +141331,12 @@
           "dd185302-9069-4a26-b0c4-46f962c4b143"
         ],
         "regional": [
-          "ad3001e5-9412-450f-acc3-9cdd19f8d268",
+          "765c5415-f358-4740-9df4-1b46201eabd2",
           "4abc0d69-7a91-40f6-ad53-aa9b720d3488",
           "44f01f29-b6b1-40a2-973b-4fc22a583d7f",
           "43dbbac3-b957-4969-b88b-d16b78ef4dbc",
           "2d7811e5-cd4a-4c76-97b1-94c9d2b1dd7d",
-          "40f3fab4-2bec-47ac-aa8b-977263398ea8",
+          "828a088b-aa74-4973-8d99-2a18fe9f0211",
           "ce137620-76ba-4ad2-be6e-7c2ff5481a9b",
           "1f5bfa33-95cc-4a66-86d2-5784441b3863"
         ],
@@ -141460,12 +141888,12 @@
           "6088d8ac-75c5-4878-a47f-460946ab3fce"
         ],
         "regional": [
-          "ad3001e5-9412-450f-acc3-9cdd19f8d268",
+          "765c5415-f358-4740-9df4-1b46201eabd2",
           "4abc0d69-7a91-40f6-ad53-aa9b720d3488",
           "44f01f29-b6b1-40a2-973b-4fc22a583d7f",
           "43dbbac3-b957-4969-b88b-d16b78ef4dbc",
           "2d7811e5-cd4a-4c76-97b1-94c9d2b1dd7d",
-          "40f3fab4-2bec-47ac-aa8b-977263398ea8",
+          "828a088b-aa74-4973-8d99-2a18fe9f0211",
           "ce137620-76ba-4ad2-be6e-7c2ff5481a9b",
           "1f5bfa33-95cc-4a66-86d2-5784441b3863"
         ],
@@ -141833,10 +142261,12 @@
           "3e2c3989-deac-4f8c-af5e-46f7e3014466"
         ],
         "regional": [
+          "765c5415-f358-4740-9df4-1b46201eabd2",
           "4abc0d69-7a91-40f6-ad53-aa9b720d3488",
           "44f01f29-b6b1-40a2-973b-4fc22a583d7f",
           "43dbbac3-b957-4969-b88b-d16b78ef4dbc",
           "3e49b06c-2dc0-4c90-9f0e-31be42d23049",
+          "828a088b-aa74-4973-8d99-2a18fe9f0211",
           "8c066da8-0d09-48fc-a437-70793724913d",
           "1f5bfa33-95cc-4a66-86d2-5784441b3863"
         ],
@@ -141976,13 +142406,13 @@
           "cae33ebe-5f26-434c-82ec-4d9fc9da07b4"
         ],
         "regional": [
-          "ad3001e5-9412-450f-acc3-9cdd19f8d268",
+          "765c5415-f358-4740-9df4-1b46201eabd2",
           "44f01f29-b6b1-40a2-973b-4fc22a583d7f",
           "43dbbac3-b957-4969-b88b-d16b78ef4dbc",
           "2d7811e5-cd4a-4c76-97b1-94c9d2b1dd7d",
-          "40f3fab4-2bec-47ac-aa8b-977263398ea8",
+          "fd269fbf-3e23-4210-b9ff-1354149f4722",
+          "828a088b-aa74-4973-8d99-2a18fe9f0211",
           "ce137620-76ba-4ad2-be6e-7c2ff5481a9b",
-          "8c066da8-0d09-48fc-a437-70793724913d",
           "1f5bfa33-95cc-4a66-86d2-5784441b3863"
         ],
         "daily": [
@@ -142232,7 +142662,7 @@
           "e6706e62-dc49-4712-9d0c-aeadb3ee8cb9"
         ],
         "regional": [
-          "ad3001e5-9412-450f-acc3-9cdd19f8d268",
+          "765c5415-f358-4740-9df4-1b46201eabd2",
           "11a60754-5c6c-4bc1-ae08-fdb1830d69a4",
           "44f01f29-b6b1-40a2-973b-4fc22a583d7f",
           "43dbbac3-b957-4969-b88b-d16b78ef4dbc",
@@ -142262,7 +142692,7 @@
           "5c9450ee-9574-4a67-8360-ff1981c64610"
         ],
         "regional": [
-          "ad3001e5-9412-450f-acc3-9cdd19f8d268",
+          "765c5415-f358-4740-9df4-1b46201eabd2",
           "4abc0d69-7a91-40f6-ad53-aa9b720d3488",
           "44f01f29-b6b1-40a2-973b-4fc22a583d7f",
           "43dbbac3-b957-4969-b88b-d16b78ef4dbc",
@@ -142643,10 +143073,12 @@
           "5afcabe3-2d9e-4e75-bfcd-e17a23e22de6"
         ],
         "regional": [
+          "765c5415-f358-4740-9df4-1b46201eabd2",
           "4abc0d69-7a91-40f6-ad53-aa9b720d3488",
           "44f01f29-b6b1-40a2-973b-4fc22a583d7f",
           "43dbbac3-b957-4969-b88b-d16b78ef4dbc",
           "3e49b06c-2dc0-4c90-9f0e-31be42d23049",
+          "828a088b-aa74-4973-8d99-2a18fe9f0211",
           "8c066da8-0d09-48fc-a437-70793724913d",
           "1f5bfa33-95cc-4a66-86d2-5784441b3863"
         ],
@@ -142670,13 +143102,13 @@
           "7ebf0f48-5e63-43cf-8dd5-b7c44dc97369"
         ],
         "regional": [
-          "ad3001e5-9412-450f-acc3-9cdd19f8d268",
+          "765c5415-f358-4740-9df4-1b46201eabd2",
           "44f01f29-b6b1-40a2-973b-4fc22a583d7f",
           "43dbbac3-b957-4969-b88b-d16b78ef4dbc",
           "2d7811e5-cd4a-4c76-97b1-94c9d2b1dd7d",
-          "40f3fab4-2bec-47ac-aa8b-977263398ea8",
+          "fd269fbf-3e23-4210-b9ff-1354149f4722",
+          "828a088b-aa74-4973-8d99-2a18fe9f0211",
           "ce137620-76ba-4ad2-be6e-7c2ff5481a9b",
-          "8c066da8-0d09-48fc-a437-70793724913d",
           "1f5bfa33-95cc-4a66-86d2-5784441b3863"
         ],
         "daily": [

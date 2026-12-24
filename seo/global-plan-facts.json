@@ -1872,15 +1872,15 @@
     "TZ",
     "UG",
     "ZM",
-    "DZ",
-    "MU",
-    "RW",
-    "SC",
     "BF",
     "BW",
     "CG",
     "CI",
-    "ML"
+    "ML",
+    "SN",
+    "ZA",
+    "DZ",
+    "MU"
    ],
    "daily": {
     "gb_per_day": [
@@ -3465,15 +3465,15 @@
     "NE",
     "TD",
     "ZM",
-    "DZ",
-    "MU",
-    "RW",
-    "SC",
     "BW",
     "CG",
     "CI",
     "ML",
-    "SN"
+    "SN",
+    "ZA",
+    "BF",
+    "DZ",
+    "MU"
    ],
    "daily": {
     "gb_per_day": [
@@ -3813,15 +3813,15 @@
     "TD",
     "TZ",
     "ZM",
-    "DZ",
-    "MU",
-    "RW",
     "BW",
     "CG",
     "CI",
     "ML",
-    "SC",
-    "SN"
+    "SN",
+    "ZA",
+    "BF",
+    "DZ",
+    "MU"
    ],
    "daily": {
     "gb_per_day": [
@@ -5430,15 +5430,15 @@
     "NE",
     "TD",
     "ZM",
-    "DZ",
-    "MU",
-    "RW",
-    "SC",
     "BW",
     "CG",
     "CI",
     "ML",
-    "SN"
+    "SN",
+    "ZA",
+    "BF",
+    "DZ",
+    "MU"
    ],
    "daily": {
     "gb_per_day": [
@@ -6748,15 +6748,15 @@
     "TD",
     "TZ",
     "ZM",
-    "DZ",
-    "MU",
-    "RW",
     "BW",
     "CG",
     "CI",
     "ML",
-    "SC",
-    "SN"
+    "SN",
+    "ZA",
+    "BF",
+    "DZ",
+    "MU"
    ],
    "daily": {
     "gb_per_day": [
@@ -7371,15 +7371,15 @@
     "TZ",
     "UG",
     "ZM",
-    "DZ",
-    "MU",
-    "RW",
-    "SC",
     "BF",
     "BW",
     "CG",
     "CI",
-    "ML"
+    "ML",
+    "SN",
+    "ZA",
+    "DZ",
+    "MU"
    ],
    "daily": {
     "gb_per_day": [
@@ -7565,15 +7565,15 @@
     "TZ",
     "UG",
     "ZM",
-    "DZ",
-    "MU",
-    "RW",
-    "SC",
     "BF",
     "BW",
     "CG",
     "CI",
-    "ML"
+    "ML",
+    "SN",
+    "ZA",
+    "DZ",
+    "MU"
    ],
    "daily": {
     "gb_per_day": [
@@ -7626,15 +7626,15 @@
     "TD",
     "TZ",
     "ZM",
-    "DZ",
-    "MU",
-    "RW",
     "BW",
     "CG",
     "CI",
     "ML",
-    "SC",
-    "SN"
+    "SN",
+    "ZA",
+    "BF",
+    "DZ",
+    "MU"
    ],
    "daily": {
     "gb_per_day": [
@@ -8686,15 +8686,15 @@
     "TD",
     "TZ",
     "ZM",
-    "DZ",
-    "MU",
-    "RW",
     "BW",
     "CG",
     "CI",
     "ML",
-    "SC",
-    "SN"
+    "SN",
+    "ZA",
+    "BF",
+    "DZ",
+    "MU"
    ],
    "daily": {
     "gb_per_day": [
@@ -9747,15 +9747,15 @@
     "TZ",
     "UG",
     "ZM",
-    "DZ",
-    "MU",
-    "RW",
-    "SC",
     "BF",
     "BW",
     "CG",
     "CI",
-    "ML"
+    "ML",
+    "SN",
+    "ZA",
+    "DZ",
+    "MU"
    ],
    "daily": {
     "gb_per_day": [
@@ -10227,17 +10227,17 @@
     "RE",
     "TN",
     "CD",
-    "MU",
     "MW",
     "NE",
-    "RW",
-    "SC",
     "TD",
     "ZM",
-    "DZ",
+    "MU",
+    "RW",
+    "SC",
     "BW",
     "CG",
     "CI",
+    "DZ",
     "ML",
     "SN"
    ],
@@ -10288,18 +10288,18 @@
     "CD",
     "GA",
     "KE",
-    "MU",
     "MW",
     "NE",
-    "RW",
     "TD",
     "ZM",
-    "DZ",
-    "SC",
+    "MU",
+    "RW",
     "BW",
     "CG",
     "CI",
+    "DZ",
     "ML",
+    "SC",
     "SN"
    ],
    "daily": {
@@ -11107,15 +11107,15 @@
     "TN",
     "TZ",
     "UG",
-    "DZ",
-    "MU",
-    "RW",
-    "SC",
     "BF",
     "BW",
     "CG",
     "CI",
-    "ML"
+    "ML",
+    "SN",
+    "ZA",
+    "DZ",
+    "MU"
    ],
    "daily": {
     "gb_per_day": [
