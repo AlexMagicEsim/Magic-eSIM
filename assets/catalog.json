@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T19:04:57.356Z",
+  "generated_at": "2026-12-24T00:01:42.746Z",
   "source": "production-public-api",
-  "package_count": 2460,
+  "package_count": 2454,
   "packages": [
     {
       "package_id": "0010f663-ee62-495f-989b-3fbefe130366",
@@ -1428,47 +1428,6 @@
       "ip_export": [
         "UK"
       ],
-      "plan_type": "FIXED_VOLUME",
-      "daily_gb": null,
-      "daily_term_mode": null,
-      "daily_throttle_label": null,
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": []
-    },
-    {
-      "package_id": "02c2aaf4-f95e-432b-aa2d-687a5dd9e2ab",
-      "name": "LatAm 50 GB",
-      "country_code": "AR",
-      "region": "AR, BR, CL, CO, CR, EC, SV, GF, MX, PE, UY",
-      "coverage_country_codes": [
-        "AR",
-        "BR",
-        "CL",
-        "CO",
-        "CR",
-        "EC",
-        "SV",
-        "GF",
-        "MX",
-        "PE",
-        "UY"
-      ],
-      "coverage_flags": "🇦🇷 🇧🇷 🇨🇱 🇨🇴 🇨🇷 🇪🇨 🇸🇻 🇬🇫 🇲🇽 🇵🇪 🇺🇾",
-      "data_gb": 50,
-      "validity_days": 30,
-      "price": 21700,
-      "networks": [],
-      "network_technologies": [
-        "4G"
-      ],
-      "speed": "",
-      "speed_note": "Full data speeds - no daily limits, no throttling",
-      "fup_policy": "",
-      "hotspot_supported": true,
-      "activation_policy": "first_data_usage",
-      "topup_available": true,
-      "ip_export": [],
       "plan_type": "FIXED_VOLUME",
       "daily_gb": null,
       "daily_term_mode": null,
@@ -7337,47 +7296,6 @@
       "ip_export": [
         "UK"
       ],
-      "plan_type": "FIXED_VOLUME",
-      "daily_gb": null,
-      "daily_term_mode": null,
-      "daily_throttle_label": null,
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": []
-    },
-    {
-      "package_id": "0bd8b068-fff8-4519-9ad4-43281d0a83ea",
-      "name": "LatAm 1 GB",
-      "country_code": "AR",
-      "region": "AR, BR, CL, CO, CR, EC, SV, GF, MX, PE, UY",
-      "coverage_country_codes": [
-        "AR",
-        "BR",
-        "CL",
-        "CO",
-        "CR",
-        "EC",
-        "SV",
-        "GF",
-        "MX",
-        "PE",
-        "UY"
-      ],
-      "coverage_flags": "🇦🇷 🇧🇷 🇨🇱 🇨🇴 🇨🇷 🇪🇨 🇸🇻 🇬🇫 🇲🇽 🇵🇪 🇺🇾",
-      "data_gb": 1,
-      "validity_days": 7,
-      "price": 900,
-      "networks": [],
-      "network_technologies": [
-        "4G"
-      ],
-      "speed": "",
-      "speed_note": "Full data speeds - no daily limits, no throttling",
-      "fup_policy": "",
-      "hotspot_supported": true,
-      "activation_policy": "first_data_usage",
-      "topup_available": true,
-      "ip_export": [],
       "plan_type": "FIXED_VOLUME",
       "daily_gb": null,
       "daily_term_mode": null,
@@ -13722,47 +13640,6 @@
       "data_gb": 10,
       "validity_days": 30,
       "price": 7100,
-      "networks": [],
-      "network_technologies": [
-        "4G"
-      ],
-      "speed": "",
-      "speed_note": "Full data speeds - no daily limits, no throttling",
-      "fup_policy": "",
-      "hotspot_supported": true,
-      "activation_policy": "first_data_usage",
-      "topup_available": true,
-      "ip_export": [],
-      "plan_type": "FIXED_VOLUME",
-      "daily_gb": null,
-      "daily_term_mode": null,
-      "daily_throttle_label": null,
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": []
-    },
-    {
-      "package_id": "179c6d98-9a1f-4220-b284-6678b6b7dbe1",
-      "name": "LatAm 2 GB",
-      "country_code": "AR",
-      "region": "AR, BR, CL, CO, CR, EC, SV, GF, MX, PE, UY",
-      "coverage_country_codes": [
-        "AR",
-        "BR",
-        "CL",
-        "CO",
-        "CR",
-        "EC",
-        "SV",
-        "GF",
-        "MX",
-        "PE",
-        "UY"
-      ],
-      "coverage_flags": "🇦🇷 🇧🇷 🇨🇱 🇨🇴 🇨🇷 🇪🇨 🇸🇻 🇬🇫 🇲🇽 🇵🇪 🇺🇾",
-      "data_gb": 2,
-      "validity_days": 15,
-      "price": 1500,
       "networks": [],
       "network_technologies": [
         "4G"
@@ -34023,47 +33900,6 @@
         "NL",
         "UK"
       ],
-      "plan_type": "FIXED_VOLUME",
-      "daily_gb": null,
-      "daily_term_mode": null,
-      "daily_throttle_label": null,
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": []
-    },
-    {
-      "package_id": "3eacc9d3-de94-4a8e-a3eb-beaf0e41048b",
-      "name": "LatAm 3 GB",
-      "country_code": "AR",
-      "region": "AR, BR, CL, CO, CR, EC, SV, GF, MX, PE, UY",
-      "coverage_country_codes": [
-        "AR",
-        "BR",
-        "CL",
-        "CO",
-        "CR",
-        "EC",
-        "SV",
-        "GF",
-        "MX",
-        "PE",
-        "UY"
-      ],
-      "coverage_flags": "🇦🇷 🇧🇷 🇨🇱 🇨🇴 🇨🇷 🇪🇨 🇸🇻 🇬🇫 🇲🇽 🇵🇪 🇺🇾",
-      "data_gb": 3,
-      "validity_days": 30,
-      "price": 2050,
-      "networks": [],
-      "network_technologies": [
-        "4G"
-      ],
-      "speed": "",
-      "speed_note": "Full data speeds - no daily limits, no throttling",
-      "fup_policy": "",
-      "hotspot_supported": true,
-      "activation_policy": "first_data_usage",
-      "topup_available": true,
-      "ip_export": [],
       "plan_type": "FIXED_VOLUME",
       "daily_gb": null,
       "daily_term_mode": null,
@@ -86390,47 +86226,6 @@
       "sellable_days": []
     },
     {
-      "package_id": "a4f819b9-4410-406c-a635-498fcfd76fe7",
-      "name": "LatAm 20 GB",
-      "country_code": "AR",
-      "region": "AR, BR, CL, CO, CR, EC, SV, GF, MX, PE, UY",
-      "coverage_country_codes": [
-        "AR",
-        "BR",
-        "CL",
-        "CO",
-        "CR",
-        "EC",
-        "SV",
-        "GF",
-        "MX",
-        "PE",
-        "UY"
-      ],
-      "coverage_flags": "🇦🇷 🇧🇷 🇨🇱 🇨🇴 🇨🇷 🇪🇨 🇸🇻 🇬🇫 🇲🇽 🇵🇪 🇺🇾",
-      "data_gb": 20,
-      "validity_days": 30,
-      "price": 9650,
-      "networks": [],
-      "network_technologies": [
-        "4G"
-      ],
-      "speed": "",
-      "speed_note": "Full data speeds - no daily limits, no throttling",
-      "fup_policy": "",
-      "hotspot_supported": true,
-      "activation_policy": "first_data_usage",
-      "topup_available": true,
-      "ip_export": [],
-      "plan_type": "FIXED_VOLUME",
-      "daily_gb": null,
-      "daily_term_mode": null,
-      "daily_throttle_label": null,
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": []
-    },
-    {
       "package_id": "a500132a-d593-4ddc-8d8d-19549d40fc8e",
       "name": "Jordan 10 GB",
       "country_code": "JO",
@@ -87837,37 +87632,6 @@
           "price": 4350
         }
       ]
-    },
-    {
-      "package_id": "a7145020-eef5-47a6-8b06-beddadf52251",
-      "name": "Colombia 10 GB",
-      "country_code": "CO",
-      "region": "CO",
-      "coverage_country_codes": [
-        "CO"
-      ],
-      "coverage_flags": "🇨🇴",
-      "data_gb": 10,
-      "validity_days": 30,
-      "price": 3100,
-      "networks": [],
-      "network_technologies": [
-        "4G"
-      ],
-      "speed": "",
-      "speed_note": "Full data speeds - no daily limits, no throttling",
-      "fup_policy": "",
-      "hotspot_supported": true,
-      "activation_policy": "first_data_usage",
-      "topup_available": true,
-      "ip_export": [],
-      "plan_type": "FIXED_VOLUME",
-      "daily_gb": null,
-      "daily_term_mode": null,
-      "daily_throttle_label": null,
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": []
     },
     {
       "package_id": "a7176a22-6a3b-41b2-870c-d27cebdc45a1",
@@ -138135,18 +137899,16 @@
           "20783d6b-4259-4d5e-82e3-bd73fe49c617",
           "f8b68abc-5cc1-47dd-95f5-7de478b4a415",
           "a1d2ba76-c457-4485-9a07-8641a575fee3",
-          "a7145020-eef5-47a6-8b06-beddadf52251",
           "437998fc-8da7-4c01-b4b5-2e1d10b783a6"
         ],
         "regional": [
-          "0bd8b068-fff8-4519-9ad4-43281d0a83ea",
+          "b9c4528c-550e-43b8-aa15-f95926f4957e",
           "11a60754-5c6c-4bc1-ae08-fdb1830d69a4",
           "5381338a-04c2-4560-8411-5421af669887",
           "faff2b8c-6ea9-4950-8ad3-13ed91f2f926",
           "e4371bc9-35b7-4ab9-a41b-e76219941d0e",
           "01706f54-9ef2-41bd-b4c5-b14a2ce8ec7d",
-          "ee649461-09b1-48c0-b8fc-f3cec8546ec8",
-          "02c2aaf4-f95e-432b-aa2d-687a5dd9e2ab"
+          "ee649461-09b1-48c0-b8fc-f3cec8546ec8"
         ],
         "daily": [
           "8ced18a9-a555-41f0-979d-ca2354a5feb5",
@@ -138154,7 +137916,7 @@
           "95a47633-59b6-485d-8cac-38f14079516c",
           "c2eca32c-211d-466b-bad1-ad75217f5109"
         ],
-        "best": "a7145020-eef5-47a6-8b06-beddadf52251"
+        "best": "437998fc-8da7-4c01-b4b5-2e1d10b783a6"
       },
       "CR": {
         "local": [
@@ -138167,14 +137929,13 @@
           "929dce6d-7b2c-4ad4-bf01-e5ceaacc7fa9"
         ],
         "regional": [
-          "0bd8b068-fff8-4519-9ad4-43281d0a83ea",
+          "b9c4528c-550e-43b8-aa15-f95926f4957e",
           "11a60754-5c6c-4bc1-ae08-fdb1830d69a4",
           "5381338a-04c2-4560-8411-5421af669887",
           "faff2b8c-6ea9-4950-8ad3-13ed91f2f926",
           "e4371bc9-35b7-4ab9-a41b-e76219941d0e",
           "01706f54-9ef2-41bd-b4c5-b14a2ce8ec7d",
-          "ee649461-09b1-48c0-b8fc-f3cec8546ec8",
-          "02c2aaf4-f95e-432b-aa2d-687a5dd9e2ab"
+          "ee649461-09b1-48c0-b8fc-f3cec8546ec8"
         ],
         "daily": [
           "f5b39a6a-4aad-480a-a461-c00085f28298",
@@ -138844,12 +138605,9 @@
         ],
         "regional": [
           "ba83e15d-21b5-4a22-a750-3fecfaa81e03",
-          "0bd8b068-fff8-4519-9ad4-43281d0a83ea",
           "11a60754-5c6c-4bc1-ae08-fdb1830d69a4",
-          "179c6d98-9a1f-4220-b284-6678b6b7dbe1",
-          "3eacc9d3-de94-4a8e-a3eb-beaf0e41048b",
-          "a4f819b9-4410-406c-a635-498fcfd76fe7",
-          "02c2aaf4-f95e-432b-aa2d-687a5dd9e2ab"
+          "f3962af2-0ad7-4338-93cd-949219d51c43",
+          "2411231c-5336-49ba-9257-f34a68c9c4ac"
         ],
         "daily": [
           "2cec5889-4836-40d5-a891-3bb1e8645c3c",
@@ -140644,7 +140402,6 @@
           "1fc7b1f1-b4d6-4bd2-a9fc-9c1ddf412b7c",
           "01706f54-9ef2-41bd-b4c5-b14a2ce8ec7d",
           "ee649461-09b1-48c0-b8fc-f3cec8546ec8",
-          "02c2aaf4-f95e-432b-aa2d-687a5dd9e2ab",
           "0e649551-3bf5-416a-bc0d-4afb4c3ddcb1"
         ],
         "daily": [
@@ -141725,14 +141482,13 @@
           "51ff964b-05b1-4f18-8491-72518cec942a"
         ],
         "regional": [
-          "0bd8b068-fff8-4519-9ad4-43281d0a83ea",
+          "b9c4528c-550e-43b8-aa15-f95926f4957e",
           "11a60754-5c6c-4bc1-ae08-fdb1830d69a4",
           "5381338a-04c2-4560-8411-5421af669887",
           "faff2b8c-6ea9-4950-8ad3-13ed91f2f926",
           "e4371bc9-35b7-4ab9-a41b-e76219941d0e",
           "01706f54-9ef2-41bd-b4c5-b14a2ce8ec7d",
-          "ee649461-09b1-48c0-b8fc-f3cec8546ec8",
-          "02c2aaf4-f95e-432b-aa2d-687a5dd9e2ab"
+          "ee649461-09b1-48c0-b8fc-f3cec8546ec8"
         ],
         "daily": [
           "5153b00c-6fdb-4d32-98e3-ce93407e5973"
