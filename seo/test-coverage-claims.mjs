@@ -341,11 +341,14 @@ test('WORLD is a catalogue in which every authored claim holds — or a mutation
 // says anything about Zambia in the Africa packs (the cards with Zambia left the
 // live catalogue). Same detector, a country the page still promises in EVERY
 // Africa pack: Eswatini (claim sz-bw-all-africa).
-test('mutation: Eswatini removed from «Africa 3 GB» turns South Africa red', () => {
+// 2026-12-24: the Africa (23 areas) family leaves Eswatini out, so the page now
+// promises Eswatini in ONE card (1 GB / 30 days) and Botswana in EVERY Africa
+// pack (claim bw-all-africa). Same detector on the country still promised in all.
+test('mutation: Botswana removed from «Africa 3 GB» turns South Africa red', () => {
   const c = clone(WORLD.packages);
   assert.deepEqual(liveRun('south-africa', c), [], 'baseline must be green');
   const af3 = byName(c, /^Africa 3 GB$/).find((p) => p.validity_days === 30);
-  af3.coverage_country_codes = af3.coverage_country_codes.filter((x) => x !== 'SZ');
+  af3.coverage_country_codes = af3.coverage_country_codes.filter((x) => x !== 'BW');
   af3.region = af3.coverage_country_codes.join(', ');
   const problems = liveRun('south-africa', c);
   assert.ok(problems.length > 0 && problems.every((p) => p.slug === 'south-africa'));
