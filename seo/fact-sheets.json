@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-18T09:01:28.287Z",
+  "fetched_at": "2026-12-24T15:01:49.470Z",
   "source": "assets/catalog.json",
   "countries": 200,
   "sheets": {
@@ -570,7 +570,7 @@
       "daily_count": 4,
       "total_count": 19,
       "min_price_rub": 950,
-      "max_price_rub": 12600,
+      "max_price_rub": 11450,
       "validity_days_min": 0,
       "validity_days_max": 30,
       "volumes_gb": [
@@ -659,7 +659,7 @@
         10050,
         10150,
         10450,
-        12600,
+        11450,
         14000,
         15050,
         15800,
@@ -735,7 +735,7 @@
       "daily_count": 4,
       "total_count": 19,
       "min_price_rub": 950,
-      "max_price_rub": 12600,
+      "max_price_rub": 11450,
       "validity_days_min": 0,
       "validity_days_max": 30,
       "volumes_gb": [
@@ -824,7 +824,7 @@
         10050,
         10150,
         10450,
-        12600,
+        11450,
         14000,
         15050,
         15800,
@@ -2909,7 +2909,7 @@
       "daily_count": 4,
       "total_count": 19,
       "min_price_rub": 950,
-      "max_price_rub": 12600,
+      "max_price_rub": 11450,
       "validity_days_min": 0,
       "validity_days_max": 30,
       "volumes_gb": [
@@ -2996,8 +2996,8 @@
         10000,
         10050,
         10700,
+        11450,
         11600,
-        12600,
         14000,
         15050,
         15800,
@@ -3649,11 +3649,11 @@
       "name_ru": "Буркина-Фасо",
       "strategy": "LOCAL",
       "local_count": 7,
-      "regional_count": 0,
-      "daily_count": 4,
-      "total_count": 11,
-      "min_price_rub": 1000,
-      "max_price_rub": 14650,
+      "regional_count": 7,
+      "daily_count": 6,
+      "total_count": 20,
+      "min_price_rub": 800,
+      "max_price_rub": 12500,
       "validity_days_min": 0,
       "validity_days_max": 30,
       "volumes_gb": [
@@ -3666,7 +3666,7 @@
         20
       ],
       "has_unlimited": false,
-      "regional_reach_max": 0,
+      "regional_reach_max": 23,
       "offers": [
         {
           "data_gb": 0,
@@ -3676,72 +3676,89 @@
         },
         {
           "data_gb": 1,
-          "price_rub": 1000,
+          "price_rub": 800,
           "validity_days": 7,
-          "kind": "local"
+          "kind": "regional"
         },
         {
           "data_gb": 2,
-          "price_rub": 1550,
+          "price_rub": 1200,
           "validity_days": 15,
-          "kind": "local"
+          "kind": "regional"
         },
         {
           "data_gb": 3,
-          "price_rub": 2250,
+          "price_rub": 1850,
           "validity_days": 15,
-          "kind": "local"
+          "kind": "regional"
         },
         {
           "data_gb": 5,
-          "price_rub": 3550,
+          "price_rub": 2700,
           "validity_days": 30,
-          "kind": "local"
+          "kind": "regional"
         },
         {
           "data_gb": 10,
-          "price_rub": 7050,
+          "price_rub": 4900,
           "validity_days": 30,
-          "kind": "local"
+          "kind": "regional"
         },
         {
           "data_gb": 20,
-          "price_rub": 12500,
+          "price_rub": 7600,
           "validity_days": 30,
-          "kind": "local"
+          "kind": "regional"
         }
       ],
       "all_purchasable_prices": [
+        800,
         1000,
+        1200,
         1550,
         1850,
-        2200,
+        1950,
         2250,
         2550,
+        2700,
+        2750,
         2950,
-        3100,
+        3250,
         3550,
         3650,
-        4350,
+        3800,
+        4600,
+        4900,
         5050,
-        6000,
-        6900,
+        5150,
+        5250,
+        5950,
         7050,
+        7250,
+        7350,
         7550,
-        9000,
-        9650,
+        7600,
+        7900,
+        9500,
+        10000,
+        10250,
+        11050,
         12500,
-        13350,
+        13300,
         13900,
-        14650,
-        16600,
-        20000,
-        23350,
-        32700,
-        36850,
-        45150,
-        67750,
-        124800
+        14200,
+        14500,
+        14950,
+        17650,
+        18400,
+        21250,
+        24700,
+        27550,
+        34100,
+        39150,
+        50750,
+        51150,
+        94200
       ],
       "term_days": [
         3,
@@ -3755,6 +3772,8 @@
         0.49,
         1,
         2,
+        3,
+        5,
         10
       ],
       "validity_days_all": [
@@ -3764,23 +3783,81 @@
         30
       ],
       "speeds": [
-        "4G"
+        "4G",
+        "4G/5G"
       ],
       "networks": [
-        "Orange"
+        "Access",
+        "Airtel",
+        "AirtelTigo",
+        "Etisalat",
+        "Free",
+        "Glo",
+        "IAM",
+        "INWI",
+        "OOREDOO TN",
+        "Only",
+        "Orange",
+        "Orange Morocco",
+        "Telkom",
+        "Telma",
+        "Tunicell",
+        "Vodacom",
+        "Vodafone",
+        "beMobile",
+        "tiGO"
       ],
       "networks_by_block": {
         "local": [
           "Orange"
         ],
-        "regional": [],
+        "regional": [
+          "Access",
+          "Airtel",
+          "AirtelTigo",
+          "Etisalat",
+          "Free",
+          "Glo",
+          "IAM",
+          "INWI",
+          "OOREDOO TN",
+          "Only",
+          "Orange",
+          "Orange Morocco",
+          "Telkom",
+          "Telma",
+          "Tunicell",
+          "Vodacom",
+          "Vodafone",
+          "beMobile",
+          "tiGO"
+        ],
         "daily": [
-          "Orange"
+          "Access",
+          "Airtel",
+          "AirtelTigo",
+          "Etisalat",
+          "Free",
+          "Glo",
+          "IAM",
+          "INWI",
+          "OOREDOO TN",
+          "Only",
+          "Orange",
+          "Orange Morocco",
+          "Telkom",
+          "Telma",
+          "Tunicell",
+          "Vodacom",
+          "Vodafone",
+          "beMobile",
+          "tiGO"
         ]
       },
-      "networks_rows": 11,
-      "rows_total": 11,
+      "networks_rows": 20,
+      "rows_total": 20,
       "fup_policies": [
+        "1 Mbps",
         "384 Kbps",
         "512 Kbps"
       ],
@@ -3790,12 +3867,12 @@
       "activation_labels": [
         "с первого подключения к сети"
       ],
-      "topup_yes": 10,
+      "topup_yes": 19,
       "topup_no": 1,
       "daily_reset_confirmed": false,
       "daily_reset_partial": false,
       "daily_throttle_continues": false,
-      "min_volume_price_rub": 1000,
+      "min_volume_price_rub": 800,
       "min_daily_price_rub": 1850
     },
     "bulgaria": {
@@ -4458,11 +4535,11 @@
       "name_ru": "Сен-Бартелеми",
       "strategy": "LOCAL",
       "local_count": 6,
-      "regional_count": 3,
+      "regional_count": 5,
       "daily_count": 5,
-      "total_count": 14,
+      "total_count": 16,
       "min_price_rub": 150,
-      "max_price_rub": 2800,
+      "max_price_rub": 11450,
       "validity_days_min": 0,
       "validity_days_max": 30,
       "volumes_gb": [
@@ -4540,6 +4617,7 @@
         2100,
         2150,
         2350,
+        2550,
         2600,
         2650,
         2700,
@@ -4555,6 +4633,7 @@
         7300,
         8800,
         9550,
+        11450,
         17550
       ],
       "term_days": [
@@ -4594,7 +4673,7 @@
         ]
       },
       "networks_rows": 11,
-      "rows_total": 14,
+      "rows_total": 16,
       "fup_policies": [
         "1 Mbps",
         "512 Kbps"
@@ -4607,7 +4686,7 @@
         "с первого использования интернета",
         "с первого подключения к сети"
       ],
-      "topup_yes": 14,
+      "topup_yes": 16,
       "topup_no": 0,
       "daily_reset_confirmed": false,
       "daily_reset_partial": false,
@@ -4620,9 +4699,9 @@
       "name_ru": "Бермуды",
       "strategy": "LOCAL",
       "local_count": 6,
-      "regional_count": 3,
+      "regional_count": 6,
       "daily_count": 3,
-      "total_count": 12,
+      "total_count": 15,
       "min_price_rub": 1050,
       "max_price_rub": 15550,
       "validity_days_min": 0,
@@ -4677,9 +4756,9 @@
         },
         {
           "data_gb": 20,
-          "price_rub": 15550,
+          "price_rub": 11450,
           "validity_days": 30,
-          "kind": "local"
+          "kind": "regional"
         }
       ],
       "all_purchasable_prices": [
@@ -4687,6 +4766,7 @@
         1450,
         1750,
         2050,
+        2550,
         2650,
         2750,
         2850,
@@ -4694,6 +4774,7 @@
         4050,
         4100,
         4700,
+        4750,
         5000,
         5600,
         5650,
@@ -4702,6 +4783,7 @@
         7900,
         7950,
         11100,
+        11450,
         11650,
         12950,
         15350,
@@ -4745,7 +4827,7 @@
         ]
       },
       "networks_rows": 9,
-      "rows_total": 12,
+      "rows_total": 15,
       "fup_policies": [
         "512 Kbps"
       ],
@@ -4757,7 +4839,7 @@
         "с первого использования интернета",
         "с первого подключения к сети"
       ],
-      "topup_yes": 11,
+      "topup_yes": 14,
       "topup_no": 1,
       "daily_reset_confirmed": false,
       "daily_reset_partial": false,
@@ -5220,8 +5302,8 @@
         10000,
         10750,
         10850,
+        11450,
         12500,
-        12600,
         12750,
         13650,
         14000,
@@ -5850,10 +5932,10 @@
       "name_ru": "Ботсвана",
       "strategy": "LOCAL",
       "local_count": 7,
-      "regional_count": 3,
-      "daily_count": 5,
-      "total_count": 15,
-      "min_price_rub": 1050,
+      "regional_count": 8,
+      "daily_count": 6,
+      "total_count": 21,
+      "min_price_rub": 800,
       "max_price_rub": 13950,
       "validity_days_min": 0,
       "validity_days_max": 30,
@@ -5877,81 +5959,89 @@
         },
         {
           "data_gb": 1,
-          "price_rub": 1050,
+          "price_rub": 800,
           "validity_days": 7,
-          "kind": "local"
+          "kind": "regional"
         },
         {
           "data_gb": 2,
-          "price_rub": 1750,
+          "price_rub": 1200,
           "validity_days": 15,
-          "kind": "local"
+          "kind": "regional"
         },
         {
           "data_gb": 3,
-          "price_rub": 2350,
-          "validity_days": 30,
+          "price_rub": 1850,
+          "validity_days": 15,
           "kind": "regional"
         },
         {
           "data_gb": 5,
-          "price_rub": 3750,
+          "price_rub": 2700,
           "validity_days": 30,
-          "kind": "local"
+          "kind": "regional"
         },
         {
           "data_gb": 10,
-          "price_rub": 5050,
+          "price_rub": 4900,
           "validity_days": 30,
           "kind": "regional"
         },
         {
           "data_gb": 20,
-          "price_rub": 13950,
+          "price_rub": 7600,
           "validity_days": 30,
-          "kind": "local"
+          "kind": "regional"
         }
       ],
       "all_purchasable_prices": [
+        800,
         1050,
         1100,
+        1200,
         1450,
         1750,
+        1850,
+        1950,
         2300,
-        2350,
-        2450,
         2550,
         2700,
+        2750,
         2900,
-        3500,
+        3250,
         3750,
+        3800,
         3950,
-        4850,
-        5050,
+        4600,
+        4900,
+        5150,
+        5250,
         5950,
-        6700,
+        7250,
+        7350,
         7450,
-        7650,
-        7700,
-        10050,
-        10800,
+        7600,
+        7900,
+        9500,
+        10000,
+        10250,
         10950,
-        12200,
-        13650,
+        11050,
+        13300,
         13950,
-        14900,
-        17050,
-        18500,
-        21800,
-        22300,
-        23550,
-        30550,
-        35350,
-        41100,
-        42200,
-        63300,
-        65100,
-        116600
+        14200,
+        14500,
+        14950,
+        17650,
+        18400,
+        21250,
+        24700,
+        27550,
+        34100,
+        39150,
+        50750,
+        51150,
+        94200
       ],
       "term_days": [
         3,
@@ -5966,6 +6056,7 @@
         1,
         2,
         3,
+        5,
         10
       ],
       "validity_days_all": [
@@ -5975,25 +6066,80 @@
         30
       ],
       "speeds": [
-        "4G"
+        "4G",
+        "4G/5G"
       ],
       "networks": [
+        "Access",
+        "Airtel",
+        "AirtelTigo",
+        "Etisalat",
+        "Free",
+        "Glo",
+        "IAM",
+        "INWI",
+        "OOREDOO TN",
+        "Only",
         "Orange",
-        "beMobile"
+        "Orange Morocco",
+        "Telkom",
+        "Telma",
+        "Tunicell",
+        "Vodacom",
+        "Vodafone",
+        "beMobile",
+        "tiGO"
       ],
       "networks_by_block": {
         "local": [
           "Orange",
           "beMobile"
         ],
-        "regional": [],
-        "daily": [
+        "regional": [
+          "Access",
+          "Airtel",
+          "AirtelTigo",
+          "Etisalat",
+          "Free",
+          "Glo",
+          "IAM",
+          "INWI",
+          "OOREDOO TN",
+          "Only",
           "Orange",
-          "beMobile"
+          "Orange Morocco",
+          "Telkom",
+          "Telma",
+          "Tunicell",
+          "Vodacom",
+          "Vodafone",
+          "beMobile",
+          "tiGO"
+        ],
+        "daily": [
+          "Access",
+          "Airtel",
+          "AirtelTigo",
+          "Etisalat",
+          "Free",
+          "Glo",
+          "IAM",
+          "INWI",
+          "OOREDOO TN",
+          "Only",
+          "Orange",
+          "Orange Morocco",
+          "Telkom",
+          "Telma",
+          "Tunicell",
+          "Vodacom",
+          "Vodafone",
+          "beMobile",
+          "tiGO"
         ]
       },
-      "networks_rows": 12,
-      "rows_total": 15,
+      "networks_rows": 20,
+      "rows_total": 21,
       "fup_policies": [
         "1 Mbps",
         "384 Kbps",
@@ -6007,12 +6153,12 @@
         "с первого использования интернета",
         "с первого подключения к сети"
       ],
-      "topup_yes": 14,
+      "topup_yes": 20,
       "topup_no": 1,
       "daily_reset_confirmed": false,
       "daily_reset_partial": false,
       "daily_throttle_continues": false,
-      "min_volume_price_rub": 1050,
+      "min_volume_price_rub": 800,
       "min_daily_price_rub": 1450
     },
     "canada": {
@@ -6040,7 +6186,7 @@
         75
       ],
       "has_unlimited": false,
-      "regional_reach_max": 172,
+      "regional_reach_max": 6,
       "offers": [
         {
           "data_gb": 0,
@@ -6134,10 +6280,10 @@
         3900,
         4050,
         4150,
+        4200,
         4750,
         4800,
         5050,
-        5600,
         5700,
         5950,
         6100,
@@ -6244,11 +6390,11 @@
       "name_ru": "ДР Конго",
       "strategy": "LOCAL",
       "local_count": 7,
-      "regional_count": 7,
+      "regional_count": 8,
       "daily_count": 6,
-      "total_count": 20,
+      "total_count": 21,
       "min_price_rub": 800,
-      "max_price_rub": 13050,
+      "max_price_rub": 11050,
       "validity_days_min": 0,
       "validity_days_max": 30,
       "volumes_gb": [
@@ -6261,7 +6407,7 @@
         20
       ],
       "has_unlimited": false,
-      "regional_reach_max": 21,
+      "regional_reach_max": 23,
       "offers": [
         {
           "data_gb": 0,
@@ -6277,9 +6423,9 @@
         },
         {
           "data_gb": 2,
-          "price_rub": 1350,
+          "price_rub": 1200,
           "validity_days": 15,
-          "kind": "local"
+          "kind": "regional"
         },
         {
           "data_gb": 3,
@@ -6289,7 +6435,7 @@
         },
         {
           "data_gb": 5,
-          "price_rub": 2850,
+          "price_rub": 2700,
           "validity_days": 30,
           "kind": "regional"
         },
@@ -6301,62 +6447,58 @@
         },
         {
           "data_gb": 20,
-          "price_rub": 9200,
+          "price_rub": 7600,
           "validity_days": 30,
-          "kind": "local"
+          "kind": "regional"
         }
       ],
       "all_purchasable_prices": [
         800,
-        850,
         1150,
+        1200,
         1350,
         1800,
         1850,
-        1900,
         1950,
-        2050,
-        2300,
         2550,
+        2700,
+        2750,
         2850,
         2900,
         2950,
         3100,
-        3250,
+        3800,
         4100,
         4200,
-        4500,
+        4600,
         4650,
         4900,
-        5200,
-        5450,
+        5250,
         5750,
-        6200,
-        7050,
+        5950,
+        7350,
+        7600,
         7900,
         8550,
-        8650,
         9200,
-        9300,
-        10700,
-        11250,
+        9500,
+        10250,
+        11050,
         11850,
-        12150,
-        13050,
-        15700,
-        16750,
-        17150,
-        20850,
-        21700,
+        13300,
+        14200,
+        14500,
+        17650,
+        18400,
+        21250,
         21800,
-        25100,
-        29150,
-        32550,
-        40300,
-        46250,
-        59950,
-        60400,
-        111300
+        24700,
+        27550,
+        34100,
+        39150,
+        50750,
+        51150,
+        94200
       ],
       "term_days": [
         3,
@@ -6385,37 +6527,75 @@
         "5G"
       ],
       "networks": [
+        "Access",
         "Airtel",
-        "Djezzy",
-        "Econet",
-        "Emtel",
+        "AirtelTigo",
+        "Etisalat",
+        "Free",
+        "Glo",
+        "IAM",
+        "INWI",
+        "OOREDOO TN",
+        "Only",
+        "Orange",
         "Orange Morocco",
-        "SFR",
+        "Telkom",
+        "Telma",
         "Tunicell",
+        "Vodacom",
         "Vodafone",
-        "my.t"
+        "beMobile",
+        "tiGO"
       ],
       "networks_by_block": {
         "local": [
           "Airtel"
         ],
         "regional": [
+          "Access",
           "Airtel",
-          "Djezzy",
-          "Econet",
-          "Emtel",
+          "AirtelTigo",
+          "Etisalat",
+          "Free",
+          "Glo",
+          "IAM",
+          "INWI",
+          "OOREDOO TN",
+          "Only",
+          "Orange",
           "Orange Morocco",
-          "SFR",
+          "Telkom",
+          "Telma",
           "Tunicell",
+          "Vodacom",
           "Vodafone",
-          "my.t"
+          "beMobile",
+          "tiGO"
         ],
         "daily": [
-          "Airtel"
+          "Access",
+          "Airtel",
+          "AirtelTigo",
+          "Etisalat",
+          "Free",
+          "Glo",
+          "IAM",
+          "INWI",
+          "OOREDOO TN",
+          "Only",
+          "Orange",
+          "Orange Morocco",
+          "Telkom",
+          "Telma",
+          "Tunicell",
+          "Vodacom",
+          "Vodafone",
+          "beMobile",
+          "tiGO"
         ]
       },
-      "networks_rows": 18,
-      "rows_total": 20,
+      "networks_rows": 19,
+      "rows_total": 21,
       "fup_policies": [
         "1 Mbps",
         "384 Kbps",
@@ -6429,7 +6609,7 @@
         "с первого использования интернета",
         "с первого подключения к сети"
       ],
-      "topup_yes": 17,
+      "topup_yes": 18,
       "topup_no": 3,
       "daily_reset_confirmed": false,
       "daily_reset_partial": false,
@@ -6531,11 +6711,11 @@
       "name_ru": "Конго",
       "strategy": "LOCAL",
       "local_count": 6,
-      "regional_count": 3,
-      "daily_count": 4,
-      "total_count": 13,
-      "min_price_rub": 950,
-      "max_price_rub": 12200,
+      "regional_count": 8,
+      "daily_count": 6,
+      "total_count": 20,
+      "min_price_rub": 800,
+      "max_price_rub": 11800,
       "validity_days_min": 0,
       "validity_days_max": 30,
       "volumes_gb": [
@@ -6558,74 +6738,90 @@
         },
         {
           "data_gb": 1,
-          "price_rub": 950,
+          "price_rub": 800,
           "validity_days": 7,
-          "kind": "local"
+          "kind": "regional"
         },
         {
           "data_gb": 2,
-          "price_rub": 1700,
+          "price_rub": 1200,
           "validity_days": 15,
-          "kind": "local"
+          "kind": "regional"
         },
         {
           "data_gb": 3,
-          "price_rub": 2350,
-          "validity_days": 30,
+          "price_rub": 1850,
+          "validity_days": 15,
           "kind": "regional"
         },
         {
           "data_gb": 5,
-          "price_rub": 3400,
+          "price_rub": 2700,
           "validity_days": 30,
-          "kind": "local"
+          "kind": "regional"
         },
         {
           "data_gb": 10,
-          "price_rub": 5050,
+          "price_rub": 4900,
           "validity_days": 30,
           "kind": "regional"
         },
         {
           "data_gb": 20,
-          "price_rub": 11800,
+          "price_rub": 7600,
           "validity_days": 30,
-          "kind": "local"
+          "kind": "regional"
         }
       ],
       "all_purchasable_prices": [
+        800,
         950,
         1100,
+        1200,
         1600,
         1700,
-        2350,
+        1850,
+        1950,
         2450,
         2550,
-        2650,
+        2700,
+        2750,
         3150,
+        3250,
         3400,
-        3750,
+        3800,
         4400,
-        5050,
+        4600,
+        4900,
+        5150,
         5250,
+        5950,
         6450,
         6550,
-        7050,
         7250,
-        9850,
-        10850,
+        7350,
+        7600,
+        7900,
+        9500,
+        10000,
+        10250,
+        11050,
         11800,
         12050,
-        12200,
-        13600,
-        19450,
-        19950,
-        20400,
-        27250,
-        37600,
-        37650,
-        56450,
-        104050
+        13300,
+        14200,
+        14500,
+        14950,
+        17650,
+        18400,
+        21250,
+        24700,
+        27550,
+        34100,
+        39150,
+        50750,
+        51150,
+        94200
       ],
       "term_days": [
         3,
@@ -6639,6 +6835,8 @@
         0.49,
         1,
         2,
+        3,
+        5,
         10
       ],
       "validity_days_all": [
@@ -6648,23 +6846,81 @@
         30
       ],
       "speeds": [
-        "4G"
+        "4G",
+        "4G/5G"
       ],
       "networks": [
-        "Airtel"
+        "Access",
+        "Airtel",
+        "AirtelTigo",
+        "Etisalat",
+        "Free",
+        "Glo",
+        "IAM",
+        "INWI",
+        "OOREDOO TN",
+        "Only",
+        "Orange",
+        "Orange Morocco",
+        "Telkom",
+        "Telma",
+        "Tunicell",
+        "Vodacom",
+        "Vodafone",
+        "beMobile",
+        "tiGO"
       ],
       "networks_by_block": {
         "local": [
           "Airtel"
         ],
-        "regional": [],
+        "regional": [
+          "Access",
+          "Airtel",
+          "AirtelTigo",
+          "Etisalat",
+          "Free",
+          "Glo",
+          "IAM",
+          "INWI",
+          "OOREDOO TN",
+          "Only",
+          "Orange",
+          "Orange Morocco",
+          "Telkom",
+          "Telma",
+          "Tunicell",
+          "Vodacom",
+          "Vodafone",
+          "beMobile",
+          "tiGO"
+        ],
         "daily": [
-          "Airtel"
+          "Access",
+          "Airtel",
+          "AirtelTigo",
+          "Etisalat",
+          "Free",
+          "Glo",
+          "IAM",
+          "INWI",
+          "OOREDOO TN",
+          "Only",
+          "Orange",
+          "Orange Morocco",
+          "Telkom",
+          "Telma",
+          "Tunicell",
+          "Vodacom",
+          "Vodafone",
+          "beMobile",
+          "tiGO"
         ]
       },
-      "networks_rows": 10,
-      "rows_total": 13,
+      "networks_rows": 19,
+      "rows_total": 20,
       "fup_policies": [
+        "1 Mbps",
         "384 Kbps",
         "512 Kbps"
       ],
@@ -6676,12 +6932,12 @@
         "с первого использования интернета",
         "с первого подключения к сети"
       ],
-      "topup_yes": 12,
+      "topup_yes": 19,
       "topup_no": 1,
       "daily_reset_confirmed": false,
       "daily_reset_partial": false,
       "daily_throttle_continues": false,
-      "min_volume_price_rub": 950,
+      "min_volume_price_rub": 800,
       "min_daily_price_rub": 1600
     },
     "switzerland": {
@@ -6961,11 +7217,11 @@
       "name_ru": "Кот-д’Ивуар",
       "strategy": "LOCAL",
       "local_count": 6,
-      "regional_count": 3,
-      "daily_count": 2,
-      "total_count": 11,
-      "min_price_rub": 1000,
-      "max_price_rub": 9100,
+      "regional_count": 8,
+      "daily_count": 5,
+      "total_count": 19,
+      "min_price_rub": 800,
+      "max_price_rub": 11050,
       "validity_days_min": 0,
       "validity_days_max": 30,
       "volumes_gb": [
@@ -6982,33 +7238,33 @@
       "offers": [
         {
           "data_gb": 0,
-          "price_rub": 2600,
+          "price_rub": 1950,
           "validity_days": 0,
-          "kind": "local"
+          "kind": "regional"
         },
         {
           "data_gb": 1,
-          "price_rub": 1000,
+          "price_rub": 800,
           "validity_days": 7,
-          "kind": "local"
+          "kind": "regional"
         },
         {
           "data_gb": 2,
-          "price_rub": 1850,
+          "price_rub": 1200,
           "validity_days": 15,
-          "kind": "local"
+          "kind": "regional"
         },
         {
           "data_gb": 3,
-          "price_rub": 2350,
-          "validity_days": 30,
+          "price_rub": 1850,
+          "validity_days": 15,
           "kind": "regional"
         },
         {
           "data_gb": 5,
-          "price_rub": 3950,
+          "price_rub": 2700,
           "validity_days": 30,
-          "kind": "local"
+          "kind": "regional"
         },
         {
           "data_gb": 10,
@@ -7018,33 +7274,52 @@
         },
         {
           "data_gb": 20,
-          "price_rub": 9100,
+          "price_rub": 7600,
           "validity_days": 30,
-          "kind": "local"
+          "kind": "regional"
         }
       ],
       "all_purchasable_prices": [
+        800,
         1000,
         1100,
+        1200,
         1850,
-        2350,
-        2600,
+        1950,
         2700,
-        3650,
+        2750,
+        3250,
+        3800,
         3950,
-        4550,
+        4600,
         4800,
-        5050,
-        5100,
-        7050,
-        7300,
+        4900,
+        5150,
+        5250,
+        5950,
+        7250,
+        7350,
+        7600,
+        7900,
         9100,
-        10200,
-        10550,
-        14050,
-        19400,
-        21100,
-        38850
+        9500,
+        10000,
+        10250,
+        11050,
+        13300,
+        14200,
+        14500,
+        14950,
+        17650,
+        18400,
+        21250,
+        24700,
+        27550,
+        34100,
+        39150,
+        50750,
+        51150,
+        94200
       ],
       "term_days": [
         3,
@@ -7056,7 +7331,10 @@
       ],
       "daily_gb": [
         1,
-        2
+        2,
+        3,
+        5,
+        10
       ],
       "validity_days_all": [
         0,
@@ -7065,24 +7343,82 @@
         30
       ],
       "speeds": [
-        "4G"
+        "4G",
+        "4G/5G"
       ],
       "networks": [
-        "Orange"
+        "Access",
+        "Airtel",
+        "AirtelTigo",
+        "Etisalat",
+        "Free",
+        "Glo",
+        "IAM",
+        "INWI",
+        "OOREDOO TN",
+        "Only",
+        "Orange",
+        "Orange Morocco",
+        "Telkom",
+        "Telma",
+        "Tunicell",
+        "Vodacom",
+        "Vodafone",
+        "beMobile",
+        "tiGO"
       ],
       "networks_by_block": {
         "local": [
           "Orange"
         ],
-        "regional": [],
+        "regional": [
+          "Access",
+          "Airtel",
+          "AirtelTigo",
+          "Etisalat",
+          "Free",
+          "Glo",
+          "IAM",
+          "INWI",
+          "OOREDOO TN",
+          "Only",
+          "Orange",
+          "Orange Morocco",
+          "Telkom",
+          "Telma",
+          "Tunicell",
+          "Vodacom",
+          "Vodafone",
+          "beMobile",
+          "tiGO"
+        ],
         "daily": [
-          "Orange"
+          "Access",
+          "Airtel",
+          "AirtelTigo",
+          "Etisalat",
+          "Free",
+          "Glo",
+          "IAM",
+          "INWI",
+          "OOREDOO TN",
+          "Only",
+          "Orange",
+          "Orange Morocco",
+          "Telkom",
+          "Telma",
+          "Tunicell",
+          "Vodacom",
+          "Vodafone",
+          "beMobile",
+          "tiGO"
         ]
       },
-      "networks_rows": 8,
-      "rows_total": 11,
+      "networks_rows": 18,
+      "rows_total": 19,
       "fup_policies": [
-        "512 Kbps"
+        "1 Mbps",
+        "384 Kbps"
       ],
       "activation_policies": [
         "first_data_usage",
@@ -7092,13 +7428,13 @@
         "с первого использования интернета",
         "с первого подключения к сети"
       ],
-      "topup_yes": 11,
+      "topup_yes": 19,
       "topup_no": 0,
       "daily_reset_confirmed": false,
       "daily_reset_partial": false,
       "daily_throttle_continues": false,
-      "min_volume_price_rub": 1000,
-      "min_daily_price_rub": 2600
+      "min_volume_price_rub": 800,
+      "min_daily_price_rub": 1950
     },
     "chile": {
       "iso": "CL",
@@ -7677,12 +8013,12 @@
       "iso": "CO",
       "name_ru": "Колумбия",
       "strategy": "LOCAL",
-      "local_count": 6,
-      "regional_count": 7,
+      "local_count": 7,
+      "regional_count": 8,
       "daily_count": 4,
-      "total_count": 17,
+      "total_count": 19,
       "min_price_rub": 400,
-      "max_price_rub": 5600,
+      "max_price_rub": 21700,
       "validity_days_min": 0,
       "validity_days_max": 30,
       "volumes_gb": [
@@ -7692,7 +8028,8 @@
         3,
         5,
         10,
-        20
+        20,
+        50
       ],
       "has_unlimited": false,
       "regional_reach_max": 172,
@@ -7729,15 +8066,21 @@
         },
         {
           "data_gb": 10,
-          "price_rub": 3800,
+          "price_rub": 3100,
           "validity_days": 30,
-          "kind": "regional"
+          "kind": "local"
         },
         {
           "data_gb": 20,
           "price_rub": 4450,
           "validity_days": 30,
           "kind": "local"
+        },
+        {
+          "data_gb": 50,
+          "price_rub": 21700,
+          "validity_days": 30,
+          "kind": "regional"
         }
       ],
       "all_purchasable_prices": [
@@ -7759,6 +8102,7 @@
         2700,
         2850,
         3050,
+        3100,
         3250,
         3400,
         3800,
@@ -7770,7 +8114,8 @@
         6250,
         8900,
         10900,
-        16350
+        16350,
+        21700
       ],
       "term_days": [
         3,
@@ -7811,7 +8156,7 @@
         ]
       },
       "networks_rows": 10,
-      "rows_total": 17,
+      "rows_total": 19,
       "fup_policies": [
         "512 Kbps"
       ],
@@ -7823,7 +8168,7 @@
         "с первого использования интернета",
         "с первого подключения к сети"
       ],
-      "topup_yes": 16,
+      "topup_yes": 18,
       "topup_no": 1,
       "daily_reset_confirmed": false,
       "daily_reset_partial": false,
@@ -7835,12 +8180,12 @@
       "iso": "CR",
       "name_ru": "Коста-Рика",
       "strategy": "LOCAL",
-      "local_count": 3,
-      "regional_count": 7,
+      "local_count": 7,
+      "regional_count": 8,
       "daily_count": 4,
-      "total_count": 14,
+      "total_count": 19,
       "min_price_rub": 450,
-      "max_price_rub": 5600,
+      "max_price_rub": 21700,
       "validity_days_min": 0,
       "validity_days_max": 30,
       "volumes_gb": [
@@ -7850,7 +8195,8 @@
         3,
         5,
         10,
-        20
+        20,
+        50
       ],
       "has_unlimited": false,
       "regional_reach_max": 172,
@@ -7881,19 +8227,25 @@
         },
         {
           "data_gb": 5,
-          "price_rub": 2700,
+          "price_rub": 2350,
           "validity_days": 30,
-          "kind": "regional"
+          "kind": "local"
         },
         {
           "data_gb": 10,
-          "price_rub": 3800,
+          "price_rub": 3700,
           "validity_days": 30,
-          "kind": "regional"
+          "kind": "local"
         },
         {
           "data_gb": 20,
           "price_rub": 5600,
+          "validity_days": 30,
+          "kind": "regional"
+        },
+        {
+          "data_gb": 50,
+          "price_rub": 21700,
           "validity_days": 30,
           "kind": "regional"
         }
@@ -7902,32 +8254,38 @@
         450,
         700,
         800,
+        900,
         1000,
         1050,
         1250,
         1400,
         1450,
+        1700,
         1900,
         1950,
         2000,
+        2350,
         2400,
         2700,
         2800,
         2900,
         3400,
         3450,
+        3700,
         3800,
         4400,
         4750,
         5150,
         5600,
         6550,
+        6700,
         7000,
         9450,
         9800,
         13550,
         18000,
         20300,
+        21700,
         37350
       ],
       "term_days": [
@@ -7966,7 +8324,7 @@
         ]
       },
       "networks_rows": 7,
-      "rows_total": 14,
+      "rows_total": 19,
       "fup_policies": [
         "1 Mbps",
         "512 Kbps"
@@ -7979,7 +8337,7 @@
         "с первого использования интернета",
         "с первого подключения к сети"
       ],
-      "topup_yes": 13,
+      "topup_yes": 18,
       "topup_no": 1,
       "daily_reset_confirmed": false,
       "daily_reset_partial": false,
@@ -8149,7 +8507,7 @@
       "daily_count": 4,
       "total_count": 19,
       "min_price_rub": 950,
-      "max_price_rub": 12600,
+      "max_price_rub": 11450,
       "validity_days_min": 0,
       "validity_days_max": 30,
       "volumes_gb": [
@@ -8235,8 +8593,8 @@
         8600,
         10000,
         10050,
+        11450,
         12100,
-        12600,
         14000,
         15050,
         15800,
@@ -9410,7 +9768,7 @@
       "daily_count": 3,
       "total_count": 18,
       "min_price_rub": 950,
-      "max_price_rub": 12600,
+      "max_price_rub": 11450,
       "validity_days_min": 0,
       "validity_days_max": 30,
       "volumes_gb": [
@@ -9497,7 +9855,7 @@
         10050,
         10150,
         10450,
-        12600,
+        11450,
         15050,
         15800,
         27700
@@ -11969,7 +12327,7 @@
       "daily_count": 6,
       "total_count": 20,
       "min_price_rub": 800,
-      "max_price_rub": 11350,
+      "max_price_rub": 11050,
       "validity_days_min": 0,
       "validity_days_max": 30,
       "volumes_gb": [
@@ -11998,19 +12356,19 @@
         },
         {
           "data_gb": 2,
-          "price_rub": 1300,
+          "price_rub": 1200,
           "validity_days": 15,
-          "kind": "local"
+          "kind": "regional"
         },
         {
           "data_gb": 3,
-          "price_rub": 1900,
+          "price_rub": 1850,
           "validity_days": 15,
-          "kind": "local"
+          "kind": "regional"
         },
         {
           "data_gb": 5,
-          "price_rub": 2850,
+          "price_rub": 2700,
           "validity_days": 30,
           "kind": "regional"
         },
@@ -12022,57 +12380,58 @@
         },
         {
           "data_gb": 20,
-          "price_rub": 10450,
+          "price_rub": 7600,
           "validity_days": 30,
-          "kind": "local"
+          "kind": "regional"
         }
       ],
       "all_purchasable_prices": [
         800,
-        850,
+        1200,
         1300,
         1450,
         1500,
+        1850,
         1900,
-        2050,
+        1950,
         2400,
-        2850,
-        2900,
+        2700,
+        2750,
         2950,
-        3650,
+        3250,
+        3800,
         4050,
         4200,
-        5200,
-        5550,
+        4600,
+        5150,
+        5250,
         5600,
-        5800,
+        5950,
         6100,
-        7200,
-        8100,
-        8400,
-        8850,
+        7250,
+        7350,
+        7600,
+        7900,
+        9500,
+        10000,
+        10250,
         10450,
-        10700,
-        11150,
+        11050,
         11200,
-        11350,
-        11500,
-        12400,
-        15450,
-        16050,
-        16750,
-        17150,
-        18050,
-        22200,
-        25300,
-        25700,
-        30850,
-        33300,
-        34950,
-        47300,
-        52400,
-        61300,
-        96550
+        13300,
+        14200,
+        14500,
+        14950,
+        17650,
+        18400,
+        21250,
+        24700,
+        27550,
+        34100,
+        39150,
+        50750,
+        51150,
+        94200
       ],
       "term_days": [
         3,
@@ -12101,44 +12460,74 @@
         "4G/5G"
       ],
       "networks": [
+        "Access",
         "Airtel",
-        "Djezzy",
-        "Econet",
-        "Emtel",
+        "AirtelTigo",
+        "Etisalat",
+        "Free",
+        "Glo",
+        "IAM",
+        "INWI",
+        "OOREDOO TN",
+        "Only",
+        "Orange",
         "Orange Morocco",
-        "SFR",
+        "Telkom",
+        "Telma",
         "Tunicell",
+        "Vodacom",
         "Vodafone",
-        "my.t"
+        "beMobile",
+        "tiGO"
       ],
       "networks_by_block": {
         "local": [
           "Airtel"
         ],
         "regional": [
+          "Access",
           "Airtel",
-          "Djezzy",
-          "Econet",
-          "Emtel",
+          "AirtelTigo",
+          "Etisalat",
+          "Free",
+          "Glo",
+          "IAM",
+          "INWI",
+          "OOREDOO TN",
+          "Only",
+          "Orange",
           "Orange Morocco",
-          "SFR",
+          "Telkom",
+          "Telma",
           "Tunicell",
+          "Vodacom",
           "Vodafone",
-          "my.t"
+          "beMobile",
+          "tiGO"
         ],
         "daily": [
+          "Access",
           "Airtel",
-          "Djezzy",
-          "Econet",
-          "Emtel",
+          "AirtelTigo",
+          "Etisalat",
+          "Free",
+          "Glo",
+          "IAM",
+          "INWI",
+          "OOREDOO TN",
+          "Only",
+          "Orange",
           "Orange Morocco",
-          "SFR",
+          "Telkom",
+          "Telma",
           "Tunicell",
+          "Vodacom",
           "Vodafone",
-          "my.t"
+          "beMobile",
+          "tiGO"
         ]
       },
-      "networks_rows": 16,
+      "networks_rows": 17,
       "rows_total": 20,
       "fup_policies": [
         "1 Mbps",
@@ -12153,8 +12542,8 @@
         "с первого использования интернета",
         "с первого подключения к сети"
       ],
-      "topup_yes": 17,
-      "topup_no": 3,
+      "topup_yes": 18,
+      "topup_no": 2,
       "daily_reset_confirmed": false,
       "daily_reset_partial": false,
       "daily_throttle_continues": false,
@@ -12448,7 +12837,7 @@
       "daily_count": 3,
       "total_count": 18,
       "min_price_rub": 950,
-      "max_price_rub": 12600,
+      "max_price_rub": 11450,
       "validity_days_min": 0,
       "validity_days_max": 30,
       "volumes_gb": [
@@ -12533,7 +12922,7 @@
         10050,
         10150,
         10500,
-        12600,
+        11450,
         15050,
         15800,
         27700
@@ -12774,11 +13163,11 @@
       "name_ru": "Французская Гвиана",
       "strategy": "LOCAL",
       "local_count": 6,
-      "regional_count": 3,
+      "regional_count": 7,
       "daily_count": 6,
-      "total_count": 15,
+      "total_count": 19,
       "min_price_rub": 150,
-      "max_price_rub": 2800,
+      "max_price_rub": 21700,
       "validity_days_min": 0,
       "validity_days_max": 30,
       "volumes_gb": [
@@ -12788,7 +13177,8 @@
         3,
         5,
         10,
-        20
+        20,
+        50
       ],
       "has_unlimited": false,
       "regional_reach_max": 172,
@@ -12834,6 +13224,12 @@
           "price_rub": 1650,
           "validity_days": 30,
           "kind": "local"
+        },
+        {
+          "data_gb": 50,
+          "price_rub": 21700,
+          "validity_days": 30,
+          "kind": "regional"
         }
       ],
       "all_purchasable_prices": [
@@ -12844,16 +13240,19 @@
         550,
         650,
         800,
+        900,
         950,
         1050,
         1100,
         1200,
         1300,
         1450,
+        1500,
         1550,
         1650,
         1800,
         1850,
+        2050,
         2150,
         2350,
         2600,
@@ -12869,7 +13268,9 @@
         7300,
         8800,
         9550,
-        17550
+        9650,
+        17550,
+        21700
       ],
       "term_days": [
         3,
@@ -12894,48 +13295,22 @@
         30
       ],
       "speeds": [
-        "4G/5G",
         "5G"
       ],
       "networks": [
-        "C&W",
-        "Chippie",
-        "Claro",
-        "Digicel",
-        "FLOW",
-        "Liberty",
-        "Movistar",
-        "Orange",
-        "Personal",
-        "TIM",
-        "VIVA",
-        "free",
-        "movistar"
+        "Orange"
       ],
       "networks_by_block": {
         "local": [
           "Orange"
         ],
-        "regional": [
-          "C&W",
-          "Chippie",
-          "Claro",
-          "Digicel",
-          "FLOW",
-          "Liberty",
-          "Movistar",
-          "Personal",
-          "TIM",
-          "VIVA",
-          "free",
-          "movistar"
-        ],
+        "regional": [],
         "daily": [
           "Orange"
         ]
       },
-      "networks_rows": 13,
-      "rows_total": 15,
+      "networks_rows": 12,
+      "rows_total": 19,
       "fup_policies": [
         "1 Mbps",
         "500 Kbps",
@@ -12949,7 +13324,7 @@
         "с первого использования интернета",
         "с первого подключения к сети"
       ],
-      "topup_yes": 14,
+      "topup_yes": 18,
       "topup_no": 1,
       "daily_reset_confirmed": false,
       "daily_reset_partial": false,
@@ -13088,7 +13463,7 @@
       "daily_count": 5,
       "total_count": 20,
       "min_price_rub": 300,
-      "max_price_rub": 10700,
+      "max_price_rub": 7600,
       "validity_days_min": 0,
       "validity_days_max": 30,
       "volumes_gb": [
@@ -13151,15 +13526,16 @@
         550,
         750,
         800,
-        850,
         1000,
         1100,
+        1200,
         1450,
         1550,
-        1900,
+        1850,
+        1950,
         2000,
-        2050,
         2150,
+        2700,
         2750,
         2800,
         2850,
@@ -13169,7 +13545,6 @@
         4200,
         4450,
         4800,
-        5050,
         5250,
         5450,
         6250,
@@ -13178,7 +13553,6 @@
         8150,
         8600,
         10650,
-        10700,
         12900,
         14700,
         15000,
@@ -13212,36 +13586,56 @@
         "5G"
       ],
       "networks": [
+        "Access",
         "Airtel",
-        "Djezzy",
-        "Econet",
-        "Emtel",
+        "AirtelTigo",
+        "Etisalat",
+        "Free",
+        "Glo",
+        "IAM",
+        "INWI",
+        "OOREDOO TN",
+        "Only",
+        "Orange",
         "Orange Morocco",
-        "SFR",
+        "Telkom",
+        "Telma",
         "Tunicell",
+        "Vodacom",
         "Vodafone",
-        "my.t"
+        "beMobile",
+        "tiGO"
       ],
       "networks_by_block": {
         "local": [
           "Vodafone"
         ],
         "regional": [
+          "Access",
           "Airtel",
-          "Djezzy",
-          "Econet",
-          "Emtel",
+          "AirtelTigo",
+          "Etisalat",
+          "Free",
+          "Glo",
+          "IAM",
+          "INWI",
+          "OOREDOO TN",
+          "Only",
+          "Orange",
           "Orange Morocco",
-          "SFR",
+          "Telkom",
+          "Telma",
           "Tunicell",
+          "Vodacom",
           "Vodafone",
-          "my.t"
+          "beMobile",
+          "tiGO"
         ],
         "daily": [
           "Vodafone"
         ]
       },
-      "networks_rows": 16,
+      "networks_rows": 18,
       "rows_total": 20,
       "fup_policies": [
         "1 Mbps",
@@ -13255,8 +13649,8 @@
         "с первого использования интернета",
         "с первого подключения к сети"
       ],
-      "topup_yes": 17,
-      "topup_no": 3,
+      "topup_yes": 18,
+      "topup_no": 2,
       "daily_reset_confirmed": false,
       "daily_reset_partial": false,
       "daily_throttle_continues": false,
@@ -14961,9 +15355,9 @@
       "name_ru": "Гайана",
       "strategy": "LOCAL",
       "local_count": 7,
-      "regional_count": 3,
+      "regional_count": 6,
       "daily_count": 4,
-      "total_count": 14,
+      "total_count": 17,
       "min_price_rub": 1100,
       "max_price_rub": 13100,
       "validity_days_min": 0,
@@ -15018,9 +15412,9 @@
         },
         {
           "data_gb": 20,
-          "price_rub": 13100,
+          "price_rub": 11450,
           "validity_days": 30,
-          "kind": "local"
+          "kind": "regional"
         }
       ],
       "all_purchasable_prices": [
@@ -15029,12 +15423,14 @@
         1750,
         1800,
         2400,
+        2550,
         2650,
         2700,
         2800,
         2900,
         3500,
         4100,
+        4750,
         4800,
         4850,
         5600,
@@ -15045,6 +15441,7 @@
         7900,
         9100,
         10800,
+        11450,
         11850,
         13100,
         13200,
@@ -15094,7 +15491,7 @@
         ]
       },
       "networks_rows": 11,
-      "rows_total": 14,
+      "rows_total": 17,
       "fup_policies": [
         "1 Mbps",
         "512 Kbps"
@@ -15107,7 +15504,7 @@
         "с первого использования интернета",
         "с первого подключения к сети"
       ],
-      "topup_yes": 13,
+      "topup_yes": 16,
       "topup_no": 1,
       "daily_reset_confirmed": false,
       "daily_reset_partial": false,
@@ -15822,9 +16219,9 @@
       "name_ru": "Гаити",
       "strategy": "LOCAL",
       "local_count": 7,
-      "regional_count": 3,
+      "regional_count": 6,
       "daily_count": 4,
-      "total_count": 14,
+      "total_count": 17,
       "min_price_rub": 1450,
       "max_price_rub": 22950,
       "validity_days_min": 0,
@@ -15855,9 +16252,9 @@
         },
         {
           "data_gb": 2,
-          "price_rub": 2700,
+          "price_rub": 2550,
           "validity_days": 15,
-          "kind": "local"
+          "kind": "regional"
         },
         {
           "data_gb": 3,
@@ -15867,9 +16264,9 @@
         },
         {
           "data_gb": 5,
-          "price_rub": 6150,
+          "price_rub": 4750,
           "validity_days": 30,
-          "kind": "local"
+          "kind": "regional"
         },
         {
           "data_gb": 10,
@@ -15879,24 +16276,27 @@
         },
         {
           "data_gb": 20,
-          "price_rub": 22950,
+          "price_rub": 11450,
           "validity_days": 30,
-          "kind": "local"
+          "kind": "regional"
         }
       ],
       "all_purchasable_prices": [
         1450,
         1550,
+        2550,
         2650,
         2700,
         3700,
         3900,
         4000,
+        4750,
         5600,
         6150,
         6350,
         7950,
         8900,
+        11450,
         11900,
         12250,
         12650,
@@ -15954,7 +16354,7 @@
         ]
       },
       "networks_rows": 11,
-      "rows_total": 14,
+      "rows_total": 17,
       "fup_policies": [
         "1 Mbps",
         "384 Kbps"
@@ -15967,7 +16367,7 @@
         "с первого использования интернета",
         "с первого подключения к сети"
       ],
-      "topup_yes": 14,
+      "topup_yes": 17,
       "topup_no": 0,
       "daily_reset_confirmed": false,
       "daily_reset_partial": false,
@@ -18335,7 +18735,7 @@
       "daily_count": 2,
       "total_count": 18,
       "min_price_rub": 950,
-      "max_price_rub": 12600,
+      "max_price_rub": 11450,
       "validity_days_min": 0,
       "validity_days_max": 30,
       "volumes_gb": [
@@ -18418,8 +18818,8 @@
         7100,
         9500,
         11250,
+        11450,
         11600,
-        12600,
         14250,
         26200
       ],
@@ -18505,10 +18905,10 @@
       "iso": "JO",
       "name_ru": "Иордания",
       "strategy": "LOCAL",
-      "local_count": 3,
+      "local_count": 6,
       "regional_count": 6,
       "daily_count": 5,
-      "total_count": 14,
+      "total_count": 17,
       "min_price_rub": 450,
       "max_price_rub": 5800,
       "validity_days_min": 0,
@@ -18545,27 +18945,27 @@
         },
         {
           "data_gb": 3,
-          "price_rub": 1100,
-          "validity_days": 15,
+          "price_rub": 1050,
+          "validity_days": 30,
           "kind": "local"
         },
         {
           "data_gb": 5,
-          "price_rub": 1850,
+          "price_rub": 1300,
           "validity_days": 30,
-          "kind": "regional"
+          "kind": "local"
         },
         {
           "data_gb": 10,
-          "price_rub": 3000,
+          "price_rub": 2350,
           "validity_days": 30,
-          "kind": "regional"
+          "kind": "local"
         },
         {
           "data_gb": 20,
-          "price_rub": 5200,
+          "price_rub": 3500,
           "validity_days": 30,
-          "kind": "regional"
+          "kind": "local"
         }
       ],
       "all_purchasable_prices": [
@@ -18588,6 +18988,7 @@
         2900,
         3000,
         3050,
+        3500,
         4250,
         4300,
         4350,
@@ -18643,8 +19044,8 @@
           "Zain"
         ]
       },
-      "networks_rows": 8,
-      "rows_total": 14,
+      "networks_rows": 7,
+      "rows_total": 17,
       "fup_policies": [
         "1 Mbps",
         "500 Kbps",
@@ -18658,7 +19059,7 @@
         "с первого использования интернета",
         "с первого подключения к сети"
       ],
-      "topup_yes": 13,
+      "topup_yes": 16,
       "topup_no": 1,
       "daily_reset_confirmed": false,
       "daily_reset_partial": false,
@@ -18766,7 +19167,7 @@
         },
         {
           "data_gb": 30,
-          "price_rub": 2300,
+          "price_rub": 2000,
           "validity_days": 10,
           "kind": "local"
         },
@@ -18816,7 +19217,6 @@
         2000,
         2050,
         2100,
-        2300,
         2450,
         2700,
         2800,
@@ -18990,7 +19390,7 @@
       "daily_count": 6,
       "total_count": 20,
       "min_price_rub": 400,
-      "max_price_rub": 10700,
+      "max_price_rub": 7600,
       "validity_days_min": 0,
       "validity_days_max": 30,
       "volumes_gb": [
@@ -19052,18 +19452,18 @@
         400,
         700,
         800,
-        850,
         1000,
         1050,
+        1200,
         1400,
         1450,
         1600,
         1700,
-        1900,
+        1850,
         1950,
         2000,
-        2050,
         2350,
+        2700,
         2750,
         2800,
         2850,
@@ -19074,16 +19474,15 @@
         4300,
         4800,
         4850,
-        5200,
         5400,
         5450,
         6100,
         7050,
         7550,
+        7600,
         7900,
         8050,
         8500,
-        10700,
         11250,
         11300,
         11750,
@@ -19123,37 +19522,57 @@
         "4G/5G"
       ],
       "networks": [
+        "Access",
         "Airtel",
-        "Djezzy",
-        "Econet",
-        "Emtel",
+        "AirtelTigo",
+        "Etisalat",
+        "Free",
+        "Glo",
+        "IAM",
+        "INWI",
+        "OOREDOO TN",
+        "Only",
+        "Orange",
         "Orange Morocco",
-        "SFR",
         "Safaricom",
+        "Telkom",
+        "Telma",
         "Tunicell",
+        "Vodacom",
         "Vodafone",
-        "my.t"
+        "beMobile",
+        "tiGO"
       ],
       "networks_by_block": {
         "local": [
           "Safaricom"
         ],
         "regional": [
+          "Access",
           "Airtel",
-          "Djezzy",
-          "Econet",
-          "Emtel",
+          "AirtelTigo",
+          "Etisalat",
+          "Free",
+          "Glo",
+          "IAM",
+          "INWI",
+          "OOREDOO TN",
+          "Only",
+          "Orange",
           "Orange Morocco",
-          "SFR",
+          "Telkom",
+          "Telma",
           "Tunicell",
+          "Vodacom",
           "Vodafone",
-          "my.t"
+          "beMobile",
+          "tiGO"
         ],
         "daily": [
           "Safaricom"
         ]
       },
-      "networks_rows": 17,
+      "networks_rows": 18,
       "rows_total": 20,
       "fup_policies": [
         "512 Kbps"
@@ -19166,8 +19585,8 @@
         "с первого использования интернета",
         "с первого подключения к сети"
       ],
-      "topup_yes": 17,
-      "topup_no": 3,
+      "topup_yes": 18,
+      "topup_no": 2,
       "daily_reset_confirmed": false,
       "daily_reset_partial": false,
       "daily_throttle_continues": false,
@@ -19675,7 +20094,7 @@
       "daily_count": 3,
       "total_count": 17,
       "min_price_rub": 950,
-      "max_price_rub": 12600,
+      "max_price_rub": 11450,
       "validity_days_min": 0,
       "validity_days_max": 30,
       "volumes_gb": [
@@ -19760,7 +20179,7 @@
         10050,
         10150,
         10450,
-        12600,
+        11450,
         15050,
         15800,
         27700
@@ -20502,7 +20921,7 @@
       "daily_count": 3,
       "total_count": 18,
       "min_price_rub": 950,
-      "max_price_rub": 12600,
+      "max_price_rub": 11450,
       "validity_days_min": 0,
       "validity_days_max": 30,
       "volumes_gb": [
@@ -20589,7 +21008,7 @@
         10050,
         10150,
         11250,
-        12600,
+        11450,
         15050,
         15800,
         27700
@@ -21132,7 +21551,7 @@
       "daily_count": 3,
       "total_count": 18,
       "min_price_rub": 950,
-      "max_price_rub": 12600,
+      "max_price_rub": 11450,
       "validity_days_min": 0,
       "validity_days_max": 30,
       "volumes_gb": [
@@ -21218,7 +21637,7 @@
         10050,
         10150,
         10450,
-        12600,
+        11450,
         15050,
         15800,
         27700
@@ -23636,11 +24055,11 @@
       "name_ru": "Сен-Мартен",
       "strategy": "LOCAL",
       "local_count": 6,
-      "regional_count": 3,
+      "regional_count": 5,
       "daily_count": 5,
-      "total_count": 14,
+      "total_count": 16,
       "min_price_rub": 150,
-      "max_price_rub": 2800,
+      "max_price_rub": 11450,
       "validity_days_min": 0,
       "validity_days_max": 30,
       "volumes_gb": [
@@ -23718,6 +24137,7 @@
         2100,
         2150,
         2350,
+        2550,
         2600,
         2650,
         2700,
@@ -23733,6 +24153,7 @@
         7300,
         8800,
         9550,
+        11450,
         17550
       ],
       "term_days": [
@@ -23772,7 +24193,7 @@
         ]
       },
       "networks_rows": 11,
-      "rows_total": 14,
+      "rows_total": 16,
       "fup_policies": [
         "1 Mbps",
         "512 Kbps"
@@ -23785,7 +24206,7 @@
         "с первого использования интернета",
         "с первого подключения к сети"
       ],
-      "topup_yes": 14,
+      "topup_yes": 16,
       "topup_no": 0,
       "daily_reset_confirmed": false,
       "daily_reset_partial": false,
@@ -23802,7 +24223,7 @@
       "daily_count": 5,
       "total_count": 19,
       "min_price_rub": 600,
-      "max_price_rub": 13350,
+      "max_price_rub": 11050,
       "validity_days_min": 0,
       "validity_days_max": 30,
       "volumes_gb": [
@@ -23819,7 +24240,7 @@
       "offers": [
         {
           "data_gb": 0,
-          "price_rub": 2350,
+          "price_rub": 1950,
           "validity_days": 0,
           "kind": "regional"
         },
@@ -23843,9 +24264,9 @@
         },
         {
           "data_gb": 5,
-          "price_rub": 2800,
+          "price_rub": 2700,
           "validity_days": 30,
-          "kind": "local"
+          "kind": "regional"
         },
         {
           "data_gb": 10,
@@ -23855,55 +24276,54 @@
         },
         {
           "data_gb": 20,
-          "price_rub": 10700,
+          "price_rub": 7600,
           "validity_days": 30,
           "kind": "regional"
         }
       ],
       "all_purchasable_prices": [
         600,
-        850,
+        800,
         1050,
         1100,
+        1200,
         1400,
-        1900,
-        2050,
+        1850,
+        1950,
         2200,
-        2350,
+        2700,
+        2750,
         2800,
-        2850,
-        3300,
-        3900,
+        3250,
+        3800,
         4200,
         4600,
         4900,
-        5050,
-        5550,
-        6250,
-        6350,
-        7200,
-        8750,
-        8850,
-        9550,
-        10700,
-        11500,
-        12050,
-        12400,
-        13350,
-        16050,
-        17150,
-        17550,
-        18050,
-        21300,
-        22200,
-        25700,
-        29800,
-        33300,
-        41200,
-        47300,
-        61300,
-        61800,
-        113850
+        5150,
+        5250,
+        5950,
+        7250,
+        7350,
+        7600,
+        7900,
+        9500,
+        10000,
+        10250,
+        11050,
+        13300,
+        14200,
+        14500,
+        14950,
+        17650,
+        18400,
+        21250,
+        24700,
+        27550,
+        34100,
+        39150,
+        50750,
+        51150,
+        94200
       ],
       "term_days": [
         3,
@@ -23931,45 +24351,74 @@
         "4G/5G"
       ],
       "networks": [
+        "Access",
         "Airtel",
-        "Djezzy",
-        "Econet",
-        "Emtel",
+        "AirtelTigo",
+        "Etisalat",
+        "Free",
+        "Glo",
+        "IAM",
+        "INWI",
+        "OOREDOO TN",
+        "Only",
+        "Orange",
         "Orange Morocco",
-        "SFR",
+        "Telkom",
         "Telma",
         "Tunicell",
+        "Vodacom",
         "Vodafone",
-        "my.t"
+        "beMobile",
+        "tiGO"
       ],
       "networks_by_block": {
         "local": [
           "Telma"
         ],
         "regional": [
+          "Access",
           "Airtel",
-          "Djezzy",
-          "Econet",
-          "Emtel",
+          "AirtelTigo",
+          "Etisalat",
+          "Free",
+          "Glo",
+          "IAM",
+          "INWI",
+          "OOREDOO TN",
+          "Only",
+          "Orange",
           "Orange Morocco",
-          "SFR",
+          "Telkom",
+          "Telma",
           "Tunicell",
+          "Vodacom",
           "Vodafone",
-          "my.t"
+          "beMobile",
+          "tiGO"
         ],
         "daily": [
+          "Access",
           "Airtel",
-          "Djezzy",
-          "Econet",
-          "Emtel",
+          "AirtelTigo",
+          "Etisalat",
+          "Free",
+          "Glo",
+          "IAM",
+          "INWI",
+          "OOREDOO TN",
+          "Only",
+          "Orange",
           "Orange Morocco",
-          "SFR",
+          "Telkom",
+          "Telma",
           "Tunicell",
+          "Vodacom",
           "Vodafone",
-          "my.t"
+          "beMobile",
+          "tiGO"
         ]
       },
-      "networks_rows": 12,
+      "networks_rows": 14,
       "rows_total": 19,
       "fup_policies": [
         "1 Mbps",
@@ -23983,13 +24432,13 @@
         "с первого использования интернета",
         "с первого подключения к сети"
       ],
-      "topup_yes": 17,
-      "topup_no": 2,
+      "topup_yes": 18,
+      "topup_no": 1,
       "daily_reset_confirmed": false,
       "daily_reset_partial": false,
       "daily_throttle_continues": false,
       "min_volume_price_rub": 600,
-      "min_daily_price_rub": 2350
+      "min_daily_price_rub": 1950
     },
     "north-macedonia": {
       "iso": "MK",
@@ -24177,106 +24626,11 @@
       "name_ru": "Мали",
       "strategy": "LOCAL",
       "local_count": 3,
-      "regional_count": 3,
-      "daily_count": 0,
-      "total_count": 6,
-      "min_price_rub": 950,
-      "max_price_rub": 5050,
-      "validity_days_min": 7,
-      "validity_days_max": 30,
-      "volumes_gb": [
-        1,
-        2,
-        3,
-        10
-      ],
-      "has_unlimited": false,
-      "regional_reach_max": 23,
-      "offers": [
-        {
-          "data_gb": 1,
-          "price_rub": 950,
-          "validity_days": 7,
-          "kind": "local"
-        },
-        {
-          "data_gb": 2,
-          "price_rub": 1550,
-          "validity_days": 15,
-          "kind": "local"
-        },
-        {
-          "data_gb": 3,
-          "price_rub": 2250,
-          "validity_days": 15,
-          "kind": "local"
-        },
-        {
-          "data_gb": 10,
-          "price_rub": 5050,
-          "validity_days": 30,
-          "kind": "regional"
-        }
-      ],
-      "all_purchasable_prices": [
-        950,
-        1100,
-        1550,
-        2250,
-        2350,
-        5050
-      ],
-      "term_days": [],
-      "daily_gb": [],
-      "validity_days_all": [
-        7,
-        15,
-        30
-      ],
-      "speeds": [
-        "4G"
-      ],
-      "networks": [
-        "Malitel",
-        "Orange"
-      ],
-      "networks_by_block": {
-        "local": [
-          "Malitel",
-          "Orange"
-        ],
-        "regional": [],
-        "daily": []
-      },
-      "networks_rows": 3,
-      "rows_total": 6,
-      "fup_policies": [],
-      "activation_policies": [
-        "first_data_usage",
-        "unknown"
-      ],
-      "activation_labels": [
-        "с первого использования интернета",
-        "с первого подключения к сети"
-      ],
-      "topup_yes": 6,
-      "topup_no": 0,
-      "daily_reset_confirmed": false,
-      "daily_reset_partial": false,
-      "daily_throttle_continues": false,
-      "min_volume_price_rub": 950,
-      "min_daily_price_rub": null
-    },
-    "mongolia": {
-      "iso": "MN",
-      "name_ru": "Монголия",
-      "strategy": "LOCAL",
-      "local_count": 7,
-      "regional_count": 0,
+      "regional_count": 8,
       "daily_count": 5,
-      "total_count": 12,
-      "min_price_rub": 650,
-      "max_price_rub": 10050,
+      "total_count": 16,
+      "min_price_rub": 800,
+      "max_price_rub": 11050,
       "validity_days_min": 0,
       "validity_days_max": 30,
       "volumes_gb": [
@@ -24289,7 +24643,231 @@
         20
       ],
       "has_unlimited": false,
-      "regional_reach_max": 0,
+      "regional_reach_max": 23,
+      "offers": [
+        {
+          "data_gb": 0,
+          "price_rub": 1950,
+          "validity_days": 0,
+          "kind": "regional"
+        },
+        {
+          "data_gb": 1,
+          "price_rub": 800,
+          "validity_days": 7,
+          "kind": "regional"
+        },
+        {
+          "data_gb": 2,
+          "price_rub": 1200,
+          "validity_days": 15,
+          "kind": "regional"
+        },
+        {
+          "data_gb": 3,
+          "price_rub": 1850,
+          "validity_days": 15,
+          "kind": "regional"
+        },
+        {
+          "data_gb": 5,
+          "price_rub": 2700,
+          "validity_days": 30,
+          "kind": "regional"
+        },
+        {
+          "data_gb": 10,
+          "price_rub": 4900,
+          "validity_days": 30,
+          "kind": "regional"
+        },
+        {
+          "data_gb": 20,
+          "price_rub": 7600,
+          "validity_days": 30,
+          "kind": "regional"
+        }
+      ],
+      "all_purchasable_prices": [
+        800,
+        950,
+        1100,
+        1200,
+        1550,
+        1850,
+        1950,
+        2250,
+        2700,
+        2750,
+        3250,
+        3800,
+        4600,
+        4900,
+        5150,
+        5250,
+        5950,
+        7250,
+        7350,
+        7600,
+        7900,
+        9500,
+        10000,
+        10250,
+        11050,
+        13300,
+        14200,
+        14500,
+        14950,
+        17650,
+        18400,
+        21250,
+        24700,
+        27550,
+        34100,
+        39150,
+        50750,
+        51150,
+        94200
+      ],
+      "term_days": [
+        3,
+        5,
+        7,
+        10,
+        15,
+        30
+      ],
+      "daily_gb": [
+        1,
+        2,
+        3,
+        5,
+        10
+      ],
+      "validity_days_all": [
+        0,
+        7,
+        15,
+        30
+      ],
+      "speeds": [
+        "4G",
+        "4G/5G"
+      ],
+      "networks": [
+        "Access",
+        "Airtel",
+        "AirtelTigo",
+        "Etisalat",
+        "Free",
+        "Glo",
+        "IAM",
+        "INWI",
+        "Malitel",
+        "OOREDOO TN",
+        "Only",
+        "Orange",
+        "Orange Morocco",
+        "Telkom",
+        "Telma",
+        "Tunicell",
+        "Vodacom",
+        "Vodafone",
+        "beMobile",
+        "tiGO"
+      ],
+      "networks_by_block": {
+        "local": [
+          "Malitel",
+          "Orange"
+        ],
+        "regional": [
+          "Access",
+          "Airtel",
+          "AirtelTigo",
+          "Etisalat",
+          "Free",
+          "Glo",
+          "IAM",
+          "INWI",
+          "OOREDOO TN",
+          "Only",
+          "Orange",
+          "Orange Morocco",
+          "Telkom",
+          "Telma",
+          "Tunicell",
+          "Vodacom",
+          "Vodafone",
+          "beMobile",
+          "tiGO"
+        ],
+        "daily": [
+          "Access",
+          "Airtel",
+          "AirtelTigo",
+          "Etisalat",
+          "Free",
+          "Glo",
+          "IAM",
+          "INWI",
+          "OOREDOO TN",
+          "Only",
+          "Orange",
+          "Orange Morocco",
+          "Telkom",
+          "Telma",
+          "Tunicell",
+          "Vodacom",
+          "Vodafone",
+          "beMobile",
+          "tiGO"
+        ]
+      },
+      "networks_rows": 15,
+      "rows_total": 16,
+      "fup_policies": [
+        "1 Mbps",
+        "384 Kbps"
+      ],
+      "activation_policies": [
+        "first_data_usage",
+        "unknown"
+      ],
+      "activation_labels": [
+        "с первого использования интернета",
+        "с первого подключения к сети"
+      ],
+      "topup_yes": 16,
+      "topup_no": 0,
+      "daily_reset_confirmed": false,
+      "daily_reset_partial": false,
+      "daily_throttle_continues": false,
+      "min_volume_price_rub": 800,
+      "min_daily_price_rub": 1950
+    },
+    "mongolia": {
+      "iso": "MN",
+      "name_ru": "Монголия",
+      "strategy": "LOCAL",
+      "local_count": 5,
+      "regional_count": 0,
+      "daily_count": 9,
+      "total_count": 14,
+      "min_price_rub": 650,
+      "max_price_rub": 10050,
+      "validity_days_min": 0,
+      "validity_days_max": 30,
+      "volumes_gb": [
+        0,
+        1,
+        3,
+        5,
+        10,
+        20
+      ],
+      "has_unlimited": true,
+      "regional_reach_max": 1,
       "offers": [
         {
           "data_gb": 0,
@@ -24304,54 +24882,49 @@
           "kind": "local"
         },
         {
-          "data_gb": 2,
-          "price_rub": 1100,
-          "validity_days": 15,
-          "kind": "local"
-        },
-        {
           "data_gb": 3,
-          "price_rub": 1450,
-          "validity_days": 15,
+          "price_rub": 1050,
+          "validity_days": 30,
           "kind": "local"
         },
         {
           "data_gb": 5,
-          "price_rub": 2450,
+          "price_rub": 1450,
           "validity_days": 30,
           "kind": "local"
         },
         {
           "data_gb": 10,
-          "price_rub": 3650,
+          "price_rub": 2350,
           "validity_days": 30,
           "kind": "local"
         },
         {
           "data_gb": 20,
-          "price_rub": 7000,
+          "price_rub": 3500,
           "validity_days": 30,
           "kind": "local"
         }
       ],
       "all_purchasable_prices": [
         650,
-        1100,
+        1050,
         1450,
         1500,
-        1550,
+        1750,
+        2350,
         2400,
-        2450,
+        2700,
         2950,
+        3100,
         3500,
-        3650,
         4100,
+        4200,
         4700,
         5400,
         5550,
         6100,
         6600,
-        7000,
         7800,
         8650,
         9100,
@@ -24388,8 +24961,10 @@
       ],
       "validity_days_all": [
         0,
+        3,
+        5,
         7,
-        15,
+        10,
         30
       ],
       "speeds": [
@@ -24407,23 +24982,26 @@
           "Mobicom"
         ]
       },
-      "networks_rows": 12,
-      "rows_total": 12,
+      "networks_rows": 6,
+      "rows_total": 14,
       "fup_policies": [
         "1 Mbps",
         "384 Kbps",
+        "3GB/day at 20Mbps high speed. Up to 1 Mbps speed limit afterwards, resets every 24 hours. Fair usage policy applies.",
         "512 Kbps"
       ],
       "activation_policies": [
+        "first_data_usage",
         "unknown"
       ],
       "activation_labels": [
+        "с первого использования интернета",
         "с первого подключения к сети"
       ],
-      "topup_yes": 12,
-      "topup_no": 0,
+      "topup_yes": 10,
+      "topup_no": 4,
       "daily_reset_confirmed": false,
-      "daily_reset_partial": false,
+      "daily_reset_partial": true,
       "daily_throttle_continues": false,
       "min_volume_price_rub": 650,
       "min_daily_price_rub": 1500
@@ -24785,11 +25363,11 @@
       "name_ru": "Мартиника",
       "strategy": "LOCAL",
       "local_count": 6,
-      "regional_count": 3,
+      "regional_count": 5,
       "daily_count": 5,
-      "total_count": 14,
+      "total_count": 16,
       "min_price_rub": 150,
-      "max_price_rub": 2800,
+      "max_price_rub": 11450,
       "validity_days_min": 0,
       "validity_days_max": 30,
       "volumes_gb": [
@@ -24866,6 +25444,7 @@
         2100,
         2150,
         2350,
+        2550,
         2600,
         2650,
         2700,
@@ -24880,6 +25459,7 @@
         7300,
         8800,
         9550,
+        11450,
         17550
       ],
       "term_days": [
@@ -24919,7 +25499,7 @@
         ]
       },
       "networks_rows": 11,
-      "rows_total": 14,
+      "rows_total": 16,
       "fup_policies": [
         "1 Mbps",
         "512 Kbps"
@@ -24932,7 +25512,7 @@
         "с первого использования интернета",
         "с первого подключения к сети"
       ],
-      "topup_yes": 14,
+      "topup_yes": 16,
       "topup_no": 0,
       "daily_reset_confirmed": false,
       "daily_reset_partial": false,
@@ -25108,7 +25688,7 @@
       "daily_count": 3,
       "total_count": 17,
       "min_price_rub": 950,
-      "max_price_rub": 12600,
+      "max_price_rub": 11450,
       "validity_days_min": 0,
       "validity_days_max": 30,
       "volumes_gb": [
@@ -25192,7 +25772,7 @@
         10050,
         10150,
         10450,
-        12600,
+        11450,
         15050,
         15800,
         27700
@@ -25720,9 +26300,9 @@
       "name_ru": "Мальдивы",
       "strategy": "LOCAL",
       "local_count": 7,
-      "regional_count": 0,
+      "regional_count": 1,
       "daily_count": 2,
-      "total_count": 9,
+      "total_count": 10,
       "min_price_rub": 1300,
       "max_price_rub": 18150,
       "validity_days_min": 0,
@@ -25733,11 +26313,12 @@
         2,
         3,
         5,
+        7,
         10,
         20
       ],
       "has_unlimited": false,
-      "regional_reach_max": 0,
+      "regional_reach_max": 4,
       "offers": [
         {
           "data_gb": 0,
@@ -25770,6 +26351,12 @@
           "kind": "local"
         },
         {
+          "data_gb": 7,
+          "price_rub": 3500,
+          "validity_days": 10,
+          "kind": "regional"
+        },
+        {
           "data_gb": 10,
           "price_rub": 9450,
           "validity_days": 30,
@@ -25788,6 +26375,7 @@
         2950,
         3300,
         3400,
+        3500,
         4700,
         5550,
         6600,
@@ -25818,6 +26406,7 @@
       "validity_days_all": [
         0,
         7,
+        10,
         15,
         30
       ],
@@ -25837,20 +26426,22 @@
         ]
       },
       "networks_rows": 8,
-      "rows_total": 9,
+      "rows_total": 10,
       "fup_policies": [
         "256 Kbps",
         "512 Kbps"
       ],
       "activation_policies": [
         "first_data_usage",
+        "installation",
         "unknown"
       ],
       "activation_labels": [
+        "после установки eSIM",
         "с первого использования интернета",
         "с первого подключения к сети"
       ],
-      "topup_yes": 9,
+      "topup_yes": 10,
       "topup_no": 0,
       "daily_reset_confirmed": false,
       "daily_reset_partial": false,
@@ -25863,11 +26454,11 @@
       "name_ru": "Малави",
       "strategy": "LOCAL",
       "local_count": 7,
-      "regional_count": 7,
+      "regional_count": 8,
       "daily_count": 6,
-      "total_count": 20,
+      "total_count": 21,
       "min_price_rub": 800,
-      "max_price_rub": 10700,
+      "max_price_rub": 10450,
       "validity_days_min": 0,
       "validity_days_max": 30,
       "volumes_gb": [
@@ -25880,7 +26471,7 @@
         20
       ],
       "has_unlimited": false,
-      "regional_reach_max": 21,
+      "regional_reach_max": 23,
       "offers": [
         {
           "data_gb": 0,
@@ -25896,21 +26487,21 @@
         },
         {
           "data_gb": 2,
-          "price_rub": 1300,
+          "price_rub": 1200,
           "validity_days": 15,
-          "kind": "local"
+          "kind": "regional"
         },
         {
           "data_gb": 3,
-          "price_rub": 1900,
+          "price_rub": 1850,
           "validity_days": 15,
-          "kind": "local"
+          "kind": "regional"
         },
         {
           "data_gb": 5,
-          "price_rub": 2800,
+          "price_rub": 2700,
           "validity_days": 30,
-          "kind": "local"
+          "kind": "regional"
         },
         {
           "data_gb": 10,
@@ -25920,58 +26511,59 @@
         },
         {
           "data_gb": 20,
-          "price_rub": 10450,
+          "price_rub": 7600,
           "validity_days": 30,
-          "kind": "local"
+          "kind": "regional"
         }
       ],
       "all_purchasable_prices": [
         800,
-        850,
+        1200,
         1300,
         1650,
         1850,
         1900,
+        1950,
         2000,
-        2050,
         2600,
+        2700,
         2800,
         2850,
         2950,
         3200,
+        3250,
         3650,
         4200,
         4400,
+        4600,
         5050,
-        5200,
-        5550,
+        5150,
         5600,
-        5800,
+        5950,
         6600,
-        7200,
+        7250,
+        7350,
         7550,
-        8100,
-        8850,
+        7600,
+        9500,
         9950,
+        10000,
+        10250,
         10450,
-        10700,
-        11150,
-        11500,
         12200,
-        12400,
+        13300,
         13900,
+        14200,
+        14950,
         15850,
-        16050,
-        16750,
-        17150,
+        18400,
+        21250,
         22200,
-        25700,
+        27550,
         30700,
-        30850,
-        33300,
+        39150,
         46000,
-        47300,
-        61300,
+        50750,
         84800
       ],
       "term_days": [
@@ -26001,45 +26593,75 @@
         "4G/5G"
       ],
       "networks": [
+        "Access",
         "Airtel",
-        "Djezzy",
-        "Econet",
-        "Emtel",
+        "AirtelTigo",
+        "Etisalat",
+        "Free",
+        "Glo",
+        "IAM",
+        "INWI",
+        "OOREDOO TN",
+        "Only",
+        "Orange",
         "Orange Morocco",
-        "SFR",
+        "Telkom",
+        "Telma",
         "Tunicell",
+        "Vodacom",
         "Vodafone",
-        "my.t"
+        "beMobile",
+        "tiGO"
       ],
       "networks_by_block": {
         "local": [
           "Airtel"
         ],
         "regional": [
+          "Access",
           "Airtel",
-          "Djezzy",
-          "Econet",
-          "Emtel",
+          "AirtelTigo",
+          "Etisalat",
+          "Free",
+          "Glo",
+          "IAM",
+          "INWI",
+          "OOREDOO TN",
+          "Only",
+          "Orange",
           "Orange Morocco",
-          "SFR",
+          "Telkom",
+          "Telma",
           "Tunicell",
+          "Vodacom",
           "Vodafone",
-          "my.t"
+          "beMobile",
+          "tiGO"
         ],
         "daily": [
+          "Access",
           "Airtel",
-          "Djezzy",
-          "Econet",
-          "Emtel",
+          "AirtelTigo",
+          "Etisalat",
+          "Free",
+          "Glo",
+          "IAM",
+          "INWI",
+          "OOREDOO TN",
+          "Only",
+          "Orange",
           "Orange Morocco",
-          "SFR",
+          "Telkom",
+          "Telma",
           "Tunicell",
+          "Vodacom",
           "Vodafone",
-          "my.t"
+          "beMobile",
+          "tiGO"
         ]
       },
-      "networks_rows": 18,
-      "rows_total": 20,
+      "networks_rows": 19,
+      "rows_total": 21,
       "fup_policies": [
         "1 Mbps",
         "384 Kbps",
@@ -26053,7 +26675,7 @@
         "с первого использования интернета",
         "с первого подключения к сети"
       ],
-      "topup_yes": 17,
+      "topup_yes": 18,
       "topup_no": 3,
       "daily_reset_confirmed": false,
       "daily_reset_partial": false,
@@ -26066,11 +26688,11 @@
       "name_ru": "Мексика",
       "strategy": "LOCAL",
       "local_count": 9,
-      "regional_count": 7,
+      "regional_count": 8,
       "daily_count": 7,
-      "total_count": 23,
+      "total_count": 24,
       "min_price_rub": 350,
-      "max_price_rub": 12550,
+      "max_price_rub": 21700,
       "validity_days_min": 0,
       "validity_days_max": 180,
       "volumes_gb": [
@@ -26193,6 +26815,7 @@
         16100,
         17900,
         21200,
+        21700,
         24100,
         33000,
         44400
@@ -26251,7 +26874,7 @@
         ]
       },
       "networks_rows": 20,
-      "rows_total": 23,
+      "rows_total": 24,
       "fup_policies": [
         "384 Kbps",
         "512 Kbps"
@@ -26264,7 +26887,7 @@
         "с первого использования интернета",
         "с первого подключения к сети"
       ],
-      "topup_yes": 20,
+      "topup_yes": 21,
       "topup_no": 3,
       "daily_reset_confirmed": false,
       "daily_reset_partial": false,
@@ -26645,11 +27268,11 @@
       "name_ru": "Нигер",
       "strategy": "LOCAL",
       "local_count": 7,
-      "regional_count": 7,
+      "regional_count": 8,
       "daily_count": 6,
-      "total_count": 20,
+      "total_count": 21,
       "min_price_rub": 800,
-      "max_price_rub": 13000,
+      "max_price_rub": 11050,
       "validity_days_min": 0,
       "validity_days_max": 30,
       "volumes_gb": [
@@ -26662,7 +27285,7 @@
         20
       ],
       "has_unlimited": false,
-      "regional_reach_max": 21,
+      "regional_reach_max": 23,
       "offers": [
         {
           "data_gb": 0,
@@ -26678,21 +27301,21 @@
         },
         {
           "data_gb": 2,
-          "price_rub": 1350,
+          "price_rub": 1200,
           "validity_days": 15,
-          "kind": "local"
+          "kind": "regional"
         },
         {
           "data_gb": 3,
-          "price_rub": 1900,
+          "price_rub": 1850,
           "validity_days": 15,
-          "kind": "local"
+          "kind": "regional"
         },
         {
           "data_gb": 5,
-          "price_rub": 2800,
+          "price_rub": 2700,
           "validity_days": 30,
-          "kind": "local"
+          "kind": "regional"
         },
         {
           "data_gb": 10,
@@ -26702,60 +27325,58 @@
         },
         {
           "data_gb": 20,
-          "price_rub": 10450,
+          "price_rub": 7600,
           "validity_days": 30,
-          "kind": "local"
+          "kind": "regional"
         }
       ],
       "all_purchasable_prices": [
         800,
-        850,
+        1200,
         1350,
         1700,
+        1850,
         1900,
+        1950,
         2000,
-        2050,
         2700,
+        2750,
         2800,
         2850,
-        2900,
+        3250,
         3350,
-        3650,
-        4050,
+        3800,
         4200,
         4600,
-        5200,
+        5150,
+        5250,
         5300,
-        5550,
-        5600,
-        5800,
+        5950,
         6900,
-        7200,
-        8100,
-        8400,
-        8850,
+        7250,
+        7350,
+        7600,
+        7900,
+        9500,
+        10000,
+        10250,
         10450,
-        10700,
-        11150,
-        11500,
-        12400,
+        11050,
         12700,
-        13000,
-        15450,
-        16050,
-        16750,
-        17150,
-        20700,
-        22200,
-        25700,
-        29000,
-        30850,
-        33300,
-        40050,
-        47300,
-        60050,
-        61300,
-        110650
+        13300,
+        14200,
+        14500,
+        14950,
+        17650,
+        18400,
+        21250,
+        24700,
+        27550,
+        34100,
+        39150,
+        50750,
+        51150,
+        94200
       ],
       "term_days": [
         3,
@@ -26784,45 +27405,75 @@
         "4G/5G"
       ],
       "networks": [
+        "Access",
         "Airtel",
-        "Djezzy",
-        "Econet",
-        "Emtel",
+        "AirtelTigo",
+        "Etisalat",
+        "Free",
+        "Glo",
+        "IAM",
+        "INWI",
+        "OOREDOO TN",
+        "Only",
+        "Orange",
         "Orange Morocco",
-        "SFR",
+        "Telkom",
+        "Telma",
         "Tunicell",
+        "Vodacom",
         "Vodafone",
-        "my.t"
+        "beMobile",
+        "tiGO"
       ],
       "networks_by_block": {
         "local": [
           "Airtel"
         ],
         "regional": [
+          "Access",
           "Airtel",
-          "Djezzy",
-          "Econet",
-          "Emtel",
+          "AirtelTigo",
+          "Etisalat",
+          "Free",
+          "Glo",
+          "IAM",
+          "INWI",
+          "OOREDOO TN",
+          "Only",
+          "Orange",
           "Orange Morocco",
-          "SFR",
+          "Telkom",
+          "Telma",
           "Tunicell",
+          "Vodacom",
           "Vodafone",
-          "my.t"
+          "beMobile",
+          "tiGO"
         ],
         "daily": [
+          "Access",
           "Airtel",
-          "Djezzy",
-          "Econet",
-          "Emtel",
+          "AirtelTigo",
+          "Etisalat",
+          "Free",
+          "Glo",
+          "IAM",
+          "INWI",
+          "OOREDOO TN",
+          "Only",
+          "Orange",
           "Orange Morocco",
-          "SFR",
+          "Telkom",
+          "Telma",
           "Tunicell",
+          "Vodacom",
           "Vodafone",
-          "my.t"
+          "beMobile",
+          "tiGO"
         ]
       },
-      "networks_rows": 18,
-      "rows_total": 20,
+      "networks_rows": 19,
+      "rows_total": 21,
       "fup_policies": [
         "1 Mbps",
         "384 Kbps",
@@ -26836,7 +27487,7 @@
         "с первого использования интернета",
         "с первого подключения к сети"
       ],
-      "topup_yes": 17,
+      "topup_yes": 18,
       "topup_no": 3,
       "daily_reset_confirmed": false,
       "daily_reset_partial": false,
@@ -26853,7 +27504,7 @@
       "daily_count": 6,
       "total_count": 21,
       "min_price_rub": 650,
-      "max_price_rub": 13350,
+      "max_price_rub": 11050,
       "validity_days_min": 0,
       "validity_days_max": 30,
       "volumes_gb": [
@@ -26906,25 +27557,27 @@
         },
         {
           "data_gb": 20,
-          "price_rub": 7750,
+          "price_rub": 7600,
           "validity_days": 30,
-          "kind": "local"
+          "kind": "regional"
         }
       ],
       "all_purchasable_prices": [
         650,
-        850,
+        800,
         1050,
         1100,
+        1200,
         1450,
         1500,
         1600,
-        1900,
-        2050,
+        1850,
+        1950,
         2100,
         2300,
         2500,
         2550,
+        2700,
         2850,
         2900,
         3600,
@@ -26934,31 +27587,28 @@
         4200,
         4300,
         5000,
-        5050,
         5950,
         6900,
         7150,
-        7200,
+        7600,
         7750,
+        9500,
         9600,
         10350,
-        10700,
         10900,
-        11500,
+        11050,
         13300,
-        13350,
-        16050,
+        17650,
+        18400,
         19050,
         19900,
-        21300,
-        22200,
-        29800,
-        33300,
+        24700,
+        27550,
+        34100,
         36650,
-        41200,
-        61300,
-        61800,
-        113850
+        50750,
+        51150,
+        94200
       ],
       "term_days": [
         3,
@@ -26987,46 +27637,74 @@
         "4G/5G"
       ],
       "networks": [
+        "Access",
         "Airtel",
-        "Djezzy",
-        "Econet",
-        "Emtel",
+        "AirtelTigo",
+        "Etisalat",
+        "Free",
         "Glo",
+        "IAM",
+        "INWI",
+        "OOREDOO TN",
+        "Only",
+        "Orange",
         "Orange Morocco",
-        "SFR",
+        "Telkom",
+        "Telma",
         "Tunicell",
+        "Vodacom",
         "Vodafone",
-        "my.t"
+        "beMobile",
+        "tiGO"
       ],
       "networks_by_block": {
         "local": [
           "Glo"
         ],
         "regional": [
+          "Access",
           "Airtel",
-          "Djezzy",
-          "Econet",
-          "Emtel",
+          "AirtelTigo",
+          "Etisalat",
+          "Free",
+          "Glo",
+          "IAM",
+          "INWI",
+          "OOREDOO TN",
+          "Only",
+          "Orange",
           "Orange Morocco",
-          "SFR",
+          "Telkom",
+          "Telma",
           "Tunicell",
+          "Vodacom",
           "Vodafone",
-          "my.t"
+          "beMobile",
+          "tiGO"
         ],
         "daily": [
+          "Access",
           "Airtel",
-          "Djezzy",
-          "Econet",
-          "Emtel",
+          "AirtelTigo",
+          "Etisalat",
+          "Free",
           "Glo",
+          "IAM",
+          "INWI",
+          "OOREDOO TN",
+          "Only",
+          "Orange",
           "Orange Morocco",
-          "SFR",
+          "Telkom",
+          "Telma",
           "Tunicell",
+          "Vodacom",
           "Vodafone",
-          "my.t"
+          "beMobile",
+          "tiGO"
         ]
       },
-      "networks_rows": 17,
+      "networks_rows": 19,
       "rows_total": 21,
       "fup_policies": [
         "1 Mbps",
@@ -27041,8 +27719,8 @@
         "с первого использования интернета",
         "с первого подключения к сети"
       ],
-      "topup_yes": 18,
-      "topup_no": 3,
+      "topup_yes": 19,
+      "topup_no": 2,
       "daily_reset_confirmed": false,
       "daily_reset_partial": false,
       "daily_throttle_continues": false,
@@ -28524,10 +29202,10 @@
       "iso": "PA",
       "name_ru": "Панама",
       "strategy": "LOCAL",
-      "local_count": 4,
+      "local_count": 6,
       "regional_count": 7,
       "daily_count": 6,
-      "total_count": 17,
+      "total_count": 19,
       "min_price_rub": 800,
       "max_price_rub": 12850,
       "validity_days_min": 0,
@@ -28565,15 +29243,15 @@
         },
         {
           "data_gb": 3,
-          "price_rub": 1900,
-          "validity_days": 15,
+          "price_rub": 1750,
+          "validity_days": 30,
           "kind": "local"
         },
         {
           "data_gb": 5,
           "price_rub": 2700,
           "validity_days": 30,
-          "kind": "regional"
+          "kind": "local"
         },
         {
           "data_gb": 10,
@@ -28600,6 +29278,7 @@
         1150,
         1300,
         1450,
+        1750,
         1850,
         1900,
         2550,
@@ -28607,6 +29286,7 @@
         3150,
         3200,
         3800,
+        3900,
         4700,
         5100,
         5200,
@@ -28676,7 +29356,7 @@
         ]
       },
       "networks_rows": 8,
-      "rows_total": 17,
+      "rows_total": 19,
       "fup_policies": [
         "1 Mbps",
         "512 Kbps"
@@ -28689,7 +29369,7 @@
         "с первого использования интернета",
         "с первого подключения к сети"
       ],
-      "topup_yes": 16,
+      "topup_yes": 18,
       "topup_no": 1,
       "daily_reset_confirmed": false,
       "daily_reset_partial": false,
@@ -30898,7 +31578,7 @@
       "daily_count": 6,
       "total_count": 20,
       "min_price_rub": 150,
-      "max_price_rub": 10700,
+      "max_price_rub": 7600,
       "validity_days_min": 0,
       "validity_days_max": 30,
       "volumes_gb": [
@@ -30964,7 +31644,6 @@
         550,
         650,
         800,
-        850,
         900,
         950,
         1050,
@@ -30976,25 +31655,23 @@
         1700,
         1800,
         1850,
-        1900,
-        2050,
+        1950,
         2350,
         2500,
         2600,
         2650,
-        2850,
+        2700,
         3200,
         3300,
         4200,
         4350,
         4600,
         4800,
-        5050,
         6100,
         6350,
+        7600,
         8800,
         9550,
-        10700,
         17550
       ],
       "term_days": [
@@ -31024,37 +31701,56 @@
         "5G"
       ],
       "networks": [
+        "Access",
         "Airtel",
-        "Djezzy",
-        "Econet",
-        "Emtel",
+        "AirtelTigo",
+        "Etisalat",
+        "Free",
+        "Glo",
+        "IAM",
+        "INWI",
+        "OOREDOO TN",
+        "Only",
         "Orange",
         "Orange Morocco",
-        "SFR",
+        "Telkom",
+        "Telma",
         "Tunicell",
+        "Vodacom",
         "Vodafone",
-        "my.t"
+        "beMobile",
+        "tiGO"
       ],
       "networks_by_block": {
         "local": [
           "Orange"
         ],
         "regional": [
+          "Access",
           "Airtel",
-          "Djezzy",
-          "Econet",
-          "Emtel",
+          "AirtelTigo",
+          "Etisalat",
+          "Free",
+          "Glo",
+          "IAM",
+          "INWI",
+          "OOREDOO TN",
+          "Only",
+          "Orange",
           "Orange Morocco",
-          "SFR",
+          "Telkom",
+          "Telma",
           "Tunicell",
+          "Vodacom",
           "Vodafone",
-          "my.t"
+          "beMobile",
+          "tiGO"
         ],
         "daily": [
           "Orange"
         ]
       },
-      "networks_rows": 16,
+      "networks_rows": 18,
       "rows_total": 20,
       "fup_policies": [
         "500 Kbps",
@@ -31068,8 +31764,8 @@
         "с первого использования интернета",
         "с первого подключения к сети"
       ],
-      "topup_yes": 17,
-      "topup_no": 3,
+      "topup_yes": 18,
+      "topup_no": 2,
       "daily_reset_confirmed": false,
       "daily_reset_partial": false,
       "daily_throttle_continues": false,
@@ -31759,10 +32455,10 @@
       "iso": "SA",
       "name_ru": "Саудовская Аравия",
       "strategy": "LOCAL",
-      "local_count": 7,
+      "local_count": 8,
       "regional_count": 8,
       "daily_count": 6,
-      "total_count": 21,
+      "total_count": 22,
       "min_price_rub": 400,
       "max_price_rub": 10850,
       "validity_days_min": 0,
@@ -31824,9 +32520,9 @@
         },
         {
           "data_gb": 50,
-          "price_rub": 10850,
-          "validity_days": 180,
-          "kind": "regional"
+          "price_rub": 9650,
+          "validity_days": 30,
+          "kind": "local"
         }
       ],
       "all_purchasable_prices": [
@@ -31865,6 +32561,7 @@
         7550,
         8150,
         8600,
+        9650,
         10850,
         11200,
         11300,
@@ -31998,21 +32695,23 @@
         ]
       },
       "networks_rows": 20,
-      "rows_total": 21,
+      "rows_total": 22,
       "fup_policies": [
         "1 Mbps",
         "384 Kbps",
         "512 Kbps"
       ],
       "activation_policies": [
+        "first_data_usage",
         "installation",
         "unknown"
       ],
       "activation_labels": [
         "после установки eSIM",
+        "с первого использования интернета",
         "с первого подключения к сети"
       ],
-      "topup_yes": 20,
+      "topup_yes": 21,
       "topup_no": 1,
       "daily_reset_confirmed": false,
       "daily_reset_partial": false,
@@ -32747,7 +33446,6 @@
         60
       ],
       "speeds": [
-        "4G",
         "5G"
       ],
       "networks": [
@@ -32755,7 +33453,7 @@
         "DTAC",
         "M1",
         "Maxis",
-        "Starhub",
+        "StarHub",
         "TrueMove H",
         "U Mobile"
       ],
@@ -32773,7 +33471,7 @@
         ],
         "daily": [
           "M1",
-          "Starhub"
+          "StarHub"
         ]
       },
       "networks_rows": 12,
@@ -33771,9 +34469,9 @@
       "name_ru": "Сенегал",
       "strategy": "LOCAL",
       "local_count": 7,
-      "regional_count": 3,
+      "regional_count": 8,
       "daily_count": 6,
-      "total_count": 16,
+      "total_count": 21,
       "min_price_rub": 500,
       "max_price_rub": 8350,
       "validity_days_min": 0,
@@ -33835,6 +34533,7 @@
       ],
       "all_purchasable_prices": [
         500,
+        800,
         850,
         950,
         1100,
@@ -33843,9 +34542,11 @@
         1250,
         1700,
         1850,
+        1950,
         2000,
         2300,
         2350,
+        2700,
         2750,
         3000,
         3050,
@@ -33854,13 +34555,14 @@
         3500,
         4500,
         4600,
-        5050,
+        4900,
         5100,
         5550,
         5650,
         5750,
         6350,
         7200,
+        7600,
         7750,
         8350,
         9350,
@@ -33902,22 +34604,61 @@
         30
       ],
       "speeds": [
-        "4G"
+        "4G",
+        "4G/5G"
       ],
       "networks": [
-        "Free"
+        "Access",
+        "Airtel",
+        "AirtelTigo",
+        "Etisalat",
+        "Free",
+        "Glo",
+        "IAM",
+        "INWI",
+        "OOREDOO TN",
+        "Only",
+        "Orange",
+        "Orange Morocco",
+        "Telkom",
+        "Telma",
+        "Tunicell",
+        "Vodacom",
+        "Vodafone",
+        "beMobile",
+        "tiGO"
       ],
       "networks_by_block": {
         "local": [
           "Free"
         ],
-        "regional": [],
+        "regional": [
+          "Access",
+          "Airtel",
+          "AirtelTigo",
+          "Etisalat",
+          "Free",
+          "Glo",
+          "IAM",
+          "INWI",
+          "OOREDOO TN",
+          "Only",
+          "Orange",
+          "Orange Morocco",
+          "Telkom",
+          "Telma",
+          "Tunicell",
+          "Vodacom",
+          "Vodafone",
+          "beMobile",
+          "tiGO"
+        ],
         "daily": [
           "Free"
         ]
       },
-      "networks_rows": 13,
-      "rows_total": 16,
+      "networks_rows": 20,
+      "rows_total": 21,
       "fup_policies": [
         "1 Mbps",
         "512 Kbps"
@@ -33930,7 +34671,7 @@
         "с первого использования интернета",
         "с первого подключения к сети"
       ],
-      "topup_yes": 15,
+      "topup_yes": 20,
       "topup_no": 1,
       "daily_reset_confirmed": false,
       "daily_reset_partial": false,
@@ -33943,9 +34684,9 @@
       "name_ru": "Суринам",
       "strategy": "LOCAL",
       "local_count": 7,
-      "regional_count": 3,
+      "regional_count": 6,
       "daily_count": 5,
-      "total_count": 15,
+      "total_count": 18,
       "min_price_rub": 950,
       "max_price_rub": 12750,
       "validity_days_min": 0,
@@ -34012,12 +34753,14 @@
         2100,
         2150,
         2200,
+        2550,
         2650,
         2750,
         3000,
         3250,
         3750,
         4150,
+        4750,
         5200,
         5450,
         5600,
@@ -34030,6 +34773,7 @@
         10050,
         10400,
         10700,
+        11450,
         12750,
         14000,
         15050,
@@ -34081,7 +34825,7 @@
         ]
       },
       "networks_rows": 12,
-      "rows_total": 15,
+      "rows_total": 18,
       "fup_policies": [
         "1 Mbps",
         "384 Kbps",
@@ -34095,7 +34839,7 @@
         "с первого использования интернета",
         "с первого подключения к сети"
       ],
-      "topup_yes": 14,
+      "topup_yes": 17,
       "topup_no": 1,
       "daily_reset_confirmed": false,
       "daily_reset_partial": false,
@@ -34108,11 +34852,11 @@
       "name_ru": "Сальвадор",
       "strategy": "LOCAL",
       "local_count": 4,
-      "regional_count": 7,
+      "regional_count": 8,
       "daily_count": 1,
-      "total_count": 12,
+      "total_count": 13,
       "min_price_rub": 400,
-      "max_price_rub": 5600,
+      "max_price_rub": 21700,
       "validity_days_min": 0,
       "validity_days_max": 30,
       "volumes_gb": [
@@ -34122,7 +34866,8 @@
         3,
         5,
         10,
-        20
+        20,
+        50
       ],
       "has_unlimited": false,
       "regional_reach_max": 172,
@@ -34168,13 +34913,18 @@
           "price_rub": 5600,
           "validity_days": 30,
           "kind": "regional"
+        },
+        {
+          "data_gb": 50,
+          "price_rub": 21700,
+          "validity_days": 30,
+          "kind": "regional"
         }
       ],
       "all_purchasable_prices": [
         400,
         700,
         900,
-        1050,
         1250,
         1450,
         1900,
@@ -34186,7 +34936,8 @@
         5600,
         7600,
         11400,
-        21000
+        21000,
+        21700
       ],
       "term_days": [
         3,
@@ -34224,7 +34975,7 @@
         ]
       },
       "networks_rows": 5,
-      "rows_total": 12,
+      "rows_total": 13,
       "fup_policies": [
         "1 Mbps"
       ],
@@ -34236,7 +34987,7 @@
         "с первого использования интернета",
         "с первого подключения к сети"
       ],
-      "topup_yes": 12,
+      "topup_yes": 13,
       "topup_no": 0,
       "daily_reset_confirmed": false,
       "daily_reset_partial": false,
@@ -34575,7 +35326,7 @@
         },
         {
           "data_gb": 20,
-          "price_rub": 12600,
+          "price_rub": 11450,
           "validity_days": 30,
           "kind": "regional"
         }
@@ -34604,7 +35355,7 @@
         9900,
         10250,
         10750,
-        12600,
+        11450,
         12750,
         13650,
         18900,
@@ -34671,11 +35422,11 @@
       "name_ru": "Чад",
       "strategy": "LOCAL",
       "local_count": 7,
-      "regional_count": 7,
+      "regional_count": 8,
       "daily_count": 6,
-      "total_count": 20,
+      "total_count": 21,
       "min_price_rub": 800,
-      "max_price_rub": 10700,
+      "max_price_rub": 10450,
       "validity_days_min": 0,
       "validity_days_max": 30,
       "volumes_gb": [
@@ -34688,7 +35439,7 @@
         20
       ],
       "has_unlimited": false,
-      "regional_reach_max": 21,
+      "regional_reach_max": 23,
       "offers": [
         {
           "data_gb": 0,
@@ -34704,21 +35455,21 @@
         },
         {
           "data_gb": 2,
-          "price_rub": 1350,
+          "price_rub": 1200,
           "validity_days": 15,
-          "kind": "local"
+          "kind": "regional"
         },
         {
           "data_gb": 3,
-          "price_rub": 1900,
+          "price_rub": 1850,
           "validity_days": 15,
-          "kind": "local"
+          "kind": "regional"
         },
         {
           "data_gb": 5,
-          "price_rub": 2800,
+          "price_rub": 2700,
           "validity_days": 30,
-          "kind": "local"
+          "kind": "regional"
         },
         {
           "data_gb": 10,
@@ -34728,58 +35479,59 @@
         },
         {
           "data_gb": 20,
-          "price_rub": 10450,
+          "price_rub": 7600,
           "validity_days": 30,
-          "kind": "local"
+          "kind": "regional"
         }
       ],
       "all_purchasable_prices": [
         800,
-        850,
+        1200,
         1350,
         1600,
         1850,
         1900,
+        1950,
         2000,
-        2050,
         2550,
+        2700,
         2800,
         2850,
         2950,
         3150,
+        3250,
         3650,
         4200,
         4400,
+        4600,
         5050,
-        5200,
-        5550,
+        5150,
         5600,
-        5800,
+        5950,
         6550,
-        7200,
+        7250,
+        7350,
         7550,
-        8100,
-        8850,
+        7600,
+        9500,
         9950,
+        10000,
+        10250,
         10450,
-        10700,
-        11150,
-        11500,
         12050,
-        12400,
+        13300,
         13900,
+        14200,
+        14950,
         15850,
-        16050,
-        16750,
-        17150,
+        18400,
+        21250,
         22200,
-        25700,
+        27550,
         30700,
-        30850,
-        33300,
+        39150,
         46000,
-        47300,
-        61300,
+        50750,
         84800
       ],
       "term_days": [
@@ -34809,45 +35561,75 @@
         "4G/5G"
       ],
       "networks": [
+        "Access",
         "Airtel",
-        "Djezzy",
-        "Econet",
-        "Emtel",
+        "AirtelTigo",
+        "Etisalat",
+        "Free",
+        "Glo",
+        "IAM",
+        "INWI",
+        "OOREDOO TN",
+        "Only",
+        "Orange",
         "Orange Morocco",
-        "SFR",
+        "Telkom",
+        "Telma",
         "Tunicell",
+        "Vodacom",
         "Vodafone",
-        "my.t"
+        "beMobile",
+        "tiGO"
       ],
       "networks_by_block": {
         "local": [
           "Airtel"
         ],
         "regional": [
+          "Access",
           "Airtel",
-          "Djezzy",
-          "Econet",
-          "Emtel",
+          "AirtelTigo",
+          "Etisalat",
+          "Free",
+          "Glo",
+          "IAM",
+          "INWI",
+          "OOREDOO TN",
+          "Only",
+          "Orange",
           "Orange Morocco",
-          "SFR",
+          "Telkom",
+          "Telma",
           "Tunicell",
+          "Vodacom",
           "Vodafone",
-          "my.t"
+          "beMobile",
+          "tiGO"
         ],
         "daily": [
+          "Access",
           "Airtel",
-          "Djezzy",
-          "Econet",
-          "Emtel",
+          "AirtelTigo",
+          "Etisalat",
+          "Free",
+          "Glo",
+          "IAM",
+          "INWI",
+          "OOREDOO TN",
+          "Only",
+          "Orange",
           "Orange Morocco",
-          "SFR",
+          "Telkom",
+          "Telma",
           "Tunicell",
+          "Vodacom",
           "Vodafone",
-          "my.t"
+          "beMobile",
+          "tiGO"
         ]
       },
-      "networks_rows": 18,
-      "rows_total": 20,
+      "networks_rows": 19,
+      "rows_total": 21,
       "fup_policies": [
         "1 Mbps",
         "384 Kbps",
@@ -34861,7 +35643,7 @@
         "с первого использования интернета",
         "с первого подключения к сети"
       ],
-      "topup_yes": 17,
+      "topup_yes": 18,
       "topup_no": 3,
       "daily_reset_confirmed": false,
       "daily_reset_partial": false,
@@ -35929,7 +36711,7 @@
       "daily_count": 6,
       "total_count": 23,
       "min_price_rub": 150,
-      "max_price_rub": 3350,
+      "max_price_rub": 2900,
       "validity_days_min": 0,
       "validity_days_max": 180,
       "volumes_gb": [
@@ -35938,11 +36720,12 @@
         2,
         3,
         5,
+        7,
         10,
         12,
         15,
+        18,
         20,
-        25,
         50
       ],
       "has_unlimited": false,
@@ -35979,6 +36762,12 @@
           "kind": "local"
         },
         {
+          "data_gb": 7,
+          "price_rub": 1300,
+          "validity_days": 30,
+          "kind": "regional"
+        },
+        {
           "data_gb": 10,
           "price_rub": 650,
           "validity_days": 30,
@@ -35997,16 +36786,16 @@
           "kind": "regional"
         },
         {
+          "data_gb": 18,
+          "price_rub": 2700,
+          "validity_days": 30,
+          "kind": "regional"
+        },
+        {
           "data_gb": 20,
           "price_rub": 1050,
           "validity_days": 30,
           "kind": "local"
-        },
-        {
-          "data_gb": 25,
-          "price_rub": 3350,
-          "validity_days": 30,
-          "kind": "regional"
         },
         {
           "data_gb": 50,
@@ -36043,14 +36832,14 @@
         2250,
         2300,
         2350,
-        2400,
         2450,
         2550,
+        2700,
         2800,
+        2850,
         2900,
         2950,
         3000,
-        3350,
         3450,
         4050,
         4200,
@@ -36129,9 +36918,9 @@
       "name_ru": "Тринидад и Тобаго",
       "strategy": "LOCAL",
       "local_count": 7,
-      "regional_count": 3,
+      "regional_count": 6,
       "daily_count": 3,
-      "total_count": 13,
+      "total_count": 16,
       "min_price_rub": 1050,
       "max_price_rub": 14850,
       "validity_days_min": 0,
@@ -36186,9 +36975,9 @@
         },
         {
           "data_gb": 20,
-          "price_rub": 14850,
+          "price_rub": 11450,
           "validity_days": 30,
-          "kind": "local"
+          "kind": "regional"
         }
       ],
       "all_purchasable_prices": [
@@ -36197,12 +36986,14 @@
         1700,
         2450,
         2500,
+        2550,
         2650,
         2700,
         2850,
         3450,
         3750,
         4050,
+        4750,
         4800,
         4850,
         5600,
@@ -36213,6 +37004,7 @@
         7850,
         9950,
         10750,
+        11450,
         11750,
         14850,
         18300,
@@ -36255,7 +37047,7 @@
         ]
       },
       "networks_rows": 10,
-      "rows_total": 13,
+      "rows_total": 16,
       "fup_policies": [
         "512 Kbps"
       ],
@@ -36267,7 +37059,7 @@
         "с первого использования интернета",
         "с первого подключения к сети"
       ],
-      "topup_yes": 12,
+      "topup_yes": 15,
       "topup_no": 1,
       "daily_reset_confirmed": false,
       "daily_reset_partial": false,
@@ -36554,7 +37346,7 @@
       "daily_count": 6,
       "total_count": 20,
       "min_price_rub": 650,
-      "max_price_rub": 13350,
+      "max_price_rub": 11050,
       "validity_days_min": 0,
       "validity_days_max": 30,
       "volumes_gb": [
@@ -36614,18 +37406,18 @@
       ],
       "all_purchasable_prices": [
         650,
-        850,
+        800,
         1100,
+        1200,
         1450,
         1600,
         1750,
         1800,
-        1900,
-        2050,
+        1850,
+        1950,
         2350,
         2450,
         2650,
-        2850,
         2900,
         3000,
         3500,
@@ -36635,31 +37427,32 @@
         4450,
         4800,
         4950,
+        5950,
         6150,
         6700,
         6900,
-        7200,
         7400,
         7850,
         8200,
         9250,
+        9500,
         9650,
-        11500,
+        11050,
+        13300,
         13350,
         13600,
         13900,
-        16050,
+        17650,
+        18400,
         20000,
-        21300,
-        22200,
+        24700,
         25600,
-        29800,
-        33300,
+        27550,
+        34100,
         36850,
-        41200,
-        61300,
-        61800,
-        113850
+        50750,
+        51150,
+        94200
       ],
       "term_days": [
         3,
@@ -36688,15 +37481,24 @@
         "4G/5G"
       ],
       "networks": [
+        "Access",
         "Airtel",
-        "Djezzy",
-        "Econet",
-        "Emtel",
+        "AirtelTigo",
+        "Etisalat",
+        "Free",
+        "Glo",
+        "IAM",
+        "INWI",
+        "OOREDOO TN",
+        "Only",
+        "Orange",
         "Orange Morocco",
-        "SFR",
+        "Telkom",
+        "Telma",
         "Tunicell",
+        "Vodacom",
         "Vodafone",
-        "my.t",
+        "beMobile",
         "tiGO"
       ],
       "networks_by_block": {
@@ -36704,30 +37506,49 @@
           "tiGO"
         ],
         "regional": [
+          "Access",
           "Airtel",
-          "Djezzy",
-          "Econet",
-          "Emtel",
+          "AirtelTigo",
+          "Etisalat",
+          "Free",
+          "Glo",
+          "IAM",
+          "INWI",
+          "OOREDOO TN",
+          "Only",
+          "Orange",
           "Orange Morocco",
-          "SFR",
+          "Telkom",
+          "Telma",
           "Tunicell",
+          "Vodacom",
           "Vodafone",
-          "my.t"
+          "beMobile",
+          "tiGO"
         ],
         "daily": [
+          "Access",
           "Airtel",
-          "Djezzy",
-          "Econet",
-          "Emtel",
+          "AirtelTigo",
+          "Etisalat",
+          "Free",
+          "Glo",
+          "IAM",
+          "INWI",
+          "OOREDOO TN",
+          "Only",
+          "Orange",
           "Orange Morocco",
-          "SFR",
+          "Telkom",
+          "Telma",
           "Tunicell",
+          "Vodacom",
           "Vodafone",
-          "my.t",
+          "beMobile",
           "tiGO"
         ]
       },
-      "networks_rows": 12,
+      "networks_rows": 14,
       "rows_total": 20,
       "fup_policies": [
         "1 Mbps",
@@ -36744,8 +37565,8 @@
         "с первого использования интернета",
         "с первого подключения к сети"
       ],
-      "topup_yes": 14,
-      "topup_no": 6,
+      "topup_yes": 16,
+      "topup_no": 4,
       "daily_reset_confirmed": false,
       "daily_reset_partial": false,
       "daily_throttle_continues": false,
@@ -36760,8 +37581,8 @@
       "regional_count": 8,
       "daily_count": 6,
       "total_count": 21,
-      "min_price_rub": 850,
-      "max_price_rub": 11550,
+      "min_price_rub": 800,
+      "max_price_rub": 11050,
       "validity_days_min": 0,
       "validity_days_max": 30,
       "volumes_gb": [
@@ -36784,19 +37605,19 @@
         },
         {
           "data_gb": 1,
-          "price_rub": 850,
+          "price_rub": 800,
           "validity_days": 7,
-          "kind": "local"
+          "kind": "regional"
         },
         {
           "data_gb": 2,
-          "price_rub": 1400,
+          "price_rub": 1200,
           "validity_days": 15,
-          "kind": "local"
+          "kind": "regional"
         },
         {
           "data_gb": 3,
-          "price_rub": 1900,
+          "price_rub": 1850,
           "validity_days": 15,
           "kind": "regional"
         },
@@ -36820,54 +37641,54 @@
         }
       ],
       "all_purchasable_prices": [
+        800,
         850,
         1100,
+        1200,
         1350,
         1400,
-        1900,
+        1850,
+        1950,
         2050,
         2150,
         2200,
-        2250,
         2650,
         2700,
-        2850,
+        2750,
         3000,
-        3200,
-        3550,
+        3250,
         3750,
+        3800,
         4200,
-        4450,
+        4600,
+        5150,
+        5250,
         5500,
-        5550,
         5600,
-        5650,
+        5950,
         6150,
-        7200,
-        7850,
-        8850,
-        9250,
+        7250,
+        7350,
+        7900,
+        9500,
+        10000,
         10250,
         10750,
-        10850,
-        11500,
-        11550,
-        12400,
-        16050,
-        16300,
-        17000,
-        17150,
-        18450,
-        22200,
-        25700,
-        25850,
-        30000,
-        33300,
-        35700,
-        47300,
-        53550,
-        61300,
-        98650
+        11050,
+        13300,
+        14200,
+        14500,
+        14950,
+        17650,
+        18400,
+        21250,
+        24700,
+        27550,
+        34100,
+        39150,
+        50750,
+        51150,
+        94200
       ],
       "term_days": [
         3,
@@ -36896,44 +37717,74 @@
         "5G"
       ],
       "networks": [
+        "Access",
         "Airtel",
-        "Djezzy",
-        "Econet",
-        "Emtel",
+        "AirtelTigo",
+        "Etisalat",
+        "Free",
+        "Glo",
+        "IAM",
+        "INWI",
+        "OOREDOO TN",
+        "Only",
+        "Orange",
         "Orange Morocco",
-        "SFR",
+        "Telkom",
+        "Telma",
         "Tunicell",
+        "Vodacom",
         "Vodafone",
-        "my.t"
+        "beMobile",
+        "tiGO"
       ],
       "networks_by_block": {
         "local": [
           "Airtel"
         ],
         "regional": [
+          "Access",
           "Airtel",
-          "Djezzy",
-          "Econet",
-          "Emtel",
+          "AirtelTigo",
+          "Etisalat",
+          "Free",
+          "Glo",
+          "IAM",
+          "INWI",
+          "OOREDOO TN",
+          "Only",
+          "Orange",
           "Orange Morocco",
-          "SFR",
+          "Telkom",
+          "Telma",
           "Tunicell",
+          "Vodacom",
           "Vodafone",
-          "my.t"
+          "beMobile",
+          "tiGO"
         ],
         "daily": [
+          "Access",
           "Airtel",
-          "Djezzy",
-          "Econet",
-          "Emtel",
+          "AirtelTigo",
+          "Etisalat",
+          "Free",
+          "Glo",
+          "IAM",
+          "INWI",
+          "OOREDOO TN",
+          "Only",
+          "Orange",
           "Orange Morocco",
-          "SFR",
+          "Telkom",
+          "Telma",
           "Tunicell",
+          "Vodacom",
           "Vodafone",
-          "my.t"
+          "beMobile",
+          "tiGO"
         ]
       },
-      "networks_rows": 15,
+      "networks_rows": 17,
       "rows_total": 21,
       "fup_policies": [
         "1 Mbps",
@@ -36950,12 +37801,12 @@
         "с первого использования интернета",
         "с первого подключения к сети"
       ],
-      "topup_yes": 15,
-      "topup_no": 6,
+      "topup_yes": 17,
+      "topup_no": 4,
       "daily_reset_confirmed": false,
       "daily_reset_partial": false,
       "daily_throttle_continues": false,
-      "min_volume_price_rub": 850,
+      "min_volume_price_rub": 800,
       "min_daily_price_rub": 1350
     },
     "usa": {
@@ -37899,7 +38750,7 @@
         },
         {
           "data_gb": 20,
-          "price_rub": 12600,
+          "price_rub": 11450,
           "validity_days": 30,
           "kind": "regional"
         }
@@ -37926,8 +38777,8 @@
         7950,
         9350,
         9500,
+        11450,
         11600,
-        12600,
         13100,
         14250,
         15550,
@@ -38180,7 +39031,7 @@
       "daily_count": 3,
       "total_count": 18,
       "min_price_rub": 950,
-      "max_price_rub": 12600,
+      "max_price_rub": 11450,
       "validity_days_min": 0,
       "validity_days_max": 30,
       "volumes_gb": [
@@ -38267,7 +39118,7 @@
         10050,
         10150,
         11250,
-        12600,
+        11450,
         15050,
         15800,
         27700
@@ -39390,11 +40241,11 @@
       "name_ru": "ЮАР",
       "strategy": "LOCAL",
       "local_count": 7,
-      "regional_count": 3,
+      "regional_count": 8,
       "daily_count": 5,
-      "total_count": 15,
+      "total_count": 20,
       "min_price_rub": 250,
-      "max_price_rub": 6550,
+      "max_price_rub": 7600,
       "validity_days_min": 0,
       "validity_days_max": 30,
       "volumes_gb": [
@@ -39464,30 +40315,34 @@
         450,
         550,
         700,
+        800,
         900,
         950,
         1100,
+        1200,
         1300,
         1550,
         1800,
         1850,
+        1950,
         2200,
         2300,
-        2350,
         2450,
         2550,
+        2700,
         3050,
         3100,
         3350,
         3750,
         4200,
         4350,
-        5050,
+        4900,
         5550,
         6000,
         6200,
         6300,
         6550,
+        7600,
         8800,
         9000,
         11600,
@@ -39519,12 +40374,30 @@
         30
       ],
       "speeds": [
-        "3G/4G/5G"
+        "3G/4G/5G",
+        "4G/5G"
       ],
       "networks": [
+        "Access",
+        "Airtel",
+        "AirtelTigo",
         "Cell C",
+        "Etisalat",
+        "Free",
+        "Glo",
+        "IAM",
+        "INWI",
+        "OOREDOO TN",
+        "Only",
+        "Orange",
+        "Orange Morocco",
         "Telkom",
-        "Vodacom"
+        "Telma",
+        "Tunicell",
+        "Vodacom",
+        "Vodafone",
+        "beMobile",
+        "tiGO"
       ],
       "networks_by_block": {
         "local": [
@@ -39532,15 +40405,35 @@
           "Telkom",
           "Vodacom"
         ],
-        "regional": [],
+        "regional": [
+          "Access",
+          "Airtel",
+          "AirtelTigo",
+          "Etisalat",
+          "Free",
+          "Glo",
+          "IAM",
+          "INWI",
+          "OOREDOO TN",
+          "Only",
+          "Orange",
+          "Orange Morocco",
+          "Telkom",
+          "Telma",
+          "Tunicell",
+          "Vodacom",
+          "Vodafone",
+          "beMobile",
+          "tiGO"
+        ],
         "daily": [
           "Cell C",
           "Telkom",
           "Vodacom"
         ]
       },
-      "networks_rows": 11,
-      "rows_total": 15,
+      "networks_rows": 18,
+      "rows_total": 20,
       "fup_policies": [
         "512 Kbps"
       ],
@@ -39552,7 +40445,7 @@
         "с первого использования интернета",
         "с первого подключения к сети"
       ],
-      "topup_yes": 14,
+      "topup_yes": 19,
       "topup_no": 1,
       "daily_reset_confirmed": false,
       "daily_reset_partial": false,
@@ -39565,11 +40458,11 @@
       "name_ru": "Замбия",
       "strategy": "LOCAL",
       "local_count": 7,
-      "regional_count": 7,
+      "regional_count": 8,
       "daily_count": 6,
-      "total_count": 20,
+      "total_count": 21,
       "min_price_rub": 800,
-      "max_price_rub": 10700,
+      "max_price_rub": 9950,
       "validity_days_min": 0,
       "validity_days_max": 30,
       "volumes_gb": [
@@ -39582,7 +40475,7 @@
         20
       ],
       "has_unlimited": false,
-      "regional_reach_max": 21,
+      "regional_reach_max": 23,
       "offers": [
         {
           "data_gb": 0,
@@ -39598,21 +40491,21 @@
         },
         {
           "data_gb": 2,
-          "price_rub": 1300,
+          "price_rub": 1200,
           "validity_days": 15,
-          "kind": "local"
+          "kind": "regional"
         },
         {
           "data_gb": 3,
-          "price_rub": 1900,
+          "price_rub": 1850,
           "validity_days": 15,
-          "kind": "local"
+          "kind": "regional"
         },
         {
           "data_gb": 5,
-          "price_rub": 2800,
+          "price_rub": 2700,
           "validity_days": 30,
-          "kind": "local"
+          "kind": "regional"
         },
         {
           "data_gb": 10,
@@ -39622,57 +40515,58 @@
         },
         {
           "data_gb": 20,
-          "price_rub": 8450,
+          "price_rub": 7600,
           "validity_days": 30,
-          "kind": "local"
+          "kind": "regional"
         }
       ],
       "all_purchasable_prices": [
         800,
-        850,
+        1200,
         1300,
         1500,
         1850,
         1900,
+        1950,
         2000,
-        2050,
         2400,
+        2700,
         2800,
         2850,
         2950,
         3000,
+        3250,
         3650,
         4150,
         4200,
+        4600,
         5050,
-        5200,
-        5550,
-        5800,
+        5150,
+        5950,
         6200,
-        7200,
+        7250,
+        7350,
         7550,
-        8100,
+        7600,
         8450,
-        8850,
+        9500,
         9950,
-        10700,
-        11150,
+        10000,
+        10250,
         11350,
-        11500,
-        12400,
+        13300,
         13900,
+        14200,
+        14950,
         15850,
-        16050,
-        16750,
-        17150,
+        18400,
+        21250,
         22200,
-        25700,
+        27550,
         30700,
-        30850,
-        33300,
+        39150,
         46000,
-        47300,
-        61300,
+        50750,
         84800
       ],
       "term_days": [
@@ -39702,45 +40596,75 @@
         "4G/5G"
       ],
       "networks": [
+        "Access",
         "Airtel",
-        "Djezzy",
-        "Econet",
-        "Emtel",
+        "AirtelTigo",
+        "Etisalat",
+        "Free",
+        "Glo",
+        "IAM",
+        "INWI",
+        "OOREDOO TN",
+        "Only",
+        "Orange",
         "Orange Morocco",
-        "SFR",
+        "Telkom",
+        "Telma",
         "Tunicell",
+        "Vodacom",
         "Vodafone",
-        "my.t"
+        "beMobile",
+        "tiGO"
       ],
       "networks_by_block": {
         "local": [
           "Airtel"
         ],
         "regional": [
+          "Access",
           "Airtel",
-          "Djezzy",
-          "Econet",
-          "Emtel",
+          "AirtelTigo",
+          "Etisalat",
+          "Free",
+          "Glo",
+          "IAM",
+          "INWI",
+          "OOREDOO TN",
+          "Only",
+          "Orange",
           "Orange Morocco",
-          "SFR",
+          "Telkom",
+          "Telma",
           "Tunicell",
+          "Vodacom",
           "Vodafone",
-          "my.t"
+          "beMobile",
+          "tiGO"
         ],
         "daily": [
+          "Access",
           "Airtel",
-          "Djezzy",
-          "Econet",
-          "Emtel",
+          "AirtelTigo",
+          "Etisalat",
+          "Free",
+          "Glo",
+          "IAM",
+          "INWI",
+          "OOREDOO TN",
+          "Only",
+          "Orange",
           "Orange Morocco",
-          "SFR",
+          "Telkom",
+          "Telma",
           "Tunicell",
+          "Vodacom",
           "Vodafone",
-          "my.t"
+          "beMobile",
+          "tiGO"
         ]
       },
-      "networks_rows": 18,
-      "rows_total": 20,
+      "networks_rows": 19,
+      "rows_total": 21,
       "fup_policies": [
         "1 Mbps",
         "384 Kbps",
@@ -39754,7 +40678,7 @@
         "с первого использования интернета",
         "с первого подключения к сети"
       ],
-      "topup_yes": 17,
+      "topup_yes": 18,
       "topup_no": 3,
       "daily_reset_confirmed": false,
       "daily_reset_partial": false,
