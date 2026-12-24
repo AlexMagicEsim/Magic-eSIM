@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T15:01:49.470Z",
+  "generated_at": "2026-12-24T18:52:32.205Z",
   "source": "production-public-api",
-  "package_count": 2445,
+  "package_count": 2444,
   "packages": [
     {
       "package_id": "0010f663-ee62-495f-989b-3fbefe130366",
@@ -89059,37 +89059,6 @@
       ]
     },
     {
-      "package_id": "a7145020-eef5-47a6-8b06-beddadf52251",
-      "name": "Colombia 10 GB",
-      "country_code": "CO",
-      "region": "CO",
-      "coverage_country_codes": [
-        "CO"
-      ],
-      "coverage_flags": "🇨🇴",
-      "data_gb": 10,
-      "validity_days": 30,
-      "price": 3100,
-      "networks": [],
-      "network_technologies": [
-        "4G"
-      ],
-      "speed": "",
-      "speed_note": "Full data speeds - no daily limits, no throttling",
-      "fup_policy": "",
-      "hotspot_supported": true,
-      "activation_policy": "first_data_usage",
-      "topup_available": true,
-      "ip_export": [],
-      "plan_type": "FIXED_VOLUME",
-      "daily_gb": null,
-      "daily_term_mode": null,
-      "daily_throttle_label": null,
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": []
-    },
-    {
       "package_id": "a7176a22-6a3b-41b2-870c-d27cebdc45a1",
       "name": "Central Asia (4 areas) 20GB 30Days",
       "country_code": "CA-4",
@@ -138870,7 +138839,6 @@
           "20783d6b-4259-4d5e-82e3-bd73fe49c617",
           "f8b68abc-5cc1-47dd-95f5-7de478b4a415",
           "a1d2ba76-c457-4485-9a07-8641a575fee3",
-          "a7145020-eef5-47a6-8b06-beddadf52251",
           "437998fc-8da7-4c01-b4b5-2e1d10b783a6"
         ],
         "regional": [
@@ -138889,7 +138857,7 @@
           "95a47633-59b6-485d-8cac-38f14079516c",
           "c2eca32c-211d-466b-bad1-ad75217f5109"
         ],
-        "best": "a7145020-eef5-47a6-8b06-beddadf52251"
+        "best": "437998fc-8da7-4c01-b4b5-2e1d10b783a6"
       },
       "CR": {
         "local": [
