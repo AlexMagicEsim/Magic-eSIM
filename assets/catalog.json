@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T12:01:40.438Z",
+  "generated_at": "2026-12-24T15:01:49.470Z",
   "source": "production-public-api",
-  "package_count": 2451,
+  "package_count": 2445,
   "packages": [
     {
       "package_id": "0010f663-ee62-495f-989b-3fbefe130366",
@@ -45541,77 +45541,6 @@
       "sellable_days": []
     },
     {
-      "package_id": "562cf31c-0722-41fc-8ebc-548b50c935c6",
-      "name": "Uganda 10GB/Day",
-      "country_code": "UG",
-      "region": "UG",
-      "coverage_country_codes": [
-        "UG"
-      ],
-      "coverage_flags": "🇺🇬",
-      "data_gb": 0,
-      "validity_days": null,
-      "price": 4050,
-      "networks": [
-        {
-          "operator": "Airtel",
-          "type": "5G"
-        }
-      ],
-      "network_technologies": [
-        "5G"
-      ],
-      "speed": "5G",
-      "speed_note": "",
-      "fup_policy": "384 Kbps",
-      "hotspot_supported": null,
-      "activation_policy": "unknown",
-      "topup_available": true,
-      "ip_export": [
-        "SG"
-      ],
-      "plan_type": "DAILY",
-      "daily_gb": 10,
-      "daily_term_mode": "PER_DAY",
-      "daily_throttle_label": "384 Kbps",
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": [
-        3,
-        5,
-        7,
-        10,
-        15,
-        30
-      ],
-      "term_prices": [
-        {
-          "days": 3,
-          "price": 11550
-        },
-        {
-          "days": 5,
-          "price": 18450
-        },
-        {
-          "days": 7,
-          "price": 25850
-        },
-        {
-          "days": 10,
-          "price": 35700
-        },
-        {
-          "days": 15,
-          "price": 53550
-        },
-        {
-          "days": 30,
-          "price": 98650
-        }
-      ]
-    },
-    {
       "package_id": "563372a3-9a2a-4019-b107-add949745b49",
       "name": "Nicaragua 1GB/Day",
       "country_code": "NI",
@@ -45832,81 +45761,6 @@
       "daily_throttle_continues": false,
       "daily_reset_confirmed": false,
       "sellable_days": []
-    },
-    {
-      "package_id": "566584e6-7905-4821-b73d-49e7e0206bdc",
-      "name": "Botswana 10GB/Day",
-      "country_code": "BW",
-      "region": "BW",
-      "coverage_country_codes": [
-        "BW"
-      ],
-      "coverage_flags": "🇧🇼",
-      "data_gb": 0,
-      "validity_days": null,
-      "price": 4750,
-      "networks": [
-        {
-          "operator": "beMobile",
-          "type": "4G"
-        },
-        {
-          "operator": "Orange",
-          "type": "4G"
-        }
-      ],
-      "network_technologies": [
-        "4G"
-      ],
-      "speed": "4G",
-      "speed_note": "",
-      "fup_policy": "384 Kbps",
-      "hotspot_supported": null,
-      "activation_policy": "unknown",
-      "topup_available": true,
-      "ip_export": [
-        "UK"
-      ],
-      "plan_type": "DAILY",
-      "daily_gb": 10,
-      "daily_term_mode": "PER_DAY",
-      "daily_throttle_label": "384 Kbps",
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": [
-        3,
-        5,
-        7,
-        10,
-        15,
-        30
-      ],
-      "term_prices": [
-        {
-          "days": 3,
-          "price": 13650
-        },
-        {
-          "days": 5,
-          "price": 21800
-        },
-        {
-          "days": 7,
-          "price": 30550
-        },
-        {
-          "days": 10,
-          "price": 42200
-        },
-        {
-          "days": 15,
-          "price": 63300
-        },
-        {
-          "days": 30,
-          "price": 116600
-        }
-      ]
     },
     {
       "package_id": "56a57c7d-ca3d-4816-bf83-295e25d3edcc",
@@ -66446,6 +66300,248 @@
       "sellable_days": []
     },
     {
+      "package_id": "7dd7123d-e9d9-4f74-bc34-7ad9f59cf5f5",
+      "name": "Africa (23 areas) 10GB/Day",
+      "country_code": "AF-23",
+      "region": "CD,GH,EG,CG,BF,CI,TZ,ZA,MW,TD,UG,ZM,RE,MA,BW,NE,NG,GA,KE,TN,MG,SN,ML",
+      "coverage_country_codes": [
+        "CD",
+        "GH",
+        "EG",
+        "CG",
+        "BF",
+        "CI",
+        "TZ",
+        "ZA",
+        "MW",
+        "TD",
+        "UG",
+        "ZM",
+        "RE",
+        "MA",
+        "BW",
+        "NE",
+        "NG",
+        "GA",
+        "KE",
+        "TN",
+        "MG",
+        "SN",
+        "ML"
+      ],
+      "coverage_flags": "🇨🇩 🇬🇭 🇪🇬 🇨🇬 🇧🇫 🇨🇮 🇹🇿 🇿🇦 🇲🇼 🇹🇩 🇺🇬 🇿🇲 🇷🇪 🇲🇦 🇧🇼 🇳🇪 🇳🇬 🇬🇦 🇰🇪 🇹🇳 🇲🇬 🇸🇳 🇲🇱",
+      "data_gb": 0,
+      "validity_days": null,
+      "price": 3850,
+      "networks": [
+        {
+          "operator": "Orange",
+          "type": "4G"
+        },
+        {
+          "operator": "beMobile",
+          "type": "4G"
+        },
+        {
+          "operator": "Orange",
+          "type": "4G"
+        },
+        {
+          "operator": "Airtel",
+          "type": "4G"
+        },
+        {
+          "operator": "Orange",
+          "type": "4G"
+        },
+        {
+          "operator": "Airtel",
+          "type": "4G"
+        },
+        {
+          "operator": "Orange",
+          "type": "5G"
+        },
+        {
+          "operator": "Etisalat",
+          "type": "5G"
+        },
+        {
+          "operator": "Vodafone",
+          "type": "5G"
+        },
+        {
+          "operator": "Airtel",
+          "type": "4G"
+        },
+        {
+          "operator": "AirtelTigo",
+          "type": "4G"
+        },
+        {
+          "operator": "Airtel",
+          "type": "5G"
+        },
+        {
+          "operator": "Airtel",
+          "type": "4G"
+        },
+        {
+          "operator": "Telma",
+          "type": "4G"
+        },
+        {
+          "operator": "Airtel",
+          "type": "4G"
+        },
+        {
+          "operator": "Access",
+          "type": "4G"
+        },
+        {
+          "operator": "Orange",
+          "type": "4G"
+        },
+        {
+          "operator": "Orange Morocco",
+          "type": "5G"
+        },
+        {
+          "operator": "INWI",
+          "type": "5G"
+        },
+        {
+          "operator": "IAM",
+          "type": "5G"
+        },
+        {
+          "operator": "Airtel",
+          "type": "4G"
+        },
+        {
+          "operator": "Airtel",
+          "type": "5G"
+        },
+        {
+          "operator": "Glo",
+          "type": "4G"
+        },
+        {
+          "operator": "Airtel",
+          "type": "4G"
+        },
+        {
+          "operator": "Orange",
+          "type": "5G"
+        },
+        {
+          "operator": "Only",
+          "type": "5G"
+        },
+        {
+          "operator": "Orange",
+          "type": "5G"
+        },
+        {
+          "operator": "Free",
+          "type": "4G"
+        },
+        {
+          "operator": "Telkom",
+          "type": "4G"
+        },
+        {
+          "operator": "Vodacom",
+          "type": "5G"
+        },
+        {
+          "operator": "Airtel",
+          "type": "5G"
+        },
+        {
+          "operator": "Vodacom",
+          "type": "5G"
+        },
+        {
+          "operator": "tiGO",
+          "type": "4G"
+        },
+        {
+          "operator": "Orange",
+          "type": "5G"
+        },
+        {
+          "operator": "OOREDOO TN",
+          "type": "5G"
+        },
+        {
+          "operator": "Tunicell",
+          "type": "4G"
+        },
+        {
+          "operator": "Airtel",
+          "type": "5G"
+        },
+        {
+          "operator": "Airtel",
+          "type": "5G"
+        }
+      ],
+      "network_technologies": [
+        "4G",
+        "5G"
+      ],
+      "speed": "4G/5G",
+      "speed_note": "",
+      "fup_policy": "384 Kbps",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "UK"
+      ],
+      "plan_type": "DAILY",
+      "daily_gb": 10,
+      "daily_term_mode": "PER_DAY",
+      "daily_throttle_label": "384 Kbps",
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": [
+        3,
+        5,
+        7,
+        10,
+        15,
+        30
+      ],
+      "term_prices": [
+        {
+          "days": 3,
+          "price": 11050
+        },
+        {
+          "days": 5,
+          "price": 17650
+        },
+        {
+          "days": 7,
+          "price": 24700
+        },
+        {
+          "days": 10,
+          "price": 34100
+        },
+        {
+          "days": 15,
+          "price": 51150
+        },
+        {
+          "days": 30,
+          "price": 94200
+        }
+      ]
+    },
+    {
       "package_id": "7df8b7ca-7cd1-486d-9324-a9785a11444e",
       "name": "Nicaragua 3GB/Day FUP1Mbps",
       "country_code": "NI",
@@ -69975,77 +70071,6 @@
         {
           "days": 30,
           "price": 9850
-        }
-      ]
-    },
-    {
-      "package_id": "8472b1b8-04f4-4280-b3ab-5b22ec88179a",
-      "name": "Gabon 10GB/Day",
-      "country_code": "GA",
-      "region": "GA",
-      "coverage_country_codes": [
-        "GA"
-      ],
-      "coverage_flags": "🇬🇦",
-      "data_gb": 0,
-      "validity_days": null,
-      "price": 3950,
-      "networks": [
-        {
-          "operator": "Airtel",
-          "type": "4G"
-        }
-      ],
-      "network_technologies": [
-        "4G"
-      ],
-      "speed": "4G",
-      "speed_note": "",
-      "fup_policy": "384 Kbps",
-      "hotspot_supported": null,
-      "activation_policy": "unknown",
-      "topup_available": true,
-      "ip_export": [
-        "SG"
-      ],
-      "plan_type": "DAILY",
-      "daily_gb": 10,
-      "daily_term_mode": "PER_DAY",
-      "daily_throttle_label": "384 Kbps",
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": [
-        3,
-        5,
-        7,
-        10,
-        15,
-        30
-      ],
-      "term_prices": [
-        {
-          "days": 3,
-          "price": 11350
-        },
-        {
-          "days": 5,
-          "price": 18050
-        },
-        {
-          "days": 7,
-          "price": 25300
-        },
-        {
-          "days": 10,
-          "price": 34950
-        },
-        {
-          "days": 15,
-          "price": 52400
-        },
-        {
-          "days": 30,
-          "price": 96550
         }
       ]
     },
@@ -83652,77 +83677,6 @@
         {
           "days": 30,
           "price": 8800
-        }
-      ]
-    },
-    {
-      "package_id": "9d550eb4-da91-4b91-a1d2-c35b13041240",
-      "name": "Republic of the Congo 10GB/Day",
-      "country_code": "CG",
-      "region": "CG",
-      "coverage_country_codes": [
-        "CG"
-      ],
-      "coverage_flags": "🇨🇬",
-      "data_gb": 0,
-      "validity_days": null,
-      "price": 4250,
-      "networks": [
-        {
-          "operator": "Airtel",
-          "type": "4G"
-        }
-      ],
-      "network_technologies": [
-        "4G"
-      ],
-      "speed": "4G",
-      "speed_note": "",
-      "fup_policy": "384 Kbps",
-      "hotspot_supported": null,
-      "activation_policy": "unknown",
-      "topup_available": true,
-      "ip_export": [
-        "UK"
-      ],
-      "plan_type": "DAILY",
-      "daily_gb": 10,
-      "daily_term_mode": "PER_DAY",
-      "daily_throttle_label": "384 Kbps",
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": [
-        3,
-        5,
-        7,
-        10,
-        15,
-        30
-      ],
-      "term_prices": [
-        {
-          "days": 3,
-          "price": 12200
-        },
-        {
-          "days": 5,
-          "price": 19450
-        },
-        {
-          "days": 7,
-          "price": 27250
-        },
-        {
-          "days": 10,
-          "price": 37650
-        },
-        {
-          "days": 15,
-          "price": 56450
-        },
-        {
-          "days": 30,
-          "price": 104050
         }
       ]
     },
@@ -97705,77 +97659,6 @@
       "sellable_days": []
     },
     {
-      "package_id": "b6f126f8-2228-4665-9ef3-7d592d76a5fd",
-      "name": "Democratic Republic of the Congo 10GB/Day",
-      "country_code": "CD",
-      "region": "CD",
-      "coverage_country_codes": [
-        "CD"
-      ],
-      "coverage_flags": "🇨🇩",
-      "data_gb": 0,
-      "validity_days": null,
-      "price": 4550,
-      "networks": [
-        {
-          "operator": "Airtel",
-          "type": "5G"
-        }
-      ],
-      "network_technologies": [
-        "5G"
-      ],
-      "speed": "5G",
-      "speed_note": "",
-      "fup_policy": "384 Kbps",
-      "hotspot_supported": null,
-      "activation_policy": "unknown",
-      "topup_available": true,
-      "ip_export": [
-        "SG"
-      ],
-      "plan_type": "DAILY",
-      "daily_gb": 10,
-      "daily_term_mode": "PER_DAY",
-      "daily_throttle_label": "384 Kbps",
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": [
-        3,
-        5,
-        7,
-        10,
-        15,
-        30
-      ],
-      "term_prices": [
-        {
-          "days": 3,
-          "price": 13050
-        },
-        {
-          "days": 5,
-          "price": 20850
-        },
-        {
-          "days": 7,
-          "price": 29150
-        },
-        {
-          "days": 10,
-          "price": 40300
-        },
-        {
-          "days": 15,
-          "price": 60400
-        },
-        {
-          "days": 30,
-          "price": 111300
-        }
-      ]
-    },
-    {
       "package_id": "b6f8eead-93fe-41d0-9406-61e76e02097d",
       "name": "Dominica 3GB 15Days",
       "country_code": "DM",
@@ -98680,77 +98563,6 @@
       "daily_throttle_continues": false,
       "daily_reset_confirmed": false,
       "sellable_days": []
-    },
-    {
-      "package_id": "b8ecb7de-31ed-4fc8-afcb-9681c6608c48",
-      "name": "Niger 10GB/Day",
-      "country_code": "NE",
-      "region": "NE",
-      "coverage_country_codes": [
-        "NE"
-      ],
-      "coverage_flags": "🇳🇪",
-      "data_gb": 0,
-      "validity_days": null,
-      "price": 4500,
-      "networks": [
-        {
-          "operator": "Airtel",
-          "type": "4G"
-        }
-      ],
-      "network_technologies": [
-        "4G"
-      ],
-      "speed": "4G",
-      "speed_note": "",
-      "fup_policy": "384 Kbps",
-      "hotspot_supported": null,
-      "activation_policy": "unknown",
-      "topup_available": true,
-      "ip_export": [
-        "SG"
-      ],
-      "plan_type": "DAILY",
-      "daily_gb": 10,
-      "daily_term_mode": "PER_DAY",
-      "daily_throttle_label": "384 Kbps",
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": [
-        3,
-        5,
-        7,
-        10,
-        15,
-        30
-      ],
-      "term_prices": [
-        {
-          "days": 3,
-          "price": 13000
-        },
-        {
-          "days": 5,
-          "price": 20700
-        },
-        {
-          "days": 7,
-          "price": 29000
-        },
-        {
-          "days": 10,
-          "price": 40050
-        },
-        {
-          "days": 15,
-          "price": 60050
-        },
-        {
-          "days": 30,
-          "price": 110650
-        }
-      ]
     },
     {
       "package_id": "b91a7331-5a88-4d3d-8cc1-a4c56b998788",
@@ -119342,77 +119154,6 @@
       ]
     },
     {
-      "package_id": "dc88365a-d1f2-4310-b436-4c0905006b3a",
-      "name": "Burkina Faso 10GB/Day",
-      "country_code": "BF",
-      "region": "BF",
-      "coverage_country_codes": [
-        "BF"
-      ],
-      "coverage_flags": "🇧🇫",
-      "data_gb": 0,
-      "validity_days": null,
-      "price": 5100,
-      "networks": [
-        {
-          "operator": "Orange",
-          "type": "4G"
-        }
-      ],
-      "network_technologies": [
-        "4G"
-      ],
-      "speed": "4G",
-      "speed_note": "",
-      "fup_policy": "384 Kbps",
-      "hotspot_supported": null,
-      "activation_policy": "unknown",
-      "topup_available": true,
-      "ip_export": [
-        "UK"
-      ],
-      "plan_type": "DAILY",
-      "daily_gb": 10,
-      "daily_term_mode": "PER_DAY",
-      "daily_throttle_label": "384 Kbps",
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": [
-        3,
-        5,
-        7,
-        10,
-        15,
-        30
-      ],
-      "term_prices": [
-        {
-          "days": 3,
-          "price": 14650
-        },
-        {
-          "days": 5,
-          "price": 23350
-        },
-        {
-          "days": 7,
-          "price": 32700
-        },
-        {
-          "days": 10,
-          "price": 45150
-        },
-        {
-          "days": 15,
-          "price": 67750
-        },
-        {
-          "days": 30,
-          "price": 124800
-        }
-      ]
-    },
-    {
       "package_id": "dc8e1ee0-c010-44d3-9b04-8767a90ab45b",
       "name": "Slovakia 50GB 180Days",
       "country_code": "SK",
@@ -138541,7 +138282,7 @@
           "69835543-2a82-446d-a360-13d8de5008e5",
           "2666530d-8630-4191-81e2-ca04e9fc67b8",
           "6220fb9f-b2df-477e-8f12-996fe655efcf",
-          "dc88365a-d1f2-4310-b436-4c0905006b3a"
+          "7dd7123d-e9d9-4f74-bc34-7ad9f59cf5f5"
         ],
         "best": "535d7370-6efa-4a34-a3f0-1f11c1e68166"
       },
@@ -138869,7 +138610,7 @@
           "69835543-2a82-446d-a360-13d8de5008e5",
           "2666530d-8630-4191-81e2-ca04e9fc67b8",
           "6220fb9f-b2df-477e-8f12-996fe655efcf",
-          "566584e6-7905-4821-b73d-49e7e0206bdc"
+          "7dd7123d-e9d9-4f74-bc34-7ad9f59cf5f5"
         ],
         "best": "2fe2f58b-c0ed-4f24-b761-0f35c49e8a15"
       },
@@ -138930,7 +138671,7 @@
           "8c060b28-480e-4c75-bd19-53022cac8d82",
           "2666530d-8630-4191-81e2-ca04e9fc67b8",
           "6220fb9f-b2df-477e-8f12-996fe655efcf",
-          "b6f126f8-2228-4665-9ef3-7d592d76a5fd"
+          "7dd7123d-e9d9-4f74-bc34-7ad9f59cf5f5"
         ],
         "best": "1db8b4f3-7d31-4fca-82f2-d3c1c81f208e"
       },
@@ -138970,7 +138711,7 @@
           "69835543-2a82-446d-a360-13d8de5008e5",
           "2666530d-8630-4191-81e2-ca04e9fc67b8",
           "6220fb9f-b2df-477e-8f12-996fe655efcf",
-          "9d550eb4-da91-4b91-a1d2-c35b13041240"
+          "7dd7123d-e9d9-4f74-bc34-7ad9f59cf5f5"
         ],
         "best": "196b3a83-394b-477f-8116-b4f1c1dbb7d9"
       },
@@ -139028,7 +138769,8 @@
           "f6933172-a410-48e7-9a65-c98c6f71b65e",
           "69835543-2a82-446d-a360-13d8de5008e5",
           "2666530d-8630-4191-81e2-ca04e9fc67b8",
-          "6220fb9f-b2df-477e-8f12-996fe655efcf"
+          "6220fb9f-b2df-477e-8f12-996fe655efcf",
+          "7dd7123d-e9d9-4f74-bc34-7ad9f59cf5f5"
         ],
         "best": "85985d16-e8a4-488e-aca5-f7639cfde1e9"
       },
@@ -139735,7 +139477,7 @@
           "69835543-2a82-446d-a360-13d8de5008e5",
           "2666530d-8630-4191-81e2-ca04e9fc67b8",
           "6220fb9f-b2df-477e-8f12-996fe655efcf",
-          "8472b1b8-04f4-4280-b3ab-5b22ec88179a"
+          "7dd7123d-e9d9-4f74-bc34-7ad9f59cf5f5"
         ],
         "best": "46bcf7e6-0e0b-4bde-82ad-0e46b81d52c1"
       },
@@ -141323,7 +141065,7 @@
           "69835543-2a82-446d-a360-13d8de5008e5",
           "2666530d-8630-4191-81e2-ca04e9fc67b8",
           "6220fb9f-b2df-477e-8f12-996fe655efcf",
-          "952fe23b-32bd-4298-96dc-1b5ba395bbde"
+          "7dd7123d-e9d9-4f74-bc34-7ad9f59cf5f5"
         ],
         "best": "bab8ff54-57f9-4dbf-bdcb-b9d0c4e9f89c"
       },
@@ -141376,7 +141118,8 @@
           "f6933172-a410-48e7-9a65-c98c6f71b65e",
           "69835543-2a82-446d-a360-13d8de5008e5",
           "2666530d-8630-4191-81e2-ca04e9fc67b8",
-          "6220fb9f-b2df-477e-8f12-996fe655efcf"
+          "6220fb9f-b2df-477e-8f12-996fe655efcf",
+          "7dd7123d-e9d9-4f74-bc34-7ad9f59cf5f5"
         ],
         "best": null
       },
@@ -141738,7 +141481,7 @@
           "69835543-2a82-446d-a360-13d8de5008e5",
           "2666530d-8630-4191-81e2-ca04e9fc67b8",
           "6220fb9f-b2df-477e-8f12-996fe655efcf",
-          "b8ecb7de-31ed-4fc8-afcb-9681c6608c48"
+          "7dd7123d-e9d9-4f74-bc34-7ad9f59cf5f5"
         ],
         "best": "7dd49c74-34f6-46e4-9c7d-b29c2b2a3d28"
       },
@@ -141768,7 +141511,7 @@
           "c23e9c64-a1e9-4887-ae0a-40af25a44b5e",
           "ab02fee9-cd0a-408f-a4a3-ddecca8ed979",
           "6220fb9f-b2df-477e-8f12-996fe655efcf",
-          "952fe23b-32bd-4298-96dc-1b5ba395bbde"
+          "7dd7123d-e9d9-4f74-bc34-7ad9f59cf5f5"
         ],
         "best": "f108eac4-3e8d-4c9b-9b4a-42d27c5b073e"
       },
@@ -143099,7 +142842,7 @@
           "c06a1db7-4390-4d36-a145-e79730b3d6a1",
           "26c9b4ec-6439-43a2-bdf6-caac4aba0cd6",
           "6220fb9f-b2df-477e-8f12-996fe655efcf",
-          "952fe23b-32bd-4298-96dc-1b5ba395bbde"
+          "7dd7123d-e9d9-4f74-bc34-7ad9f59cf5f5"
         ],
         "best": "0e66d913-0091-40f3-aaab-6828caca2daa"
       },
@@ -143129,7 +142872,7 @@
           "69835543-2a82-446d-a360-13d8de5008e5",
           "2666530d-8630-4191-81e2-ca04e9fc67b8",
           "6220fb9f-b2df-477e-8f12-996fe655efcf",
-          "562cf31c-0722-41fc-8ebc-548b50c935c6"
+          "7dd7123d-e9d9-4f74-bc34-7ad9f59cf5f5"
         ],
         "best": "cc206cee-f607-4426-8825-8c7d046e57ec"
       },
