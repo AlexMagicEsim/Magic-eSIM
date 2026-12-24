@@ -26,6 +26,7 @@
 //   node seo/content-review.mjs thailand japan
 
 import { readFileSync, existsSync, realpathSync } from 'node:fs';
+import { INSTALL_CAVEAT_TEXT, STEP_CAVEAT } from './install-caveat.mjs';
 import { join } from 'node:path';
 import { PROFILE_DIR, EDITORIAL_KEYS } from './content-profile.mjs';
 import { loadSheets, activationLabel } from './fact-sheet.mjs';
@@ -323,6 +324,13 @@ export function checkNamedFamilies(profile, iso, families = familyLabels()) {
  * Structure, quality score and banned phrases do not move when a price does,
  * so they stay in the CLI and out of the refresh job's gate.
  */
+// Whether the built RU country page of `slug` prints the template's start-of-term caveat.
+const ROOT_DIR = join(PROFILE_DIR, '..', '..');
+function templateCaveatPrinted(slug) {
+  const f = join(ROOT_DIR, 'ru/esim', String(slug), 'index.html');
+  return existsSync(f) && readFileSync(f, 'utf8').includes(`<li>${STEP_CAVEAT}</li>`);
+}
+
 export function catalogueProblems(profile, slug, { sheetsBySlug = sheets, families, networkDoc } = {}) {
   const sheet = sheetsBySlug[slug];
   if (!sheet) return ['нет фактшита — страна не в каталоге'];
@@ -331,7 +339,10 @@ export function catalogueProblems(profile, slug, { sheetsBySlug = sheets, famili
     ...checkDailyBehaviour(profile, sheet),
     ...checkAttribution(profile, sheet),
     ...checkNamedFamilies(profile, sheet.iso, families),
-    ...checkActivationSafety(profile, sheet),
+    // The country page's template prints the start-of-term caveat whenever a card the page shows starts at
+    // installation (seo/install-caveat.mjs); it counts only when the BUILT page really carries it
+    // (seo/test-install-caveat.mjs holds every built page to the catalogue it was built from).
+    ...checkActivationSafety(profile, sheet, { printed: templateCaveatPrinted(slug) ? [INSTALL_CAVEAT_TEXT] : [] }),
     ...checkTopup(profile, sheet),
     ...checkNetworks(profile, sheet, { slug, doc: networkDoc }),
   ];
@@ -368,10 +379,13 @@ const TERM_START = new RegExp(
   `срок[^.!?]{0,90}(?:начн[её]тся|начина${CYR}*|(?<!${CYR})ид[её]т|идти|пойд[её]т|отсчитыва${CYR}*|отсчит${CYR}*)[^.!?]{0,70}(?:перв${CYR}*\\s+(?:подключени|использовани)${CYR}*|подключени${CYR}*\\s+к)`
   + `|с\\s+перв${CYR}*\\s+(?:подключени|использовани)${CYR}*[^.!?]{0,50},\\s*а\\s+не`, 'i');
 
-export function checkActivationSafety(profile, sheet) {
+// `printed`: text the page prints around the authored prose — for a country page, the template's caveat
+// (seo/install-caveat.mjs), which it prints exactly when one of its cards starts at installation. A direct call
+// without it checks the authored prose alone.
+export function checkActivationSafety(profile, sheet, { printed = [] } = {}) {
   const policies = sheet.activation_policies || [];
   if (!policies.includes('installation') && !policies.includes('upon_installation')) return [];
-  const all = proseOf(profile).join(' \n ');
+  const all = [...proseOf(profile), ...printed].join(' \n ');
   if (/после установки/i.test(all)) return [];   // страница оговорку делает
   const problems = [];
   for (const text of proseOf(profile)) {

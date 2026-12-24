@@ -149,6 +149,31 @@ test('a sentence about two blocks needs a claim for each name', () => {
   assert.deepEqual(syn(one(t, [claim(t, 'local', ['Beta']), { ...claim(t, 'regional', ['Gamma']), id: 'c2' }])), []);
 });
 
+// 2026-12-24: the «Africa (23 areas)» family brought the catalogue names «Only» and «Access»; the case-blind match
+// read 31 ordinary EN/ES sentences as operator names and stopped the SEO refresh at four slots in a row
+// (51522814098, 51526011314, 51551153244, 51580753473). Frozen names, real sentences from seo/content-en.
+test('a catalogue name spelled like an ordinary word: strict in Russian prose, as written + network word in Latin prose', () => {
+  const lex = operatorLexicon([{ networks: [{ operator: 'Only' }, { operator: 'Access' }, { operator: 'AirtelTigo' }, { operator: 'INWI' }] }]);
+  // Ordinary English — never a name (the false positives of 2026-12-24).
+  for (const s of ['A local plan covers France only.', 'Only if your mobile subscription comes from an EU or EEA country, or from Ukraine or Moldova.',
+    'Athens International Airport has free Wi-Fi in the terminal, ATH Free Wifi: choose Internet Access for a session of 120 minutes.',
+    'UK government travel advice says access to some eSIM services is restricted in Turkey.']) {
+    assert.deepEqual(operatorMentions(s, lex), [], s);
+  }
+  // An English sentence about networks or plans that names it as written still counts.
+  assert.deepEqual(operatorMentions('In Réunion the local plans run on the Only network.', lex), ['Only']);
+  // Russian prose: a Latin word is a name by its script — no network word needed, any case.
+  assert.deepEqual(operatorMentions('У местных — Only, у региональных — Access.', lex).sort(), ['Access', 'Only']);
+  assert.deepEqual(operatorMentions('На Реюньоне это only.', lex), ['only']);
+  // A shape no ordinary word has stays plain everywhere.
+  assert.deepEqual(operatorMentions('Coverage in Ghana is AirtelTigo; in Morocco inwi.', lex).sort(), ['AirtelTigo', 'inwi']);
+  // A hand-listed name stays plain, whatever its shape (EXTRA_OPERATORS): «Turkcell» in plain English prose.
+  const curated = operatorLexicon([{ networks: [{ operator: 'Turkcell' }] }]);
+  assert.deepEqual(operatorMentions('Istanbul visitors often see Turkcell signs.', curated), ['Turkcell']);
+  // And an EN/ES text naming one in a network sentence still fails the corpus rule.
+  assert.equal(bareMentions(['The regional plans list Only as the network in Réunion.'], lex).length, 1);
+});
+
 test('a claim must be about its own sentence: whole sentence, and the operator in it', () => {
   const t = 'Местные тарифы — на сети Alpha. Второе предложение.';
   assert.ok(syn(one(t, [claim('Местные тарифы — на сети', 'local', ['Alpha'])])).some((x) => /не целое предложение/.test(x)));

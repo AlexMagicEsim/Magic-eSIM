@@ -19,6 +19,7 @@
 // the same API, so a price on a page can never be staler than the catalogue.
 
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
+import { WHY_ITEM_DEFAULT, WHY_ITEM_CAVEAT, STEP_DEFAULT, STEP_CAVEAT, ACTIVATION_AT_INSTALL } from './install-caveat.mjs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { loadCached } from './catalogue-source.mjs';
@@ -175,7 +176,7 @@ function dailyTerms(iso) {
   return { perDay: perDay.length, fixed: daily.length - perDay.length, minDays: days.length ? Math.min(...days) : null };
 }
 // Lower-cased and trimmed, as country-tariffs.js reads it.
-const startsOnInstall = (iso) => shownOn(iso).some((p) => ['installation', 'upon_installation'].includes(String(p.activation_policy || '').trim().toLowerCase()));
+const startsOnInstall = (iso) => shownOn(iso).some((p) => ACTIVATION_AT_INSTALL.includes(String(p.activation_policy || '').trim().toLowerCase()));
 
 function dailyAnswer(c) {
   const t = dailyTerms(c.iso);
@@ -708,7 +709,7 @@ ${RU_CHECKOUT_MODAL}
       <div class="help-card why">
         <h3>Что даёт eSIM</h3>
         <ul class="why-list">
-          <li><b>Интернет с прилёта.</b> Тариф куплен и установлен до вылета — по прилёте достаточно включить передачу данных.</li>
+          <li>${startsOnInstall(c.iso) ? WHY_ITEM_CAVEAT : WHY_ITEM_DEFAULT}</li>
           <li><b>Оплата в рублях.</b> Российская карта или СБП, без поиска обменника и местного салона связи.</li>
           <li><b>Российский номер остаётся.</b> eSIM работает второй линией и не заменяет физическую SIM.</li>
         </ul>
@@ -722,7 +723,7 @@ ${RU_CHECKOUT_MODAL}
         <ol class="howto-list">
           <li>Выберите тариф на этой странице и оплатите — <a href="/ru/esim/payment-rubles/">российской банковской картой или через СБП</a>.</li>
           <li>QR-код придёт на почту сразу после оплаты.</li>
-          <li>Отсканируйте его дома по Wi-Fi: <a href="/ru/esim/activation-before-travel/">как установить до вылета</a>.</li>
+          <li>${startsOnInstall(c.iso) ? STEP_CAVEAT : STEP_DEFAULT}</li>
           <li>По прилёте включите передачу данных на линии eSIM. Не заработало — <a href="/ru/esim/not-working/">что проверить</a>.</li>
         </ol>${dualSimNote(p)}
       </div>

@@ -179,25 +179,49 @@ const escapeRe = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
  * Unambiguous names match in any case («movistar» / «Movistar» are both catalogue
  * spellings); ambiguous ones match only as written and only beside a network word.
  */
+// A name only the CATALOGUE supplies, spelled like an ordinary capitalised word — one word, a capital and
+// then lower-case letters only («Only», «Access», «Life», «Smile»). Providers add such names at any sync, and
+// English, Spanish and Russian prose is full of the same words: on 2026-12-24 the «Africa (23 areas)» family
+// brought «Only» and «Access» and the plain, case-blind match turned 31 ordinary EN/ES sentences («Local plans
+// cover France only», «Internet Access») into «operator names without a claim» — the SEO refresh stopped at
+// every slot. The ambiguity is a LATIN-SCRIPT one: in Russian prose a Latin word is a name by its very script
+// («У местных — Beta, у региональных — Gamma» must still need a claim), so there such a name stays as strict as
+// before. In a sentence written mostly in Latin letters (EN/ES content, an English UI label quoted on a page) it
+// is treated like the hand-listed AMBIGUOUS names: it counts as written (capitalised) and only beside a word
+// about networks, operators or plans — exactly the sentences a network claim is for. Names a person put in
+// EXTRA_OPERATORS, and every name with a shape no ordinary word has (CamelCase «AirtelTigo», capitals «INWI»,
+// digits, several words), stay plain everywhere: matched anywhere, in any case.
+const WORD_SHAPED = /^\p{Lu}\p{Ll}+$/u;
+const CURATED = new Set(EXTRA_OPERATORS);
+
 export function operatorLexicon(packages, extra = []) {
   const names = new Set([...EXTRA_OPERATORS, ...extra]);
-  for (const p of packages || []) for (const n of operatorsOf(p)) names.add(n);
+  const fromCatalogue = new Set();
+  for (const p of packages || []) for (const n of operatorsOf(p)) { names.add(n); fromCatalogue.add(n); }
   const ambiguous = [];
   const plain = [];
+  const wordLike = [];
   for (const n of names) {
     if (n.length < 2 || NEVER.has(n)) continue;
     if (AMBIGUOUS.has(n) || AMBIGUOUS_LOWER.has(n.toLowerCase())) {
       if (/^[\p{Lu}\d]/u.test(n)) ambiguous.push(n); // a lower-case «free» / «bob» is a word, never a name
-    } else plain.push(n);
+    } else if (fromCatalogue.has(n) && !CURATED.has(n) && !extra.includes(n) && WORD_SHAPED.test(n)) wordLike.push(n);
+    else plain.push(n);
   }
   const alt = (list) => list.sort((a, b) => b.length - a.length).map(escapeRe).join('|');
   const edge = (body, flags) => new RegExp(`(?<![\\p{L}\\p{N}])(?:${body})(?![\\p{L}\\p{N}])`, flags);
   return {
-    names: [...plain, ...ambiguous].sort(),
+    names: [...plain, ...ambiguous, ...wordLike].sort(),
     plain: edge(alt(plain), 'giu'),
     ambiguous: ambiguous.length ? edge(alt(ambiguous), 'gu') : null,
+    // Plain in Cyrillic prose, ambiguous (as written, beside a network word) in Latin-script prose.
+    wordLikeAny: wordLike.length ? edge(alt([...wordLike]), 'giu') : null,
+    wordLikeExact: wordLike.length ? edge(alt([...wordLike]), 'gu') : null,
   };
 }
+
+// A sentence written mostly in Latin letters (EN/ES content). Russian prose with a Latin name in it is not.
+const latinProse = (s) => (s.match(/\p{Script=Latin}/gu) || []).length > (s.match(/\p{Script=Cyrillic}/gu) || []).length;
 
 /** The operator names one sentence contains (as written), ambiguous ones only beside a network word. */
 export function operatorMentions(sentence, lexicon) {
@@ -209,6 +233,10 @@ export function operatorMentions(sentence, lexicon) {
     const exact = new RegExp(`^(?:${lexicon.ambiguous.source})$`, 'u');
     const bare = s.replace(QUOTED, (all, inner) => (exact.test(inner.trim()) ? all : ' '));
     for (const m of bare.matchAll(lexicon.ambiguous)) push(m[0]);
+  }
+  if (lexicon.wordLikeAny) {
+    if (!latinProse(s)) for (const m of s.matchAll(lexicon.wordLikeAny)) push(m[0]);
+    else if (CUE.test(s)) for (const m of s.matchAll(lexicon.wordLikeExact)) push(m[0]);
   }
   return out;
 }
