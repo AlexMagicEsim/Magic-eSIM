@@ -1165,7 +1165,10 @@ test('S: negative controls — each way to skip, filter, download or vouch for a
   assert.notDeepEqual(mut('      fail-fast: false', '      fail-fast: true'), []);
   assert.notDeepEqual(mut('npx playwright test --shard=${{ matrix.shard }}/${{ strategy.job-total }}', 'npx playwright test --shard=${{ matrix.shard }}/${{ strategy.job-total }} --project=chromium-390'), []);
   assert.notDeepEqual(mut('        run: npm ci\n', '        run: npm ci && npx playwright install --with-deps\n'), []);
-  assert.notDeepEqual(mut('playwright:v1.62.1-noble@sha256:dcc5531e', 'playwright:v1.62.1-noble@sha256:0cc5531e'), []);
+  // The shard's own image with one digest character changed (read from the workflow, so a Playwright bump keeps the control).
+  const shardImage = WF.match(/playwright:v[0-9.]+-noble@sha256:[0-9a-f]{64}/)[0];
+  const otherDigest = shardImage.replace(/sha256:(.)/, (_, c) => `sha256:${c === '0' ? '1' : '0'}`);
+  assert.notDeepEqual(mut(shardImage, otherDigest), []);
   assert.notDeepEqual(mut('    permissions:\n      contents: read\n    container:', '    permissions:\n      contents: write\n    container:'), []);
   assert.notDeepEqual(mut('          test "$RESULT" = "success"\n', '          test "$RESULT" != "failure"\n'), []);
   assert.notDeepEqual(mut('          test "$TESTED" = "true"\n', ''), []);
