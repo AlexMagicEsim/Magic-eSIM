@@ -2515,10 +2515,10 @@
       "slug": "colombia",
       "nameRu": "Колумбия",
       "flagEmoji": "🇨🇴",
-      "local_count": 7,
+      "local_count": 6,
       "regional_count": 8,
       "daily_count": 4,
-      "total_count": 19,
+      "total_count": 18,
       "min_price_rub": 400,
       "volumes": [
         1,
@@ -5785,6 +5785,6 @@
     }
   ],
   "unnamed": [],
-  "fetched_at": "2026-12-24T15:01:49.470Z",
+  "fetched_at": "2026-12-26T09:01:42.302Z",
   "source": "assets/catalog.json"
 }
