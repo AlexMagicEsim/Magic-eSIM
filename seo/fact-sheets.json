@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-24T15:01:49.470Z",
+  "fetched_at": "2026-12-26T09:01:42.302Z",
   "source": "assets/catalog.json",
   "countries": 200,
   "sheets": {
@@ -8013,10 +8013,10 @@
       "iso": "CO",
       "name_ru": "Колумбия",
       "strategy": "LOCAL",
-      "local_count": 7,
+      "local_count": 6,
       "regional_count": 8,
       "daily_count": 4,
-      "total_count": 19,
+      "total_count": 18,
       "min_price_rub": 400,
       "max_price_rub": 21700,
       "validity_days_min": 0,
@@ -8066,9 +8066,9 @@
         },
         {
           "data_gb": 10,
-          "price_rub": 3100,
+          "price_rub": 3800,
           "validity_days": 30,
-          "kind": "local"
+          "kind": "regional"
         },
         {
           "data_gb": 20,
@@ -8102,7 +8102,6 @@
         2700,
         2850,
         3050,
-        3100,
         3250,
         3400,
         3800,
@@ -8156,7 +8155,7 @@
         ]
       },
       "networks_rows": 10,
-      "rows_total": 19,
+      "rows_total": 18,
       "fup_policies": [
         "512 Kbps"
       ],
@@ -8168,7 +8167,7 @@
         "с первого использования интернета",
         "с первого подключения к сети"
       ],
-      "topup_yes": 18,
+      "topup_yes": 17,
       "topup_no": 1,
       "daily_reset_confirmed": false,
       "daily_reset_partial": false,
@@ -26433,11 +26432,9 @@
       ],
       "activation_policies": [
         "first_data_usage",
-        "installation",
         "unknown"
       ],
       "activation_labels": [
-        "после установки eSIM",
         "с первого использования интернета",
         "с первого подключения к сети"
       ],
