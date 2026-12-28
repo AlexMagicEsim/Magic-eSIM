@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T09:01:48.274Z",
+  "generated_at": "2026-12-28T20:06:02.401Z",
   "source": "production-public-api",
   "package_count": 2444,
   "packages": [
@@ -7557,6 +7557,10 @@
         {
           "operator": "STC",
           "type": "5G"
+        },
+        {
+          "operator": "Mobily",
+          "type": "5G"
         }
       ],
       "network_technologies": [
@@ -7929,6 +7933,10 @@
       "networks": [
         {
           "operator": "STC",
+          "type": "5G"
+        },
+        {
+          "operator": "Mobily",
           "type": "5G"
         }
       ],
@@ -14609,6 +14617,10 @@
         {
           "operator": "STC",
           "type": "5G"
+        },
+        {
+          "operator": "Mobily",
+          "type": "5G"
         }
       ],
       "network_technologies": [
@@ -18714,6 +18726,10 @@
       "networks": [
         {
           "operator": "STC",
+          "type": "5G"
+        },
+        {
+          "operator": "Mobily",
           "type": "5G"
         }
       ],
@@ -32367,6 +32383,10 @@
       "networks": [
         {
           "operator": "STC",
+          "type": "5G"
+        },
+        {
+          "operator": "Mobily",
           "type": "5G"
         }
       ],
@@ -63189,6 +63209,10 @@
         {
           "operator": "STC",
           "type": "5G"
+        },
+        {
+          "operator": "Mobily",
+          "type": "5G"
         }
       ],
       "network_technologies": [
@@ -64863,6 +64887,10 @@
       "networks": [
         {
           "operator": "STC",
+          "type": "5G"
+        },
+        {
+          "operator": "Mobily",
           "type": "5G"
         }
       ],
@@ -102490,6 +102518,10 @@
         {
           "operator": "STC",
           "type": "5G"
+        },
+        {
+          "operator": "Mobily",
+          "type": "5G"
         }
       ],
       "network_technologies": [
@@ -102602,6 +102634,10 @@
       "networks": [
         {
           "operator": "STC",
+          "type": "5G"
+        },
+        {
+          "operator": "Mobily",
           "type": "5G"
         }
       ],
@@ -104407,6 +104443,10 @@
       "networks": [
         {
           "operator": "STC",
+          "type": "5G"
+        },
+        {
+          "operator": "Mobily",
           "type": "5G"
         }
       ],
@@ -128593,6 +128633,10 @@
         {
           "operator": "STC",
           "type": "5G"
+        },
+        {
+          "operator": "Mobily",
+          "type": "5G"
         }
       ],
       "network_technologies": [
@@ -136679,6 +136723,10 @@
       "networks": [
         {
           "operator": "STC",
+          "type": "5G"
+        },
+        {
+          "operator": "Mobily",
           "type": "5G"
         }
       ],
