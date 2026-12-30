@@ -42,6 +42,7 @@ import { ALIASES, REGIONS } from './destination-aliases.mjs';
 import { ruAlternates, enSwitchPath } from './indexing.mjs'; // I18N-09: the hreflang cluster of a Russian page with indexed twins
 import { ruRegionSets, ruRegionPage, indexable } from './ru-regions.mjs'; // P2-3: /ru/esim/europe/
 import { EUROPE_CODES } from './regions.mjs';
+import { templateHeadline, templateLead } from './ru-about-text.mjs'; // the template headline / lead — also what a left-out authored one becomes
 
 // The daily block's own heading, from the module that renders it — so the FAQ
 // can name the block the reader actually sees instead of a copy that drifts.
@@ -409,10 +410,10 @@ function frozenHero(c, p) {
   const live = false;
   return `      <div class="cp-title">
         <img class="cp-flag" src="/assets/flags/${c.iso.toLowerCase()}.svg" alt="" width="72" height="54">
-        <h1>${esc(p.h1 || `${c.nameRu} — eSIM для поездки`)}</h1>
+        <h1>${esc(p.h1 || templateHeadline(c.nameRu))}</h1>
       </div>
       <div class="cp-text">
-        <p class="lead">${esc(p.lead || `${c.nameRu}. Мобильный интернет в поездке: eSIM устанавливается заранее по QR-коду, оплата в рублях российской картой или через СБП. Российская SIM остаётся в телефоне.`)}</p>
+        <p class="lead">${esc(p.lead || templateLead(c.nameRu))}</p>
         ${Array.isArray(p.intro) ? p.intro.filter(Boolean).map((t) => `<p class="intro">${esc(t)}</p>`).join('\n        ') : ''}
         <p class="facts">
           ${live ? factsLive(c) : `${c.local_count > 0 ? `Локальных тарифов: <b>${c.local_count}</b>. ` : ''}${c.regional_count > 0 ? `Региональных: <b>${c.regional_count}</b>. ` : ''}${c.daily_count > 0 ? `С оплатой за день: <b>${c.daily_count}</b>. ` : ''}${c.min_price_rub !== null ? `Цены от <b>${money(c.min_price_rub)} ₽</b>.` : ''}`}${c.renders_nothing ? 'Тарифов с покрытием этой страны сейчас нет.' : ''}
@@ -427,8 +428,8 @@ function frozenHero(c, p) {
 function aboutBlock(c, p) {
   const intro = Array.isArray(p.intro) ? p.intro.filter(Boolean) : [];
   return `<section class="cp-sec about" aria-labelledby="aboutTitle">
-    <h2 id="aboutTitle">${esc(p.h1 || `${c.nameRu} — eSIM для поездки`)}</h2>
-    <p class="lead">${esc(p.lead || `${c.nameRu}. Мобильный интернет в поездке: eSIM устанавливается заранее по QR-коду, оплата в рублях российской картой или через СБП. Российская SIM остаётся в телефоне.`)}</p>${intro.map((t) => `\n    <p class="intro">${esc(t)}</p>`).join('')}
+    <h2 id="aboutTitle">${esc(p.h1 || templateHeadline(c.nameRu))}</h2>
+    <p class="lead">${esc(p.lead || templateLead(c.nameRu))}</p>${intro.map((t) => `\n    <p class="intro">${esc(t)}</p>`).join('')}
   </section>
 
   `;
