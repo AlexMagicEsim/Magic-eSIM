@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T20:06:02.401Z",
+  "generated_at": "2026-12-30T09:01:58.280Z",
   "source": "production-public-api",
-  "package_count": 2444,
+  "package_count": 2434,
   "packages": [
     {
       "package_id": "0010f663-ee62-495f-989b-3fbefe130366",
@@ -4007,75 +4007,6 @@
       "sellable_days": []
     },
     {
-      "package_id": "06ee9346-ef32-461a-81d7-a6f576824f18",
-      "name": "Anguilla 500MB/Day",
-      "country_code": "AI",
-      "region": "AI",
-      "coverage_country_codes": [
-        "AI"
-      ],
-      "coverage_flags": "🇦🇮",
-      "data_gb": 0,
-      "validity_days": null,
-      "price": 550,
-      "networks": [
-        {
-          "operator": "FLOW",
-          "type": "4G"
-        }
-      ],
-      "network_technologies": [
-        "4G"
-      ],
-      "speed": "4G",
-      "speed_note": "",
-      "fup_policy": "512 Kbps",
-      "hotspot_supported": null,
-      "activation_policy": "unknown",
-      "topup_available": false,
-      "ip_export": [],
-      "plan_type": "DAILY",
-      "daily_gb": 0.49,
-      "daily_term_mode": "PER_DAY",
-      "daily_throttle_label": "512 Kbps",
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": [
-        3,
-        5,
-        7,
-        10,
-        15,
-        30
-      ],
-      "term_prices": [
-        {
-          "days": 3,
-          "price": 1350
-        },
-        {
-          "days": 5,
-          "price": 2150
-        },
-        {
-          "days": 7,
-          "price": 2700
-        },
-        {
-          "days": 10,
-          "price": 3700
-        },
-        {
-          "days": 15,
-          "price": 5550
-        },
-        {
-          "days": 30,
-          "price": 10150
-        }
-      ]
-    },
-    {
       "package_id": "06fa6a01-750a-4187-a2ff-9cfb1f2b189d",
       "name": "Angola 10GB 30Days",
       "country_code": "AO",
@@ -5322,7 +5253,7 @@
       "coverage_flags": "🇲🇼",
       "data_gb": 1,
       "validity_days": 7,
-      "price": 800,
+      "price": 700,
       "networks": [
         {
           "operator": "Airtel",
@@ -12512,7 +12443,7 @@
       "coverage_flags": "🇲🇼",
       "data_gb": 0,
       "validity_days": null,
-      "price": 650,
+      "price": 400,
       "networks": [
         {
           "operator": "Airtel",
@@ -12548,27 +12479,27 @@
       "term_prices": [
         {
           "days": 3,
-          "price": 1650
+          "price": 1100
         },
         {
           "days": 5,
-          "price": 2600
+          "price": 1550
         },
         {
           "days": 7,
-          "price": 3200
+          "price": 2150
         },
         {
           "days": 10,
-          "price": 4400
+          "price": 2650
         },
         {
           "days": 15,
-          "price": 6600
+          "price": 3950
         },
         {
           "days": 30,
-          "price": 12200
+          "price": 7250
         }
       ]
     },
@@ -14870,75 +14801,6 @@
       ]
     },
     {
-      "package_id": "19d955ad-8366-45dc-87b8-db3bfd3ca162",
-      "name": "Dominica 500MB/Day",
-      "country_code": "DM",
-      "region": "DM",
-      "coverage_country_codes": [
-        "DM"
-      ],
-      "coverage_flags": "🇩🇲",
-      "data_gb": 0,
-      "validity_days": null,
-      "price": 550,
-      "networks": [
-        {
-          "operator": "FLOW",
-          "type": "4G"
-        }
-      ],
-      "network_technologies": [
-        "4G"
-      ],
-      "speed": "4G",
-      "speed_note": "",
-      "fup_policy": "512 Kbps",
-      "hotspot_supported": null,
-      "activation_policy": "unknown",
-      "topup_available": false,
-      "ip_export": [],
-      "plan_type": "DAILY",
-      "daily_gb": 0.49,
-      "daily_term_mode": "PER_DAY",
-      "daily_throttle_label": "512 Kbps",
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": [
-        3,
-        5,
-        7,
-        10,
-        15,
-        30
-      ],
-      "term_prices": [
-        {
-          "days": 3,
-          "price": 1350
-        },
-        {
-          "days": 5,
-          "price": 2150
-        },
-        {
-          "days": 7,
-          "price": 2700
-        },
-        {
-          "days": 10,
-          "price": 3700
-        },
-        {
-          "days": 15,
-          "price": 5550
-        },
-        {
-          "days": 30,
-          "price": 10150
-        }
-      ]
-    },
-    {
       "package_id": "19ecf167-3de2-41a4-aef3-f25b6943a2b5",
       "name": "El Salvador 1GB 7Days",
       "country_code": "SV",
@@ -15704,77 +15566,6 @@
         {
           "days": 30,
           "price": 15700
-        }
-      ]
-    },
-    {
-      "package_id": "1b755da0-3eb2-42cb-af86-2185dc5f4de9",
-      "name": "Turks and Caicos Islands 1GB/Day",
-      "country_code": "TC",
-      "region": "TC",
-      "coverage_country_codes": [
-        "TC"
-      ],
-      "coverage_flags": "🇹🇨",
-      "data_gb": 0,
-      "validity_days": null,
-      "price": 1000,
-      "networks": [
-        {
-          "operator": "FLOW",
-          "type": "4G"
-        }
-      ],
-      "network_technologies": [
-        "4G"
-      ],
-      "speed": "4G",
-      "speed_note": "",
-      "fup_policy": "512 Kbps",
-      "hotspot_supported": null,
-      "activation_policy": "unknown",
-      "topup_available": true,
-      "ip_export": [
-        "US"
-      ],
-      "plan_type": "DAILY",
-      "daily_gb": 1,
-      "daily_term_mode": "PER_DAY",
-      "daily_throttle_label": "512 Kbps",
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": [
-        3,
-        5,
-        7,
-        10,
-        15,
-        30
-      ],
-      "term_prices": [
-        {
-          "days": 3,
-          "price": 2500
-        },
-        {
-          "days": 5,
-          "price": 3550
-        },
-        {
-          "days": 7,
-          "price": 4950
-        },
-        {
-          "days": 10,
-          "price": 6850
-        },
-        {
-          "days": 15,
-          "price": 10250
-        },
-        {
-          "days": 30,
-          "price": 18900
         }
       ]
     },
@@ -18168,7 +17959,7 @@
       "coverage_flags": "🇲🇼",
       "data_gb": 2,
       "validity_days": 15,
-      "price": 1300,
+      "price": 1200,
       "networks": [
         {
           "operator": "Airtel",
@@ -20102,7 +19893,7 @@
       "coverage_flags": "🇧🇧 🇵🇷 🇯🇲 🇵🇾 🇩🇲 🇩🇴 🇧🇴 🇧🇷 🇬🇩 🇬🇫 🇰🇳 🇺🇾 🇦🇬 🇲🇸 🇦🇮 🇬🇵 🇨🇴 🇦🇳 🇻🇨 🇰🇾 🇹🇨 🇦🇷 🇻🇬 🇵🇪 🇱🇨",
       "data_gb": 3,
       "validity_days": 30,
-      "price": 2650,
+      "price": 2050,
       "networks": [
         {
           "operator": "FLOW",
@@ -23262,77 +23053,6 @@
       ]
     },
     {
-      "package_id": "29dfa5a9-dde1-4982-8891-e99a233b733e",
-      "name": "Turks and Caicos Islands 500MB/Day",
-      "country_code": "TC",
-      "region": "TC",
-      "coverage_country_codes": [
-        "TC"
-      ],
-      "coverage_flags": "🇹🇨",
-      "data_gb": 0,
-      "validity_days": null,
-      "price": 550,
-      "networks": [
-        {
-          "operator": "FLOW",
-          "type": "4G"
-        }
-      ],
-      "network_technologies": [
-        "4G"
-      ],
-      "speed": "4G",
-      "speed_note": "",
-      "fup_policy": "512 Kbps",
-      "hotspot_supported": null,
-      "activation_policy": "unknown",
-      "topup_available": false,
-      "ip_export": [
-        "US"
-      ],
-      "plan_type": "DAILY",
-      "daily_gb": 0.49,
-      "daily_term_mode": "PER_DAY",
-      "daily_throttle_label": "512 Kbps",
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": [
-        3,
-        5,
-        7,
-        10,
-        15,
-        30
-      ],
-      "term_prices": [
-        {
-          "days": 3,
-          "price": 1450
-        },
-        {
-          "days": 5,
-          "price": 2300
-        },
-        {
-          "days": 7,
-          "price": 2850
-        },
-        {
-          "days": 10,
-          "price": 3900
-        },
-        {
-          "days": 15,
-          "price": 5850
-        },
-        {
-          "days": 30,
-          "price": 10750
-        }
-      ]
-    },
-    {
       "package_id": "29ff5c4a-6fee-4727-8ea1-e74506f672d3",
       "name": "North Macedonia 5GB/Day",
       "country_code": "MK",
@@ -25848,6 +25568,39 @@
         "NL",
         "FR"
       ],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
+      "package_id": "2fcfd96d-c1ed-4f55-bf11-565ec5db470a",
+      "name": "Argentina and Brazil 1 GB",
+      "country_code": "AR",
+      "region": "AR, BR",
+      "coverage_country_codes": [
+        "AR",
+        "BR"
+      ],
+      "coverage_flags": "🇦🇷 🇧🇷",
+      "data_gb": 1,
+      "validity_days": 7,
+      "price": 550,
+      "networks": [],
+      "network_technologies": [
+        "4G",
+        "5G"
+      ],
+      "speed": "",
+      "speed_note": "Full data speeds - no daily limits, no throttling",
+      "fup_policy": "",
+      "hotspot_supported": true,
+      "activation_policy": "first_data_usage",
+      "topup_available": true,
+      "ip_export": [],
       "plan_type": "FIXED_VOLUME",
       "daily_gb": null,
       "daily_term_mode": null,
@@ -32754,6 +32507,39 @@
       "sellable_days": []
     },
     {
+      "package_id": "3c50225a-d03e-4a80-b458-378b6412579c",
+      "name": "Argentina and Brazil 5 GB",
+      "country_code": "AR",
+      "region": "AR, BR",
+      "coverage_country_codes": [
+        "AR",
+        "BR"
+      ],
+      "coverage_flags": "🇦🇷 🇧🇷",
+      "data_gb": 5,
+      "validity_days": 30,
+      "price": 2200,
+      "networks": [],
+      "network_technologies": [
+        "4G",
+        "5G"
+      ],
+      "speed": "",
+      "speed_note": "Full data speeds - no daily limits, no throttling",
+      "fup_policy": "",
+      "hotspot_supported": true,
+      "activation_policy": "first_data_usage",
+      "topup_available": true,
+      "ip_export": [],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
       "package_id": "3c70a0e6-6abe-4faa-b7ee-a422f32843c7",
       "name": "Puerto Rico 1GB 7Days",
       "country_code": "PR",
@@ -33048,75 +32834,6 @@
         {
           "days": 30,
           "price": 10750
-        }
-      ]
-    },
-    {
-      "package_id": "3cc37b06-77ed-4289-9093-375320576906",
-      "name": "Antigua and Barbuda 500MB/Day",
-      "country_code": "AG",
-      "region": "AG",
-      "coverage_country_codes": [
-        "AG"
-      ],
-      "coverage_flags": "🇦🇬",
-      "data_gb": 0,
-      "validity_days": null,
-      "price": 550,
-      "networks": [
-        {
-          "operator": "FLOW",
-          "type": "4G"
-        }
-      ],
-      "network_technologies": [
-        "4G"
-      ],
-      "speed": "4G",
-      "speed_note": "",
-      "fup_policy": "512 Kbps",
-      "hotspot_supported": null,
-      "activation_policy": "unknown",
-      "topup_available": false,
-      "ip_export": [],
-      "plan_type": "DAILY",
-      "daily_gb": 0.49,
-      "daily_term_mode": "PER_DAY",
-      "daily_throttle_label": "512 Kbps",
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": [
-        3,
-        5,
-        7,
-        10,
-        15,
-        30
-      ],
-      "term_prices": [
-        {
-          "days": 3,
-          "price": 1350
-        },
-        {
-          "days": 5,
-          "price": 2150
-        },
-        {
-          "days": 7,
-          "price": 2700
-        },
-        {
-          "days": 10,
-          "price": 3700
-        },
-        {
-          "days": 15,
-          "price": 5550
-        },
-        {
-          "days": 30,
-          "price": 10150
         }
       ]
     },
@@ -34352,47 +34069,6 @@
         "NL",
         "UK"
       ],
-      "plan_type": "FIXED_VOLUME",
-      "daily_gb": null,
-      "daily_term_mode": null,
-      "daily_throttle_label": null,
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": []
-    },
-    {
-      "package_id": "3eacc9d3-de94-4a8e-a3eb-beaf0e41048b",
-      "name": "LatAm 3 GB",
-      "country_code": "AR",
-      "region": "AR, BR, CL, CO, CR, EC, SV, GF, MX, PE, UY",
-      "coverage_country_codes": [
-        "AR",
-        "BR",
-        "CL",
-        "CO",
-        "CR",
-        "EC",
-        "SV",
-        "GF",
-        "MX",
-        "PE",
-        "UY"
-      ],
-      "coverage_flags": "🇦🇷 🇧🇷 🇨🇱 🇨🇴 🇨🇷 🇪🇨 🇸🇻 🇬🇫 🇲🇽 🇵🇪 🇺🇾",
-      "data_gb": 3,
-      "validity_days": 30,
-      "price": 2050,
-      "networks": [],
-      "network_technologies": [
-        "4G"
-      ],
-      "speed": "",
-      "speed_note": "Full data speeds - no daily limits, no throttling",
-      "fup_policy": "",
-      "hotspot_supported": true,
-      "activation_policy": "first_data_usage",
-      "topup_available": true,
-      "ip_export": [],
       "plan_type": "FIXED_VOLUME",
       "daily_gb": null,
       "daily_term_mode": null,
@@ -36407,75 +36083,6 @@
         {
           "days": 30,
           "price": 4000
-        }
-      ]
-    },
-    {
-      "package_id": "436a360e-ad47-447f-9928-6bb0e6f6c4fe",
-      "name": "Montserrat 500MB/Day",
-      "country_code": "MS",
-      "region": "MS",
-      "coverage_country_codes": [
-        "MS"
-      ],
-      "coverage_flags": "🇲🇸",
-      "data_gb": 0,
-      "validity_days": null,
-      "price": 550,
-      "networks": [
-        {
-          "operator": "FLOW",
-          "type": "4G"
-        }
-      ],
-      "network_technologies": [
-        "4G"
-      ],
-      "speed": "4G",
-      "speed_note": "",
-      "fup_policy": "512 Kbps",
-      "hotspot_supported": null,
-      "activation_policy": "unknown",
-      "topup_available": false,
-      "ip_export": [],
-      "plan_type": "DAILY",
-      "daily_gb": 0.49,
-      "daily_term_mode": "PER_DAY",
-      "daily_throttle_label": "512 Kbps",
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": [
-        3,
-        5,
-        7,
-        10,
-        15,
-        30
-      ],
-      "term_prices": [
-        {
-          "days": 3,
-          "price": 1350
-        },
-        {
-          "days": 5,
-          "price": 2150
-        },
-        {
-          "days": 7,
-          "price": 2700
-        },
-        {
-          "days": 10,
-          "price": 3700
-        },
-        {
-          "days": 15,
-          "price": 5550
-        },
-        {
-          "days": 30,
-          "price": 10150
         }
       ]
     },
@@ -40269,7 +39876,7 @@
       "coverage_flags": "🇧🇧 🇵🇷 🇯🇲 🇵🇾 🇩🇲 🇩🇴 🇧🇴 🇧🇷 🇬🇩 🇬🇫 🇰🇳 🇺🇾 🇦🇬 🇲🇸 🇦🇮 🇬🇵 🇨🇴 🇦🇳 🇻🇨 🇰🇾 🇹🇨 🇦🇷 🇻🇬 🇵🇪 🇱🇨",
       "data_gb": 0,
       "validity_days": null,
-      "price": 600,
+      "price": 450,
       "networks": [
         {
           "operator": "FLOW",
@@ -40402,27 +40009,27 @@
       "term_prices": [
         {
           "days": 3,
-          "price": 1550
+          "price": 1150
         },
         {
           "days": 5,
-          "price": 2450
+          "price": 1850
         },
         {
           "days": 7,
-          "price": 3050
+          "price": 2550
         },
         {
           "days": 10,
-          "price": 4200
+          "price": 3150
         },
         {
           "days": 15,
-          "price": 6300
+          "price": 4700
         },
         {
           "days": 30,
-          "price": 11600
+          "price": 8650
         }
       ]
     },
@@ -50070,75 +49677,6 @@
       ]
     },
     {
-      "package_id": "5fa6c7ef-16ef-4880-89a8-5aed5bdd4583",
-      "name": "Saint Lucia 500MB/Day",
-      "country_code": "LC",
-      "region": "LC",
-      "coverage_country_codes": [
-        "LC"
-      ],
-      "coverage_flags": "🇱🇨",
-      "data_gb": 0,
-      "validity_days": null,
-      "price": 550,
-      "networks": [
-        {
-          "operator": "FLOW",
-          "type": "4G"
-        }
-      ],
-      "network_technologies": [
-        "4G"
-      ],
-      "speed": "4G",
-      "speed_note": "",
-      "fup_policy": "512 Kbps",
-      "hotspot_supported": null,
-      "activation_policy": "unknown",
-      "topup_available": false,
-      "ip_export": [],
-      "plan_type": "DAILY",
-      "daily_gb": 0.49,
-      "daily_term_mode": "PER_DAY",
-      "daily_throttle_label": "512 Kbps",
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": [
-        3,
-        5,
-        7,
-        10,
-        15,
-        30
-      ],
-      "term_prices": [
-        {
-          "days": 3,
-          "price": 1350
-        },
-        {
-          "days": 5,
-          "price": 2150
-        },
-        {
-          "days": 7,
-          "price": 2700
-        },
-        {
-          "days": 10,
-          "price": 3700
-        },
-        {
-          "days": 15,
-          "price": 5550
-        },
-        {
-          "days": 30,
-          "price": 10150
-        }
-      ]
-    },
-    {
       "package_id": "5fa92247-e410-4fc9-bd62-6b4f10f8a472",
       "name": "Turks and Caicos Islands 20GB 30Days",
       "country_code": "TC",
@@ -55037,7 +54575,7 @@
       "coverage_flags": "🇲🇼",
       "data_gb": 0,
       "validity_days": null,
-      "price": 750,
+      "price": 700,
       "networks": [
         {
           "operator": "Airtel",
@@ -55073,27 +54611,27 @@
       "term_prices": [
         {
           "days": 3,
-          "price": 1850
+          "price": 1800
         },
         {
           "days": 5,
-          "price": 2950
+          "price": 2900
         },
         {
           "days": 7,
-          "price": 3650
+          "price": 3600
         },
         {
           "days": 10,
-          "price": 5050
+          "price": 4950
         },
         {
           "days": 15,
-          "price": 7550
+          "price": 7400
         },
         {
           "days": 30,
-          "price": 13900
+          "price": 13600
         }
       ]
     },
@@ -68838,7 +68376,7 @@
       "coverage_flags": "🇦🇷 🇧🇷",
       "data_gb": 10,
       "validity_days": 30,
-      "price": 3700,
+      "price": 3400,
       "networks": [],
       "network_technologies": [
         "4G",
@@ -68858,75 +68396,6 @@
       "daily_throttle_continues": false,
       "daily_reset_confirmed": false,
       "sellable_days": []
-    },
-    {
-      "package_id": "8208dec1-72a6-4d6b-9cdc-84ca5a9e11bc",
-      "name": "Cayman Islands 500MB/Day",
-      "country_code": "KY",
-      "region": "KY",
-      "coverage_country_codes": [
-        "KY"
-      ],
-      "coverage_flags": "🇰🇾",
-      "data_gb": 0,
-      "validity_days": null,
-      "price": 550,
-      "networks": [
-        {
-          "operator": "FLOW",
-          "type": "4G"
-        }
-      ],
-      "network_technologies": [
-        "4G"
-      ],
-      "speed": "4G",
-      "speed_note": "",
-      "fup_policy": "512 Kbps",
-      "hotspot_supported": null,
-      "activation_policy": "unknown",
-      "topup_available": false,
-      "ip_export": [],
-      "plan_type": "DAILY",
-      "daily_gb": 0.49,
-      "daily_term_mode": "PER_DAY",
-      "daily_throttle_label": "512 Kbps",
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": [
-        3,
-        5,
-        7,
-        10,
-        15,
-        30
-      ],
-      "term_prices": [
-        {
-          "days": 3,
-          "price": 1350
-        },
-        {
-          "days": 5,
-          "price": 2150
-        },
-        {
-          "days": 7,
-          "price": 2700
-        },
-        {
-          "days": 10,
-          "price": 3700
-        },
-        {
-          "days": 15,
-          "price": 5550
-        },
-        {
-          "days": 30,
-          "price": 10150
-        }
-      ]
     },
     {
       "package_id": "823c954b-76c6-4e11-a1b5-629932495df2",
@@ -78398,75 +77867,6 @@
         {
           "days": 30,
           "price": 24000
-        }
-      ]
-    },
-    {
-      "package_id": "937b5376-5646-42d2-af14-9bf0ef3ee7cb",
-      "name": "Saint Kitts and Nevis 500MB/Day",
-      "country_code": "KN",
-      "region": "KN",
-      "coverage_country_codes": [
-        "KN"
-      ],
-      "coverage_flags": "🇰🇳",
-      "data_gb": 0,
-      "validity_days": null,
-      "price": 550,
-      "networks": [
-        {
-          "operator": "FLOW",
-          "type": "4G"
-        }
-      ],
-      "network_technologies": [
-        "4G"
-      ],
-      "speed": "4G",
-      "speed_note": "",
-      "fup_policy": "512 Kbps",
-      "hotspot_supported": null,
-      "activation_policy": "unknown",
-      "topup_available": false,
-      "ip_export": [],
-      "plan_type": "DAILY",
-      "daily_gb": 0.49,
-      "daily_term_mode": "PER_DAY",
-      "daily_throttle_label": "512 Kbps",
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": [
-        3,
-        5,
-        7,
-        10,
-        15,
-        30
-      ],
-      "term_prices": [
-        {
-          "days": 3,
-          "price": 1350
-        },
-        {
-          "days": 5,
-          "price": 2150
-        },
-        {
-          "days": 7,
-          "price": 2700
-        },
-        {
-          "days": 10,
-          "price": 3700
-        },
-        {
-          "days": 15,
-          "price": 5550
-        },
-        {
-          "days": 30,
-          "price": 10150
         }
       ]
     },
@@ -90775,6 +90175,77 @@
       ]
     },
     {
+      "package_id": "ab2aea21-2f3e-4e81-9483-b547c4d7b805",
+      "name": "Malawi 2GB/Day",
+      "country_code": "MW",
+      "region": "MW",
+      "coverage_country_codes": [
+        "MW"
+      ],
+      "coverage_flags": "🇲🇼",
+      "data_gb": 0,
+      "validity_days": null,
+      "price": 1200,
+      "networks": [
+        {
+          "operator": "Airtel",
+          "type": "4G"
+        }
+      ],
+      "network_technologies": [
+        "4G"
+      ],
+      "speed": "4G",
+      "speed_note": "",
+      "fup_policy": "512 Kbps",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "SG"
+      ],
+      "plan_type": "DAILY",
+      "daily_gb": 2,
+      "daily_term_mode": "PER_DAY",
+      "daily_throttle_label": "512 Kbps",
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": [
+        3,
+        5,
+        7,
+        10,
+        15,
+        30
+      ],
+      "term_prices": [
+        {
+          "days": 3,
+          "price": 3000
+        },
+        {
+          "days": 5,
+          "price": 4750
+        },
+        {
+          "days": 7,
+          "price": 6650
+        },
+        {
+          "days": 10,
+          "price": 9200
+        },
+        {
+          "days": 15,
+          "price": 13800
+        },
+        {
+          "days": 30,
+          "price": 25350
+        }
+      ]
+    },
+    {
       "package_id": "ab2d2ae2-3294-4ca9-b2e6-2417e907ca12",
       "name": "Cyprus 500MB/Day",
       "country_code": "CY",
@@ -91439,75 +90910,6 @@
       "daily_throttle_continues": false,
       "daily_reset_confirmed": false,
       "sellable_days": []
-    },
-    {
-      "package_id": "abf04277-6055-4fe3-8e7b-c7eb6d768e67",
-      "name": "Virgin Islands- British 500MB/Day",
-      "country_code": "VG",
-      "region": "VG",
-      "coverage_country_codes": [
-        "VG"
-      ],
-      "coverage_flags": "🇻🇬",
-      "data_gb": 0,
-      "validity_days": null,
-      "price": 550,
-      "networks": [
-        {
-          "operator": "FLOW",
-          "type": "4G"
-        }
-      ],
-      "network_technologies": [
-        "4G"
-      ],
-      "speed": "4G",
-      "speed_note": "",
-      "fup_policy": "512 Kbps",
-      "hotspot_supported": null,
-      "activation_policy": "unknown",
-      "topup_available": false,
-      "ip_export": [],
-      "plan_type": "DAILY",
-      "daily_gb": 0.49,
-      "daily_term_mode": "PER_DAY",
-      "daily_throttle_label": "512 Kbps",
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": [
-        3,
-        5,
-        7,
-        10,
-        15,
-        30
-      ],
-      "term_prices": [
-        {
-          "days": 3,
-          "price": 1350
-        },
-        {
-          "days": 5,
-          "price": 2150
-        },
-        {
-          "days": 7,
-          "price": 2700
-        },
-        {
-          "days": 10,
-          "price": 3700
-        },
-        {
-          "days": 15,
-          "price": 5550
-        },
-        {
-          "days": 30,
-          "price": 10150
-        }
-      ]
     },
     {
       "package_id": "ac076671-e9c8-47db-9df4-3d2d96867cec",
@@ -94033,7 +93435,7 @@
       "coverage_flags": "🇲🇼",
       "data_gb": 3,
       "validity_days": 15,
-      "price": 1900,
+      "price": 1650,
       "networks": [
         {
           "operator": "Airtel",
@@ -95850,7 +95252,7 @@
       "coverage_flags": "🇲🇼",
       "data_gb": 3,
       "validity_days": 30,
-      "price": 2000,
+      "price": 1750,
       "networks": [
         {
           "operator": "Airtel",
@@ -97634,7 +97036,7 @@
       "coverage_flags": "🇦🇷 🇧🇷",
       "data_gb": 2,
       "validity_days": 14,
-      "price": 1100,
+      "price": 1050,
       "networks": [],
       "network_technologies": [
         "4G",
@@ -109014,7 +108416,7 @@
       "coverage_flags": "🇲🇼",
       "data_gb": 10,
       "validity_days": 30,
-      "price": 5600,
+      "price": 4450,
       "networks": [
         {
           "operator": "Airtel",
@@ -112047,7 +111449,7 @@
       "coverage_flags": "🇲🇼",
       "data_gb": 20,
       "validity_days": 30,
-      "price": 10450,
+      "price": 8600,
       "networks": [
         {
           "operator": "Airtel",
@@ -112940,7 +112342,7 @@
       "coverage_flags": "🇲🇼",
       "data_gb": 5,
       "validity_days": 30,
-      "price": 2800,
+      "price": 2750,
       "networks": [
         {
           "operator": "Airtel",
@@ -122967,7 +122369,7 @@
       "coverage_flags": "🇧🇧 🇵🇷 🇯🇲 🇵🇾 🇩🇲 🇩🇴 🇧🇴 🇧🇷 🇬🇩 🇬🇫 🇰🇳 🇺🇾 🇦🇬 🇲🇸 🇦🇮 🇬🇵 🇨🇴 🇦🇳 🇻🇨 🇰🇾 🇹🇨 🇦🇷 🇻🇬 🇵🇪 🇱🇨",
       "data_gb": 0,
       "validity_days": null,
-      "price": 1200,
+      "price": 900,
       "networks": [
         {
           "operator": "FLOW",
@@ -123100,27 +122502,27 @@
       "term_prices": [
         {
           "days": 3,
-          "price": 3100
+          "price": 2250
         },
         {
           "days": 5,
-          "price": 4900
+          "price": 3150
         },
         {
           "days": 7,
-          "price": 6900
+          "price": 4400
         },
         {
           "days": 10,
-          "price": 9500
+          "price": 6100
         },
         {
           "days": 15,
-          "price": 14250
+          "price": 9100
         },
         {
           "days": 30,
-          "price": 26200
+          "price": 16750
         }
       ]
     },
@@ -125279,75 +124681,6 @@
       "daily_throttle_continues": false,
       "daily_reset_confirmed": false,
       "sellable_days": []
-    },
-    {
-      "package_id": "e8d4ca81-9b18-4893-abf2-f6b5bd825672",
-      "name": "Grenada 500MB/Day",
-      "country_code": "GD",
-      "region": "GD",
-      "coverage_country_codes": [
-        "GD"
-      ],
-      "coverage_flags": "🇬🇩",
-      "data_gb": 0,
-      "validity_days": null,
-      "price": 550,
-      "networks": [
-        {
-          "operator": "FLOW",
-          "type": "4G"
-        }
-      ],
-      "network_technologies": [
-        "4G"
-      ],
-      "speed": "4G",
-      "speed_note": "",
-      "fup_policy": "512 Kbps",
-      "hotspot_supported": null,
-      "activation_policy": "unknown",
-      "topup_available": false,
-      "ip_export": [],
-      "plan_type": "DAILY",
-      "daily_gb": 0.49,
-      "daily_term_mode": "PER_DAY",
-      "daily_throttle_label": "512 Kbps",
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": [
-        3,
-        5,
-        7,
-        10,
-        15,
-        30
-      ],
-      "term_prices": [
-        {
-          "days": 3,
-          "price": 1350
-        },
-        {
-          "days": 5,
-          "price": 2150
-        },
-        {
-          "days": 7,
-          "price": 2700
-        },
-        {
-          "days": 10,
-          "price": 3700
-        },
-        {
-          "days": 15,
-          "price": 5550
-        },
-        {
-          "days": 30,
-          "price": 10150
-        }
-      ]
     },
     {
       "package_id": "e8e67bdd-304d-4740-9eba-e530e1d8278b",
@@ -131506,63 +130839,6 @@
           "price": 2400
         }
       ]
-    },
-    {
-      "package_id": "f3962af2-0ad7-4338-93cd-949219d51c43",
-      "name": "Caribbean 2 GB",
-      "country_code": "AI",
-      "region": "AI, AG, BS, BB, BQ, VG, KY, CO, CR, DM, DO, SV, GF, GD, GP, GT, HN, JM, MS, NI, PA, PR, KN, LC, VC, TC, US, US-HI",
-      "coverage_country_codes": [
-        "AI",
-        "AG",
-        "BS",
-        "BB",
-        "BQ",
-        "VG",
-        "KY",
-        "CO",
-        "CR",
-        "DM",
-        "DO",
-        "SV",
-        "GF",
-        "GD",
-        "GP",
-        "GT",
-        "HN",
-        "JM",
-        "MS",
-        "NI",
-        "PA",
-        "PR",
-        "KN",
-        "LC",
-        "VC",
-        "TC",
-        "US"
-      ],
-      "coverage_flags": "🇦🇮 🇦🇬 🇧🇸 🇧🇧 🇧🇶 🇻🇬 🇰🇾 🇨🇴 🇨🇷 🇩🇲 🇩🇴 🇸🇻 🇬🇫 🇬🇩 🇬🇵 🇬🇹 🇭🇳 🇯🇲 🇲🇸 🇳🇮 🇵🇦 🇵🇷 🇰🇳 🇱🇨 🇻🇨 🇹🇨 🇺🇸",
-      "data_gb": 2,
-      "validity_days": 15,
-      "price": 2200,
-      "networks": [],
-      "network_technologies": [
-        "4G"
-      ],
-      "speed": "",
-      "speed_note": "Full data speeds - no daily limits, no throttling",
-      "fup_policy": "",
-      "hotspot_supported": true,
-      "activation_policy": "first_data_usage",
-      "topup_available": true,
-      "ip_export": [],
-      "plan_type": "FIXED_VOLUME",
-      "daily_gb": null,
-      "daily_term_mode": null,
-      "daily_throttle_label": null,
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": []
     },
     {
       "package_id": "f3a95f62-9147-4465-846c-54dbca5bbba2",
@@ -137856,13 +137132,13 @@
           "11a60754-5c6c-4bc1-ae08-fdb1830d69a4",
           "393583bd-f375-4a5b-977f-32c7d0928504",
           "82b5007a-c0bc-427b-9773-5d5561635adb",
-          "932ff010-cf18-4972-9b95-67f33b640619",
+          "2411231c-5336-49ba-9257-f34a68c9c4ac",
           "181b1661-acd9-426a-a571-3a8c9c53474a",
           "04262a42-912e-42df-a29e-46c97d9fa708",
           "f94920d6-b11c-49ef-ab0f-f3c574ea55fc"
         ],
         "daily": [
-          "3cc37b06-77ed-4289-9093-375320576906",
+          "4a15043a-71a2-442e-9737-14df374de980",
           "4a9cd284-c021-4844-ac84-fb0d0dfcce99",
           "33c77268-1e72-46c7-90ed-3cd6a325c2e2",
           "5ab4a41a-91b4-4a83-83b1-84eb8b2256f5"
@@ -137883,14 +137159,14 @@
           "b9c4528c-550e-43b8-aa15-f95926f4957e",
           "393583bd-f375-4a5b-977f-32c7d0928504",
           "82b5007a-c0bc-427b-9773-5d5561635adb",
-          "932ff010-cf18-4972-9b95-67f33b640619",
           "181b1661-acd9-426a-a571-3a8c9c53474a",
           "f94920d6-b11c-49ef-ab0f-f3c574ea55fc",
           "11a60754-5c6c-4bc1-ae08-fdb1830d69a4",
+          "2411231c-5336-49ba-9257-f34a68c9c4ac",
           "04262a42-912e-42df-a29e-46c97d9fa708"
         ],
         "daily": [
-          "06ee9346-ef32-461a-81d7-a6f576824f18",
+          "4a15043a-71a2-442e-9737-14df374de980",
           "5f021362-1ddf-4c13-b85a-36bec3406ec2",
           "b291c805-d438-4b9b-9569-6b2e9a121127",
           "11170434-e506-4bee-8a73-8e63cc5ec5a1"
@@ -137993,12 +137269,12 @@
           "78dea40c-b6ea-47b4-8398-5d0eafa48c31"
         ],
         "regional": [
+          "2fcfd96d-c1ed-4f55-bf11-565ec5db470a",
           "b6ec9f42-8e93-4e60-a65f-a9ba7bc74879",
+          "3c50225a-d03e-4a80-b458-378b6412579c",
           "82052a43-426f-4b1e-a0b3-96a5dc105d1e",
           "ee649461-09b1-48c0-b8fc-f3cec8546ec8",
-          "c79e2987-9a1a-4012-9e03-8db5e17efc88",
           "0905aa34-f4f1-4a39-b1e1-6632938de8ea",
-          "51dc6ace-a238-45c3-9bd8-651e7266e2ca",
           "2e4f5758-1e69-4c80-9b76-fbae8e97ba3f",
           "36cda6cd-0eca-4d96-83f8-b2fd886a01cf"
         ],
@@ -138195,7 +137471,7 @@
           "11a60754-5c6c-4bc1-ae08-fdb1830d69a4",
           "393583bd-f375-4a5b-977f-32c7d0928504",
           "82b5007a-c0bc-427b-9773-5d5561635adb",
-          "932ff010-cf18-4972-9b95-67f33b640619",
+          "2411231c-5336-49ba-9257-f34a68c9c4ac",
           "181b1661-acd9-426a-a571-3a8c9c53474a",
           "04262a42-912e-42df-a29e-46c97d9fa708",
           "f94920d6-b11c-49ef-ab0f-f3c574ea55fc"
@@ -138529,10 +137805,10 @@
           "b088d064-713b-4c13-9a07-aa4add0d0fae"
         ],
         "regional": [
-          "c79e2987-9a1a-4012-9e03-8db5e17efc88",
+          "2fcfd96d-c1ed-4f55-bf11-565ec5db470a",
           "b6ec9f42-8e93-4e60-a65f-a9ba7bc74879",
           "0905aa34-f4f1-4a39-b1e1-6632938de8ea",
-          "51dc6ace-a238-45c3-9bd8-651e7266e2ca",
+          "3c50225a-d03e-4a80-b458-378b6412579c",
           "82052a43-426f-4b1e-a0b3-96a5dc105d1e",
           "ee649461-09b1-48c0-b8fc-f3cec8546ec8",
           "2e4f5758-1e69-4c80-9b76-fbae8e97ba3f",
@@ -139125,13 +138401,13 @@
           "11a60754-5c6c-4bc1-ae08-fdb1830d69a4",
           "393583bd-f375-4a5b-977f-32c7d0928504",
           "82b5007a-c0bc-427b-9773-5d5561635adb",
-          "932ff010-cf18-4972-9b95-67f33b640619",
+          "2411231c-5336-49ba-9257-f34a68c9c4ac",
           "181b1661-acd9-426a-a571-3a8c9c53474a",
           "04262a42-912e-42df-a29e-46c97d9fa708",
           "f94920d6-b11c-49ef-ab0f-f3c574ea55fc"
         ],
         "daily": [
-          "19d955ad-8366-45dc-87b8-db3bfd3ca162",
+          "4a15043a-71a2-442e-9737-14df374de980",
           "700fe7ed-32b7-4f4f-845b-5924cbcf6f3d",
           "c28308a0-1bf6-4133-b225-973d78795e31"
         ],
@@ -139151,7 +138427,7 @@
           "11a60754-5c6c-4bc1-ae08-fdb1830d69a4",
           "393583bd-f375-4a5b-977f-32c7d0928504",
           "82b5007a-c0bc-427b-9773-5d5561635adb",
-          "932ff010-cf18-4972-9b95-67f33b640619",
+          "2411231c-5336-49ba-9257-f34a68c9c4ac",
           "181b1661-acd9-426a-a571-3a8c9c53474a",
           "04262a42-912e-42df-a29e-46c97d9fa708",
           "5e8adb58-f041-4b78-92e3-e52e79a6c121"
@@ -139545,13 +138821,13 @@
           "11a60754-5c6c-4bc1-ae08-fdb1830d69a4",
           "393583bd-f375-4a5b-977f-32c7d0928504",
           "82b5007a-c0bc-427b-9773-5d5561635adb",
-          "932ff010-cf18-4972-9b95-67f33b640619",
+          "2411231c-5336-49ba-9257-f34a68c9c4ac",
           "181b1661-acd9-426a-a571-3a8c9c53474a",
           "04262a42-912e-42df-a29e-46c97d9fa708",
           "f94920d6-b11c-49ef-ab0f-f3c574ea55fc"
         ],
         "daily": [
-          "e8d4ca81-9b18-4893-abf2-f6b5bd825672",
+          "4a15043a-71a2-442e-9737-14df374de980",
           "3080cb38-49b7-49ca-8c30-558e69de9202",
           "03967bbb-0304-40aa-9e4e-072d5b8744e8"
         ],
@@ -139598,7 +138874,7 @@
           "0bd8b068-fff8-4519-9ad4-43281d0a83ea",
           "11a60754-5c6c-4bc1-ae08-fdb1830d69a4",
           "179c6d98-9a1f-4220-b284-6678b6b7dbe1",
-          "3eacc9d3-de94-4a8e-a3eb-beaf0e41048b",
+          "2411231c-5336-49ba-9257-f34a68c9c4ac",
           "a4f819b9-4410-406c-a635-498fcfd76fe7",
           "02c2aaf4-f95e-432b-aa2d-687a5dd9e2ab"
         ],
@@ -139759,7 +139035,6 @@
         ],
         "regional": [
           "11a60754-5c6c-4bc1-ae08-fdb1830d69a4",
-          "f3962af2-0ad7-4338-93cd-949219d51c43",
           "2411231c-5336-49ba-9257-f34a68c9c4ac",
           "ba83e15d-21b5-4a22-a750-3fecfaa81e03"
         ],
@@ -140334,7 +139609,7 @@
           "11a60754-5c6c-4bc1-ae08-fdb1830d69a4",
           "393583bd-f375-4a5b-977f-32c7d0928504",
           "82b5007a-c0bc-427b-9773-5d5561635adb",
-          "932ff010-cf18-4972-9b95-67f33b640619",
+          "2411231c-5336-49ba-9257-f34a68c9c4ac",
           "181b1661-acd9-426a-a571-3a8c9c53474a",
           "04262a42-912e-42df-a29e-46c97d9fa708",
           "f94920d6-b11c-49ef-ab0f-f3c574ea55fc"
@@ -140520,13 +139795,13 @@
           "11a60754-5c6c-4bc1-ae08-fdb1830d69a4",
           "393583bd-f375-4a5b-977f-32c7d0928504",
           "82b5007a-c0bc-427b-9773-5d5561635adb",
-          "932ff010-cf18-4972-9b95-67f33b640619",
+          "2411231c-5336-49ba-9257-f34a68c9c4ac",
           "181b1661-acd9-426a-a571-3a8c9c53474a",
           "04262a42-912e-42df-a29e-46c97d9fa708",
           "f94920d6-b11c-49ef-ab0f-f3c574ea55fc"
         ],
         "daily": [
-          "937b5376-5646-42d2-af14-9bf0ef3ee7cb",
+          "4a15043a-71a2-442e-9737-14df374de980",
           "05e4f66f-53b0-45de-b544-804525f17d01",
           "a662efe9-494a-46b1-b4e2-68e1757c1908"
         ],
@@ -140632,13 +139907,13 @@
           "11a60754-5c6c-4bc1-ae08-fdb1830d69a4",
           "393583bd-f375-4a5b-977f-32c7d0928504",
           "82b5007a-c0bc-427b-9773-5d5561635adb",
-          "932ff010-cf18-4972-9b95-67f33b640619",
+          "2411231c-5336-49ba-9257-f34a68c9c4ac",
           "181b1661-acd9-426a-a571-3a8c9c53474a",
           "04262a42-912e-42df-a29e-46c97d9fa708",
           "f94920d6-b11c-49ef-ab0f-f3c574ea55fc"
         ],
         "daily": [
-          "8208dec1-72a6-4d6b-9cdc-84ca5a9e11bc",
+          "4a15043a-71a2-442e-9737-14df374de980",
           "63f6e1a4-19e5-466c-95fe-82a75e7de628",
           "3e4b5e6e-fe3a-4430-b0db-a4c5ed83b86d"
         ],
@@ -140718,13 +139993,13 @@
           "11a60754-5c6c-4bc1-ae08-fdb1830d69a4",
           "393583bd-f375-4a5b-977f-32c7d0928504",
           "82b5007a-c0bc-427b-9773-5d5561635adb",
-          "932ff010-cf18-4972-9b95-67f33b640619",
+          "2411231c-5336-49ba-9257-f34a68c9c4ac",
           "181b1661-acd9-426a-a571-3a8c9c53474a",
           "04262a42-912e-42df-a29e-46c97d9fa708",
           "f94920d6-b11c-49ef-ab0f-f3c574ea55fc"
         ],
         "daily": [
-          "5fa6c7ef-16ef-4880-89a8-5aed5bdd4583",
+          "4a15043a-71a2-442e-9737-14df374de980",
           "4e32e577-d4fc-45b1-b443-a9476f3ad7c7",
           "dabbd5dc-5eb7-473f-b67b-63ed3671e8a4"
         ],
@@ -141270,13 +140545,13 @@
           "11a60754-5c6c-4bc1-ae08-fdb1830d69a4",
           "393583bd-f375-4a5b-977f-32c7d0928504",
           "82b5007a-c0bc-427b-9773-5d5561635adb",
-          "932ff010-cf18-4972-9b95-67f33b640619",
+          "2411231c-5336-49ba-9257-f34a68c9c4ac",
           "181b1661-acd9-426a-a571-3a8c9c53474a",
           "04262a42-912e-42df-a29e-46c97d9fa708",
           "f94920d6-b11c-49ef-ab0f-f3c574ea55fc"
         ],
         "daily": [
-          "436a360e-ad47-447f-9928-6bb0e6f6c4fe",
+          "4a15043a-71a2-442e-9737-14df374de980",
           "ee220c1a-94d6-4fef-9e12-1675a4236290",
           "97d3298e-0fe9-4840-bfe5-4bc81932ca71"
         ],
@@ -141383,7 +140658,7 @@
         "daily": [
           "14e37748-a740-49e2-ad2e-f79ce9eefbaa",
           "6954e6c9-67bd-4463-abc6-343bb7e4d690",
-          "69835543-2a82-446d-a360-13d8de5008e5",
+          "ab2aea21-2f3e-4e81-9483-b547c4d7b805",
           "2666530d-8630-4191-81e2-ca04e9fc67b8",
           "6220fb9f-b2df-477e-8f12-996fe655efcf",
           "ea3869db-079c-40fb-a074-634d322d82db"
@@ -142564,14 +141839,14 @@
           "11a60754-5c6c-4bc1-ae08-fdb1830d69a4",
           "393583bd-f375-4a5b-977f-32c7d0928504",
           "82b5007a-c0bc-427b-9773-5d5561635adb",
-          "932ff010-cf18-4972-9b95-67f33b640619",
+          "2411231c-5336-49ba-9257-f34a68c9c4ac",
           "181b1661-acd9-426a-a571-3a8c9c53474a",
           "04262a42-912e-42df-a29e-46c97d9fa708",
           "f94920d6-b11c-49ef-ab0f-f3c574ea55fc"
         ],
         "daily": [
-          "29dfa5a9-dde1-4982-8891-e99a233b733e",
-          "1b755da0-3eb2-42cb-af86-2185dc5f4de9",
+          "4a15043a-71a2-442e-9737-14df374de980",
+          "e50981bd-868b-4a91-a1e4-177b244e91ec",
           "25d91745-ab25-44c1-b955-bd9a3af39f2c"
         ],
         "best": "db2d1328-6a8d-4792-a29d-738e7634f7fd"
@@ -143027,7 +142302,7 @@
           "11a60754-5c6c-4bc1-ae08-fdb1830d69a4",
           "393583bd-f375-4a5b-977f-32c7d0928504",
           "82b5007a-c0bc-427b-9773-5d5561635adb",
-          "932ff010-cf18-4972-9b95-67f33b640619",
+          "2411231c-5336-49ba-9257-f34a68c9c4ac",
           "181b1661-acd9-426a-a571-3a8c9c53474a",
           "04262a42-912e-42df-a29e-46c97d9fa708",
           "f94920d6-b11c-49ef-ab0f-f3c574ea55fc"
@@ -143078,13 +142353,13 @@
           "11a60754-5c6c-4bc1-ae08-fdb1830d69a4",
           "393583bd-f375-4a5b-977f-32c7d0928504",
           "82b5007a-c0bc-427b-9773-5d5561635adb",
-          "932ff010-cf18-4972-9b95-67f33b640619",
+          "2411231c-5336-49ba-9257-f34a68c9c4ac",
           "181b1661-acd9-426a-a571-3a8c9c53474a",
           "04262a42-912e-42df-a29e-46c97d9fa708",
           "f94920d6-b11c-49ef-ab0f-f3c574ea55fc"
         ],
         "daily": [
-          "abf04277-6055-4fe3-8e7b-c7eb6d768e67",
+          "4a15043a-71a2-442e-9737-14df374de980",
           "9c7331fb-66bc-4e42-80a5-baeecb62fb4c",
           "8ad23dcc-71a3-4af7-adde-3b5405dc1bc7"
         ],
