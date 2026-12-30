@@ -261,8 +261,14 @@ test('the payment icons load on a country page (absolute paths)', async ({ page 
   await open(page);
   await page.locator('#localGrid .plan .js-buy').first().click();
   await page.locator('#coMethodCard').click();
-  const ok = await page.evaluate(() => [...document.querySelectorAll('#checkoutModal img.pay-ico')].every((i) => i.complete && i.naturalWidth > 0));
-  expect(ok).toBe(true);
+  // The click swaps the pay button's icon (#coPayIco → mir.svg): a NEW load starts at that moment. Each icon is read
+  // when its own load has ended — decode() resolves once the image is usable and rejects if it is broken — never
+  // mid-load (2026-12-26 run 51925374988: checked 6 ms after mir.svg's 200, before it was decoded).
+  await expect(page.locator('#coPayIco')).toHaveAttribute('src', '/assets/payment/mir.svg');
+  const icons = await page.evaluate(() => Promise.all([...document.querySelectorAll('#checkoutModal img.pay-ico')].map((i) =>
+    i.decode().then(() => ({ src: i.getAttribute('src'), ok: i.naturalWidth > 0 }), () => ({ src: i.getAttribute('src'), ok: false })))));
+  expect(icons.length).toBe(3);
+  expect(icons.filter((i) => !i.ok)).toEqual([]);
 });
 
 test('the home opens no checkout: it links to the country page, which does', async ({ page }) => {
