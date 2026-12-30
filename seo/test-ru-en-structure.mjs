@@ -17,12 +17,14 @@ import { isFrozenPage } from './frozen-pages.mjs';
 import { buildDictionaryGen } from './build-country-dictionary.mjs';
 import { renderAuthored, readRawProfile, loadPublishedCatalogue } from './page-claims.mjs';
 import { loadProfile } from './content-profile.mjs';
+import { templateHeadline, templateLead } from './ru-about-text.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const PAGES = countryPages();
 const GEN = buildDictionaryGen();
 const esc = (s) => String(s).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
 const DOC = loadPublishedCatalogue();
+const NAME_RU = new Map(JSON.parse(readFileSync(join(ROOT, 'seo', 'catalogue-countries.json'), 'utf8')).countries.map((c) => [c.slug, c.nameRu]));
 // The profile as the generator prints it: {{price:…}} already the catalogue amount, the
 // sentences the catalogue no longer bears out left out (seo/page-claims.mjs).
 const profile = (slug) => {
@@ -71,10 +73,19 @@ test('the authored text is under the plans, word for word: old H1 as H2, the lea
     assert.ok(html.indexOf('cp-sec about') > html.indexOf('id="tariffs"'), `${slug}: under the plans`);
     const why = html.indexOf('class="cp-sec why"'); const help = html.indexOf('class="cp-help"');
     assert.ok(html.indexOf('cp-sec about') < (why !== -1 ? why : help), `${slug}: before «Почему eSIM» / «Перед покупкой»`);
-    if (!p.h1) continue;
-    authored += 1;
-    assert.ok(about.includes(`<h2 id="aboutTitle">${esc(p.h1)}</h2>`), `${slug}: the old H1 as the H2`);
-    assert.ok(about.includes(`<p class="lead">${esc(p.lead)}</p>`), `${slug}: the lead`);
+    const raw = readRawProfile(slug);
+    if (raw && raw.h1) authored += 1;
+    // What the page must print: the authored headline / lead, or — on a page without one, or where the catalogue no
+    // longer bears it out (seo/page-claims.mjs left it out, seo/suppressed-claims.json lists it) — the template's own
+    // text (seo/ru-about-text.mjs). Never the left-out sentence, never nothing: exactly one H2 and one lead.
+    const name = NAME_RU.get(slug);
+    if (!p.h1 || !p.lead) assert.ok(name, `${slug}: its Russian name in seo/catalogue-countries.json (the template text)`);
+    const h2 = p.h1 || templateHeadline(name);
+    const lead = p.lead || templateLead(name);
+    assert.equal((about.match(/<h2 /g) || []).length, 1, `${slug}: one H2`);
+    assert.equal((about.match(/<p class="lead">/g) || []).length, 1, `${slug}: one lead`);
+    assert.ok(about.includes(`<h2 id="aboutTitle">${esc(h2)}</h2>`), `${slug}: the old H1 as the H2${p.h1 ? '' : ' (template)'}`);
+    assert.ok(about.includes(`<p class="lead">${esc(lead)}</p>`), `${slug}: the lead${p.lead ? '' : ' (template)'}`);
     for (const t of (p.intro || []).filter(Boolean)) assert.ok(about.includes(`<p class="intro">${esc(t)}</p>`), `${slug}: intro «${t.slice(0, 40)}…»`);
   }
   assert.ok(authored >= 50, `authored pages checked: ${authored}`);
