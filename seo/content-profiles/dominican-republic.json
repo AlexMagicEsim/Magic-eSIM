@@ -11,7 +11,7 @@
   "title": "eSIM для Доминиканы — местный тариф или пакет на Карибы",
   "description": "eSIM для Доминиканы: на отдых в стране хватает местного тарифа — от {{price:local_floor}} за 1 ГБ на 7 дней. Пакеты на Карибы нужны для поездок по островам; Кубу не покрывает ни один тариф.",
   "h1": "Доминикана: на курорт — местный тариф, на острова — пакет на Карибы",
-  "lead": "Если отдых проходит в Доминикане и на другие острова вы не собираетесь, региональный пакет не нужен: местные объёмные тарифы на тех же объёмах в разы дешевле. Например, 3 ГБ на 30 дней в местном блоке стоят {{price:g3}}, в пакете на обе Америки — {{price:am3}}.",
+  "lead": "Если отдых проходит в Доминикане и на другие острова вы не собираетесь, региональный пакет не нужен: местные объёмные тарифы на тех же объёмах в разы дешевле. Например, 5 ГБ на 30 дней в местном блоке стоят {{price:g5}}, в пакете на обе Америки — {{price:am5}}.",
   "intro": [
     "Местная линейка — от 1 ГБ на 7 дней за {{price:g1}} до 20 ГБ на 30 дней за {{price:g20}}; на 30 дней есть и 3, 5 и 10 ГБ — за {{price:g3}}, {{price:g5}} и {{price:g10}}. Отметка о пополнении стоит у всех местных объёмных тарифов.",
     "Пакеты на Карибы (в карточках — «Caribbean») из блока региональных тарифов нужны для поездки по нескольким островам; какие острова входят в пакет, видно в списке стран его карточки. Кубу не покрывает ни один тариф каталога — ни местный, ни региональный."
@@ -67,7 +67,7 @@
     "АТОР, https://www.atorus.ru/node/53251 (11.07.2023) — план комбинированных туров Куба + Доминикана; использовано только как основание для вопроса о Кубе, не как утверждение о популярности (проверено 2026-09-30)"
   ],
   "research_method": "Сетка DO снята с отрисованной страницы по трём блокам; состав семейств «Caribbean» — по coverage_country_codes. По итогам опровержения Гаити убрано из сюжета (уровень опасности 4 по Госдепу США), посуточная аномалия (3 ГБ в день дешевле 1 ГБ в день) не используется.",
-  "editor_notes": "WAVE 6, 2026-09-30. «В разы дешевле» — отношение (сейчас 2–3 раза), перепроверять при движении каталога. Состав пакетов на Карибы (Аруба и Багамы только в пакетах без пополнения) тестами не проверяется. ОБНОВЛЕНО 2026-10-25: ассортимент скрыл Caribbean 10 GB (30 дней, без пополнения) и Caribbean 3 GB на 30 дней с пополнением; в региональном блоке остались Caribbean 3 GB / 15 дней (без пополнения, с AW и BS) и Caribbean 5 / 20 GB / 30 дней (с пополнением, без AW и BS). FAQ о составе переписан под три пакета; пример цены в faq[0].a переведён с 10 ГБ на 20 ГБ. Витрина (assortment) показывает в региональном блоке ещё Best World 3 / 10 GB — их seo/coverage-claims.mjs не видит; текст о них ничего не говорит. 2026-12-18 (каталог 09:01): ушёл Caribbean 20 GB, оставшийся Caribbean 3 GB покрывает Арубу — утверждение «Арубу покрывают не все» снято; вопрос об Арубе заменён на общий вопрос о составе пакета.",
+  "editor_notes": "WAVE 6, 2026-09-30. «В разы дешевле» — отношение (сейчас 2–3 раза), перепроверять при движении каталога. Состав пакетов на Карибы (Аруба и Багамы только в пакетах без пополнения) тестами не проверяется. ОБНОВЛЕНО 2026-10-25: ассортимент скрыл Caribbean 10 GB (30 дней, без пополнения) и Caribbean 3 GB на 30 дней с пополнением; в региональном блоке остались Caribbean 3 GB / 15 дней (без пополнения, с AW и BS) и Caribbean 5 / 20 GB / 30 дней (с пополнением, без AW и BS). FAQ о составе переписан под три пакета; пример цены в faq[0].a переведён с 10 ГБ на 20 ГБ. Витрина (assortment) показывает в региональном блоке ещё Best World 3 / 10 GB — их seo/coverage-claims.mjs не видит; текст о них ничего не говорит. 2026-12-18 (каталог 09:01): ушёл Caribbean 20 GB, оставшийся Caribbean 3 GB покрывает Арубу — утверждение «Арубу покрывают не все» снято; вопрос об Арубе заменён на общий вопрос о составе пакета. 2026-12-30 (каталог 09:01): ушёл «Americas 3 GB» на 30 дней — лид был снят и остановил SEO refresh; пример в лиде переведён на 5 ГБ / 30 дней (есть в обоих каталогах), сравнение в faq[0] вынесено в отдельное утверждение.",
   "reviewed_by": "editorial",
   "last_reviewed": "2026-09-30",
   "coverage_claims": [
@@ -261,35 +261,51 @@
         },
         {
           "field": "lead",
-          "text": "Например, 3 ГБ на 30 дней в местном блоке стоят {{price:g3}}, в пакете на обе Америки — {{price:am3}}."
+          "text": "Например, 5 ГБ на 30 дней в местном блоке стоят {{price:g5}}, в пакете на обе Америки — {{price:am5}}."
+        }
+      ],
+      "terms": {
+        "local5": {
+          "block": "local",
+          "attrs": {
+            "data_gb": 5,
+            "validity_days": 30
+          }
         },
+        "am5": {
+          "block": "regional",
+          "attrs": {
+            "data_gb": 5,
+            "validity_days": 30
+          },
+          "family": "americas"
+        }
+      },
+      "assert": [
+        {
+          "left": "local5",
+          "op": "<=",
+          "right": "am5",
+          "factor": 2
+        }
+      ],
+      "note": "Stage B: amounts are substitutions; the claim keeps «local is at least twice cheaper» on 3/5/10 GB and anchors faq[0].a too. 2026-10-25: Caribbean 10 GB left the assortment; faq[0].a now compares 20 GB / 30 days (Dominican Republic 20 GB vs Caribbean 20 GB). 2026-10-25 (later): Caribbean 5 GB is not among the backend's 8 regional cards — the lead's example moved to 3 GB / 15 days (both shown); Dominican Republic 20 GB re-pinned to its successor 127bea68 (same 20 GB / 30 days). 2026-11-01 (backend #124: at an equal retail price the cheaper purchase is shown): the local 20 GB / 30 days slot is now MobiMatter d17617c4 «Dominican Republic 20 GB» (4900 ₽, top-up marked, as 127bea68 was); g20 and local20 re-pinned. 2026-10-25 (R4: same volume, a longer term for less hides the shorter): local and Caribbean 3 GB / 15 days are hidden; the 3 GB example is now local 30 days vs «Americas 3 GB» 30 days (still ≥ 2×). 2026-12-18 (catalogue 09:01): Caribbean 20 GB left the page (only Caribbean 3 GB / 15 days is shown); faq[0].a now compares local 20 GB with «Americas 20 GB» (4200 vs 12600 ₽, ≥ 2×). 2026-12-30 (catalogue 09:01): «Americas 3 GB» 30 days left the page and the lead was left out (SEO refresh red from 09:02). The lead's example now compares 5 GB / 30 days (local 1300 vs «Americas 5 GB» 3450 ₽, ≥ 2×; both on the pages' catalogue of 2026-12-24 and on 2026-12-30), and the faq[0] comparison is its own claim, so one regional card leaving takes out only the sentence that names it."
+    },
+    {
+      "id": "faq0-local-20gb-cheaper",
+      "anchors": [
         {
           "field": "faq[0].a",
           "text": "На 20 ГБ на 30 дней это {{price:g20}} в местном блоке против {{price:am20}} в пакете на обе Америки."
         }
       ],
       "terms": {
-        "local3": {
-          "block": "local",
-          "attrs": {
-            "data_gb": 3,
-            "validity_days": 30
-          }
-        },
         "local20": {
           "block": "local",
           "attrs": {
             "data_gb": 20,
             "validity_days": 30
           }
-        },
-        "am3": {
-          "block": "regional",
-          "attrs": {
-            "data_gb": 3,
-            "validity_days": 30
-          },
-          "family": "americas"
         },
         "am20": {
           "block": "regional",
@@ -302,19 +318,13 @@
       },
       "assert": [
         {
-          "left": "local3",
-          "op": "<=",
-          "right": "am3",
-          "factor": 2
-        },
-        {
           "left": "local20",
           "op": "<=",
           "right": "am20",
           "factor": 2
         }
       ],
-      "note": "Stage B: amounts are substitutions; the claim keeps «local is at least twice cheaper» on 3/5/10 GB and anchors faq[0].a too. 2026-10-25: Caribbean 10 GB left the assortment; faq[0].a now compares 20 GB / 30 days (Dominican Republic 20 GB vs Caribbean 20 GB). 2026-10-25 (later): Caribbean 5 GB is not among the backend's 8 regional cards — the lead's example moved to 3 GB / 15 days (both shown); Dominican Republic 20 GB re-pinned to its successor 127bea68 (same 20 GB / 30 days). 2026-11-01 (backend #124: at an equal retail price the cheaper purchase is shown): the local 20 GB / 30 days slot is now MobiMatter d17617c4 «Dominican Republic 20 GB» (4900 ₽, top-up marked, as 127bea68 was); g20 and local20 re-pinned. 2026-10-25 (R4: same volume, a longer term for less hides the shorter): local and Caribbean 3 GB / 15 days are hidden; the 3 GB example is now local 30 days vs «Americas 3 GB» 30 days (still ≥ 2×). 2026-12-18 (catalogue 09:01): Caribbean 20 GB left the page (only Caribbean 3 GB / 15 days is shown); faq[0].a now compares local 20 GB with «Americas 20 GB» (4200 vs 12600 ₽, ≥ 2×)."
+      "note": "Split from lead-local-times-cheaper 2026-12-30: local 20 GB / 30 days vs «Americas 20 GB» 30 days (4200 vs 12600 ₽, ≥ 2×)."
     }
   ],
   "price_refs": {
@@ -356,10 +366,10 @@
         "validity_days": 7
       }
     },
-    "am3": {
+    "am5": {
       "block": "regional",
       "attrs": {
-        "data_gb": 3,
+        "data_gb": 5,
         "validity_days": 30
       },
       "family": "americas"
