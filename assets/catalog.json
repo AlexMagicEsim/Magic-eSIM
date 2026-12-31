@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T09:01:58.280Z",
+  "generated_at": "2026-12-31T15:01:58.509Z",
   "source": "production-public-api",
   "package_count": 2434,
   "packages": [
@@ -4558,10 +4558,6 @@
       "price": 350,
       "networks": [
         {
-          "operator": "Vodafone",
-          "type": "5G"
-        },
-        {
           "operator": "Avea/Türk Telekom",
           "type": "5G"
         }
@@ -4576,8 +4572,7 @@
       "activation_policy": "unknown",
       "topup_available": true,
       "ip_export": [
-        "NL",
-        "FR"
+        "IL"
       ],
       "plan_type": "FIXED_VOLUME",
       "daily_gb": null,
@@ -9555,10 +9550,6 @@
       "price": 400,
       "networks": [
         {
-          "operator": "Vodafone",
-          "type": "5G"
-        },
-        {
           "operator": "Avea/Türk Telekom",
           "type": "5G"
         }
@@ -9568,13 +9559,12 @@
       ],
       "speed": "5G",
       "speed_note": "",
-      "fup_policy": "512 Kbps",
+      "fup_policy": "512Kbps",
       "hotspot_supported": null,
       "activation_policy": "unknown",
       "topup_available": true,
       "ip_export": [
-        "NL",
-        "FR"
+        "IL"
       ],
       "plan_type": "DAILY",
       "daily_gb": 5,
@@ -11670,10 +11660,6 @@
       "price": 2900,
       "networks": [
         {
-          "operator": "Vodafone",
-          "type": "5G"
-        },
-        {
           "operator": "Avea/Türk Telekom",
           "type": "5G"
         }
@@ -11688,8 +11674,7 @@
       "activation_policy": "unknown",
       "topup_available": true,
       "ip_export": [
-        "NL",
-        "FR"
+        "IL"
       ],
       "plan_type": "FIXED_VOLUME",
       "daily_gb": null,
@@ -13337,7 +13322,7 @@
       "package_id": "16812c73-f509-439f-b4c1-44b4b57a6515",
       "name": "MENA 10 GB",
       "country_code": "BH",
-      "region": "BH, EG, IQ, IL, JO, KW, MA, OM, QA, SA, TN, TR, AE",
+      "region": "BH, EG, IQ, IL, JO, KW, MA, OM, QA, SA, TN, TR",
       "coverage_country_codes": [
         "BH",
         "EG",
@@ -13350,10 +13335,9 @@
         "QA",
         "SA",
         "TN",
-        "TR",
-        "AE"
+        "TR"
       ],
-      "coverage_flags": "🇧🇭 🇪🇬 🇮🇶 🇮🇱 🇯🇴 🇰🇼 🇲🇦 🇴🇲 🇶🇦 🇸🇦 🇹🇳 🇹🇷 🇦🇪",
+      "coverage_flags": "🇧🇭 🇪🇬 🇮🇶 🇮🇱 🇯🇴 🇰🇼 🇲🇦 🇴🇲 🇶🇦 🇸🇦 🇹🇳 🇹🇷",
       "data_gb": 10,
       "validity_days": 30,
       "price": 3000,
@@ -19582,10 +19566,6 @@
       "price": 150,
       "networks": [
         {
-          "operator": "Vodafone",
-          "type": "5G"
-        },
-        {
           "operator": "Avea/Türk Telekom",
           "type": "5G"
         }
@@ -19600,8 +19580,7 @@
       "activation_policy": "unknown",
       "topup_available": true,
       "ip_export": [
-        "NL",
-        "FR"
+        "IL"
       ],
       "plan_type": "FIXED_VOLUME",
       "daily_gb": null,
@@ -22666,10 +22645,6 @@
       "price": 100,
       "networks": [
         {
-          "operator": "Vodafone",
-          "type": "5G"
-        },
-        {
           "operator": "Avea/Türk Telekom",
           "type": "5G"
         }
@@ -22679,13 +22654,12 @@
       ],
       "speed": "5G",
       "speed_note": "",
-      "fup_policy": "512 Kbps",
+      "fup_policy": "512Kbps",
       "hotspot_supported": null,
       "activation_policy": "unknown",
       "topup_available": false,
       "ip_export": [
-        "NL",
-        "FR"
+        "IL"
       ],
       "plan_type": "DAILY",
       "daily_gb": 0.49,
@@ -25547,10 +25521,6 @@
       "price": 300,
       "networks": [
         {
-          "operator": "Vodafone",
-          "type": "5G"
-        },
-        {
           "operator": "Avea/Türk Telekom",
           "type": "5G"
         }
@@ -25565,8 +25535,7 @@
       "activation_policy": "unknown",
       "topup_available": true,
       "ip_export": [
-        "NL",
-        "FR"
+        "IL"
       ],
       "plan_type": "FIXED_VOLUME",
       "daily_gb": null,
@@ -26075,10 +26044,6 @@
       "price": 400,
       "networks": [
         {
-          "operator": "Vodafone",
-          "type": "5G"
-        },
-        {
           "operator": "Avea/Türk Telekom",
           "type": "5G"
         }
@@ -26093,8 +26058,7 @@
       "activation_policy": "unknown",
       "topup_available": true,
       "ip_export": [
-        "NL",
-        "FR"
+        "IL"
       ],
       "plan_type": "FIXED_VOLUME",
       "daily_gb": null,
@@ -27561,10 +27525,6 @@
       "price": 600,
       "networks": [
         {
-          "operator": "Vodafone",
-          "type": "5G"
-        },
-        {
           "operator": "Avea/Türk Telekom",
           "type": "5G"
         }
@@ -27574,13 +27534,12 @@
       ],
       "speed": "5G",
       "speed_note": "",
-      "fup_policy": "512 Kbps",
+      "fup_policy": "512Kbps",
       "hotspot_supported": null,
       "activation_policy": "unknown",
       "topup_available": true,
       "ip_export": [
-        "NL",
-        "FR"
+        "IL"
       ],
       "plan_type": "DAILY",
       "daily_gb": 10,
@@ -31333,10 +31292,6 @@
       "price": 650,
       "networks": [
         {
-          "operator": "Vodafone",
-          "type": "5G"
-        },
-        {
           "operator": "Avea/Türk Telekom",
           "type": "5G"
         }
@@ -31351,8 +31306,7 @@
       "activation_policy": "unknown",
       "topup_available": true,
       "ip_export": [
-        "NL",
-        "FR"
+        "IL"
       ],
       "plan_type": "FIXED_VOLUME",
       "daily_gb": null,
@@ -33862,10 +33816,6 @@
       "price": 200,
       "networks": [
         {
-          "operator": "Vodafone",
-          "type": "5G"
-        },
-        {
           "operator": "Avea/Türk Telekom",
           "type": "5G"
         }
@@ -33875,18 +33825,17 @@
       ],
       "speed": "5G",
       "speed_note": "",
-      "fup_policy": "500 Kbps",
+      "fup_policy": "512Kbps",
       "hotspot_supported": null,
       "activation_policy": "unknown",
       "topup_available": true,
       "ip_export": [
-        "NL",
-        "FR"
+        "IL"
       ],
       "plan_type": "DAILY",
       "daily_gb": 2,
       "daily_term_mode": "PER_DAY",
-      "daily_throttle_label": "500 Kbps",
+      "daily_throttle_label": "512 Kbps",
       "daily_throttle_continues": false,
       "daily_reset_confirmed": false,
       "sellable_days": [
@@ -38211,7 +38160,7 @@
       "package_id": "46837a37-eeb3-47c7-8b2b-a342a6a1e2c5",
       "name": "MENA 3 GB",
       "country_code": "BH",
-      "region": "BH, EG, IQ, IL, JO, KW, MA, OM, QA, SA, TN, TR, AE",
+      "region": "BH, EG, IQ, IL, JO, KW, MA, OM, QA, SA, TN, TR",
       "coverage_country_codes": [
         "BH",
         "EG",
@@ -38224,10 +38173,9 @@
         "QA",
         "SA",
         "TN",
-        "TR",
-        "AE"
+        "TR"
       ],
-      "coverage_flags": "🇧🇭 🇪🇬 🇮🇶 🇮🇱 🇯🇴 🇰🇼 🇲🇦 🇴🇲 🇶🇦 🇸🇦 🇹🇳 🇹🇷 🇦🇪",
+      "coverage_flags": "🇧🇭 🇪🇬 🇮🇶 🇮🇱 🇯🇴 🇰🇼 🇲🇦 🇴🇲 🇶🇦 🇸🇦 🇹🇳 🇹🇷",
       "data_gb": 3,
       "validity_days": 30,
       "price": 1350,
@@ -41430,7 +41378,7 @@
       "package_id": "4c999610-ed78-4846-9cc8-77a1d087816c",
       "name": "MENA 2 GB",
       "country_code": "BH",
-      "region": "BH, EG, IQ, IL, JO, KW, MA, OM, QA, SA, TN, TR, AE",
+      "region": "BH, EG, IQ, IL, JO, KW, MA, OM, QA, SA, TN, TR",
       "coverage_country_codes": [
         "BH",
         "EG",
@@ -41443,10 +41391,9 @@
         "QA",
         "SA",
         "TN",
-        "TR",
-        "AE"
+        "TR"
       ],
-      "coverage_flags": "🇧🇭 🇪🇬 🇮🇶 🇮🇱 🇯🇴 🇰🇼 🇲🇦 🇴🇲 🇶🇦 🇸🇦 🇹🇳 🇹🇷 🇦🇪",
+      "coverage_flags": "🇧🇭 🇪🇬 🇮🇶 🇮🇱 🇯🇴 🇰🇼 🇲🇦 🇴🇲 🇶🇦 🇸🇦 🇹🇳 🇹🇷",
       "data_gb": 2,
       "validity_days": 15,
       "price": 1100,
@@ -47795,10 +47742,6 @@
       "price": 300,
       "networks": [
         {
-          "operator": "Vodafone",
-          "type": "5G"
-        },
-        {
           "operator": "Avea/Türk Telekom",
           "type": "5G"
         }
@@ -47808,13 +47751,12 @@
       ],
       "speed": "5G",
       "speed_note": "",
-      "fup_policy": "1 Mbps",
+      "fup_policy": "1Mbps",
       "hotspot_supported": null,
       "activation_policy": "unknown",
       "topup_available": true,
       "ip_export": [
-        "NL",
-        "FR"
+        "IL"
       ],
       "plan_type": "DAILY",
       "daily_gb": 3,
@@ -49793,7 +49735,7 @@
       "package_id": "6067cb8b-e930-479b-b8b6-536e54ee2093",
       "name": "MENA 5 GB",
       "country_code": "BH",
-      "region": "BH, EG, IQ, IL, JO, KW, MA, OM, QA, SA, TN, TR, AE",
+      "region": "BH, EG, IQ, IL, JO, KW, MA, OM, QA, SA, TN, TR",
       "coverage_country_codes": [
         "BH",
         "EG",
@@ -49806,10 +49748,9 @@
         "QA",
         "SA",
         "TN",
-        "TR",
-        "AE"
+        "TR"
       ],
-      "coverage_flags": "🇧🇭 🇪🇬 🇮🇶 🇮🇱 🇯🇴 🇰🇼 🇲🇦 🇴🇲 🇶🇦 🇸🇦 🇹🇳 🇹🇷 🇦🇪",
+      "coverage_flags": "🇧🇭 🇪🇬 🇮🇶 🇮🇱 🇯🇴 🇰🇼 🇲🇦 🇴🇲 🇶🇦 🇸🇦 🇹🇳 🇹🇷",
       "data_gb": 5,
       "validity_days": 30,
       "price": 1850,
@@ -64032,7 +63973,7 @@
       "package_id": "7b69f85c-4b7f-4fad-924f-ff5f882d7f23",
       "name": "MENA 20 GB",
       "country_code": "BH",
-      "region": "BH, EG, IQ, IL, JO, KW, MA, OM, QA, SA, TN, TR, AE",
+      "region": "BH, EG, IQ, IL, JO, KW, MA, OM, QA, SA, TN, TR",
       "coverage_country_codes": [
         "BH",
         "EG",
@@ -64045,10 +63986,9 @@
         "QA",
         "SA",
         "TN",
-        "TR",
-        "AE"
+        "TR"
       ],
-      "coverage_flags": "🇧🇭 🇪🇬 🇮🇶 🇮🇱 🇯🇴 🇰🇼 🇲🇦 🇴🇲 🇶🇦 🇸🇦 🇹🇳 🇹🇷 🇦🇪",
+      "coverage_flags": "🇧🇭 🇪🇬 🇮🇶 🇮🇱 🇯🇴 🇰🇼 🇲🇦 🇴🇲 🇶🇦 🇸🇦 🇹🇳 🇹🇷",
       "data_gb": 20,
       "validity_days": 30,
       "price": 5200,
@@ -82374,10 +82314,6 @@
       "price": 1050,
       "networks": [
         {
-          "operator": "Vodafone",
-          "type": "5G"
-        },
-        {
           "operator": "Avea/Türk Telekom",
           "type": "5G"
         }
@@ -82392,8 +82328,7 @@
       "activation_policy": "unknown",
       "topup_available": true,
       "ip_export": [
-        "NL",
-        "FR"
+        "IL"
       ],
       "plan_type": "FIXED_VOLUME",
       "daily_gb": null,
@@ -88347,10 +88282,6 @@
       "price": 2550,
       "networks": [
         {
-          "operator": "Vodafone",
-          "type": "5G"
-        },
-        {
           "operator": "Avea/Türk Telekom",
           "type": "5G"
         }
@@ -88365,8 +88296,7 @@
       "activation_policy": "unknown",
       "topup_available": true,
       "ip_export": [
-        "NL",
-        "FR"
+        "IL"
       ],
       "plan_type": "FIXED_VOLUME",
       "daily_gb": null,
@@ -96652,10 +96582,6 @@
       "price": 200,
       "networks": [
         {
-          "operator": "Vodafone",
-          "type": "5G"
-        },
-        {
           "operator": "Avea/Türk Telekom",
           "type": "5G"
         }
@@ -96670,8 +96596,7 @@
       "activation_policy": "unknown",
       "topup_available": true,
       "ip_export": [
-        "NL",
-        "FR"
+        "IL"
       ],
       "plan_type": "FIXED_VOLUME",
       "daily_gb": null,
@@ -100147,10 +100072,6 @@
       "price": 150,
       "networks": [
         {
-          "operator": "Vodafone",
-          "type": "5G"
-        },
-        {
           "operator": "Avea/Türk Telekom",
           "type": "5G"
         }
@@ -100160,13 +100081,12 @@
       ],
       "speed": "5G",
       "speed_note": "",
-      "fup_policy": "1 Mbps",
+      "fup_policy": "1Mbps",
       "hotspot_supported": null,
       "activation_policy": "unknown",
       "topup_available": true,
       "ip_export": [
-        "NL",
-        "FR"
+        "IL"
       ],
       "plan_type": "DAILY",
       "daily_gb": 1,
@@ -119879,7 +119799,7 @@
       "package_id": "de6c004d-6390-4721-9a22-e5b56a6c87af",
       "name": "MENA 1 GB",
       "country_code": "BH",
-      "region": "BH, EG, IQ, IL, JO, KW, MA, OM, QA, SA, TN, TR, AE",
+      "region": "BH, EG, IQ, IL, JO, KW, MA, OM, QA, SA, TN, TR",
       "coverage_country_codes": [
         "BH",
         "EG",
@@ -119892,10 +119812,9 @@
         "QA",
         "SA",
         "TN",
-        "TR",
-        "AE"
+        "TR"
       ],
-      "coverage_flags": "🇧🇭 🇪🇬 🇮🇶 🇮🇱 🇯🇴 🇰🇼 🇲🇦 🇴🇲 🇶🇦 🇸🇦 🇹🇳 🇹🇷 🇦🇪",
+      "coverage_flags": "🇧🇭 🇪🇬 🇮🇶 🇮🇱 🇯🇴 🇰🇼 🇲🇦 🇴🇲 🇶🇦 🇸🇦 🇹🇳 🇹🇷",
       "data_gb": 1,
       "validity_days": 7,
       "price": 700,
@@ -137073,12 +136992,10 @@
         ],
         "regional": [
           "e0fa7b09-b6e1-47ae-baba-2faccb51fd2b",
-          "4c999610-ed78-4846-9cc8-77a1d087816c",
-          "46837a37-eeb3-47c7-8b2b-a342a6a1e2c5",
+          "11a60754-5c6c-4bc1-ae08-fdb1830d69a4",
+          "599d62d8-67f9-4f24-8dd3-e0a966b1a106",
           "4207e8fa-d7a0-4ed9-a6aa-681214189243",
-          "6067cb8b-e930-479b-b8b6-536e54ee2093",
-          "16812c73-f509-439f-b4c1-44b4b57a6515",
-          "7b69f85c-4b7f-4fad-924f-ff5f882d7f23"
+          "04262a42-912e-42df-a29e-46c97d9fa708"
         ],
         "daily": [
           "08cf43a3-34ab-4c3c-9ce1-131b5322b79a",

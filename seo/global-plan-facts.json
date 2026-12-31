@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "source": "production-public-api?market=global",
  "countries": {
   "AD": {
@@ -1195,7 +1195,6 @@
     "OM",
     "TR",
     "AD",
-    "AE",
     "AF",
     "AL",
     "AM",
@@ -1211,7 +1210,8 @@
     "CZ",
     "DE",
     "DK",
-    "EE"
+    "EE",
+    "ES"
    ],
    "daily": {
     "gb_per_day": [
@@ -3050,7 +3050,6 @@
    "also": [
     "MA",
     "TN",
-    "AE",
     "BH",
     "IL",
     "IQ",
@@ -3071,7 +3070,8 @@
     "SN",
     "UG",
     "ZA",
-    "BF"
+    "BF",
+    "BJ"
    ],
    "daily": {
     "gb_per_day": [
@@ -5309,7 +5309,6 @@
     ]
    },
    "also": [
-    "AE",
     "BH",
     "EG",
     "IL",
@@ -6445,7 +6444,6 @@
    "also": [
     "EG",
     "TN",
-    "AE",
     "BH",
     "IL",
     "IQ",
@@ -6466,7 +6464,8 @@
     "SN",
     "UG",
     "ZA",
-    "BF"
+    "BF",
+    "BJ"
    ],
    "daily": {
     "gb_per_day": [
@@ -7999,7 +7998,6 @@
     "QA",
     "TR",
     "AD",
-    "AE",
     "AF",
     "AL",
     "AM",
@@ -8015,7 +8013,8 @@
     "CZ",
     "DE",
     "DK",
-    "EE"
+    "EE",
+    "EG"
    ],
    "daily": {
     "gb_per_day": [
@@ -9953,7 +9952,6 @@
    },
    "also": [
     "DZ",
-    "AE",
     "BH",
     "EG",
     "IL",
@@ -12128,6 +12126,7 @@
       30
      ],
      "shown_on": [
+      "AE",
       "AG",
       "AI",
       "AW",
@@ -12190,6 +12189,9 @@
   }
  },
  "held": {
+  "AE": {
+   "since": "2026-12-31"
+  },
   "MV": {
    "since": "2026-12-24"
   }
