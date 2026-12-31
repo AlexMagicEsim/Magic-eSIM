@@ -1275,9 +1275,9 @@
       "nameRu": "Гваделупа",
       "flagEmoji": "🇬🇵",
       "local_count": 6,
-      "regional_count": 4,
+      "regional_count": 3,
       "daily_count": 5,
-      "total_count": 15,
+      "total_count": 14,
       "min_price_rub": 150,
       "volumes": [
         1,
@@ -2515,10 +2515,10 @@
       "slug": "colombia",
       "nameRu": "Колумбия",
       "flagEmoji": "🇨🇴",
-      "local_count": 7,
+      "local_count": 6,
       "regional_count": 8,
       "daily_count": 4,
-      "total_count": 19,
+      "total_count": 18,
       "min_price_rub": 400,
       "volumes": [
         1,
@@ -3070,7 +3070,7 @@
       "regional_count": 8,
       "daily_count": 6,
       "total_count": 21,
-      "min_price_rub": 800,
+      "min_price_rub": 700,
       "volumes": [
         1,
         2,
@@ -5785,6 +5785,6 @@
     }
   ],
   "unnamed": [],
-  "fetched_at": "2026-12-24T15:01:49.470Z",
+  "fetched_at": "2026-12-30T09:01:58.280Z",
   "source": "assets/catalog.json"
 }
