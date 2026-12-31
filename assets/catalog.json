@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T15:01:58.509Z",
+  "generated_at": "2026-12-31T17:17:18.742Z",
   "source": "production-public-api",
   "package_count": 2434,
   "packages": [
@@ -9559,7 +9559,7 @@
       ],
       "speed": "5G",
       "speed_note": "",
-      "fup_policy": "512Kbps",
+      "fup_policy": "512 Kbps",
       "hotspot_supported": null,
       "activation_policy": "unknown",
       "topup_available": true,
@@ -22654,7 +22654,7 @@
       ],
       "speed": "5G",
       "speed_note": "",
-      "fup_policy": "512Kbps",
+      "fup_policy": "512 Kbps",
       "hotspot_supported": null,
       "activation_policy": "unknown",
       "topup_available": false,
@@ -27534,7 +27534,7 @@
       ],
       "speed": "5G",
       "speed_note": "",
-      "fup_policy": "512Kbps",
+      "fup_policy": "512 Kbps",
       "hotspot_supported": null,
       "activation_policy": "unknown",
       "topup_available": true,
@@ -33825,7 +33825,7 @@
       ],
       "speed": "5G",
       "speed_note": "",
-      "fup_policy": "512Kbps",
+      "fup_policy": "512 Kbps",
       "hotspot_supported": null,
       "activation_policy": "unknown",
       "topup_available": true,
@@ -47729,77 +47729,6 @@
       "sellable_days": []
     },
     {
-      "package_id": "5b266b1e-d14a-49dd-8b10-05963b87792d",
-      "name": "Turkey 3GB/Day FUP1Mbps",
-      "country_code": "TR",
-      "region": "TR",
-      "coverage_country_codes": [
-        "TR"
-      ],
-      "coverage_flags": "🇹🇷",
-      "data_gb": 0,
-      "validity_days": null,
-      "price": 300,
-      "networks": [
-        {
-          "operator": "Avea/Türk Telekom",
-          "type": "5G"
-        }
-      ],
-      "network_technologies": [
-        "5G"
-      ],
-      "speed": "5G",
-      "speed_note": "",
-      "fup_policy": "1Mbps",
-      "hotspot_supported": null,
-      "activation_policy": "unknown",
-      "topup_available": true,
-      "ip_export": [
-        "IL"
-      ],
-      "plan_type": "DAILY",
-      "daily_gb": 3,
-      "daily_term_mode": "PER_DAY",
-      "daily_throttle_label": "1 Mbps",
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": [
-        3,
-        5,
-        7,
-        10,
-        15,
-        30
-      ],
-      "term_prices": [
-        {
-          "days": 3,
-          "price": 850
-        },
-        {
-          "days": 5,
-          "price": 1200
-        },
-        {
-          "days": 7,
-          "price": 1650
-        },
-        {
-          "days": 10,
-          "price": 2250
-        },
-        {
-          "days": 15,
-          "price": 3000
-        },
-        {
-          "days": 30,
-          "price": 5550
-        }
-      ]
-    },
-    {
       "package_id": "5b2b1251-fc2d-417d-b3cb-f47366f27d3a",
       "name": "Saint Barthelemy 1GB 7Days",
       "country_code": "BL",
@@ -52817,6 +52746,77 @@
         {
           "days": 30,
           "price": 64250
+        }
+      ]
+    },
+    {
+      "package_id": "669045b9-41b1-405c-9d5c-48bce911b674",
+      "name": "Turkey 3GB/Day FUP1Mbps Premium",
+      "country_code": "TR",
+      "region": "TR",
+      "coverage_country_codes": [
+        "TR"
+      ],
+      "coverage_flags": "🇹🇷",
+      "data_gb": 0,
+      "validity_days": null,
+      "price": 300,
+      "networks": [
+        {
+          "operator": "Avea/Türk Telekom",
+          "type": "5G"
+        }
+      ],
+      "network_technologies": [
+        "5G"
+      ],
+      "speed": "5G",
+      "speed_note": "",
+      "fup_policy": "1 Mbps",
+      "hotspot_supported": null,
+      "activation_policy": "unknown",
+      "topup_available": true,
+      "ip_export": [
+        "IL"
+      ],
+      "plan_type": "DAILY",
+      "daily_gb": 3,
+      "daily_term_mode": "PER_DAY",
+      "daily_throttle_label": "1 Mbps",
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": [
+        3,
+        5,
+        7,
+        10,
+        15,
+        30
+      ],
+      "term_prices": [
+        {
+          "days": 3,
+          "price": 850
+        },
+        {
+          "days": 5,
+          "price": 1200
+        },
+        {
+          "days": 7,
+          "price": 1650
+        },
+        {
+          "days": 10,
+          "price": 2250
+        },
+        {
+          "days": 15,
+          "price": 3000
+        },
+        {
+          "days": 30,
+          "price": 5550
         }
       ]
     },
@@ -100081,7 +100081,7 @@
       ],
       "speed": "5G",
       "speed_note": "",
-      "fup_policy": "1Mbps",
+      "fup_policy": "1 Mbps",
       "hotspot_supported": null,
       "activation_policy": "unknown",
       "topup_available": true,
@@ -141968,7 +141968,7 @@
           "28ef7aec-58a2-40f3-bde6-cc931635e1ab",
           "bd1dcddb-bd54-49da-af0d-f33d23fb0fc6",
           "3e6ebfb7-0a22-43d5-b9a2-7b307daa08b8",
-          "5b266b1e-d14a-49dd-8b10-05963b87792d",
+          "669045b9-41b1-405c-9d5c-48bce911b674",
           "115e423d-c54f-4083-b68f-091103ac405a",
           "337ea921-94da-4d12-96d4-055f56709fec"
         ],
