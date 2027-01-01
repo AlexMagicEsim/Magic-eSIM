@@ -7,12 +7,13 @@ import { execFileSync, spawnSync } from 'node:child_process';
 import {
   ORIGIN, ENDPOINT, MAX_URLS, BATCH_SIZE, BATCH_PAUSE_MS, WAIT_BUDGET_MS, RETRY_DELAYS_MS, RETRY_AFTER_CAP_MS,
   FOREIGN_PREFIXES, KEY_FILE_RE,
-  readKey, sitemapLocs, isRuSiteUrl, changedPages, robotsRules, robotsAllows, pageFacts, repoPath,
+  readKey, sitemapLocs, isPublicSiteUrl, NOT_PAGES, RU_ROOT_DOCUMENTS, changedPages, robotsRules, robotsAllows, pageFacts, repoPath,
   selectUrls, liveCheck, buildBody, batches, submit, submitBatches, internalLinks,
 } from './indexnow.mjs';
 import { allowRule, directoryRules } from '../scripts/build-pages-artifact.mjs';
 import { prefixedSiteLocales } from './locales.mjs';
 import { contentHash } from './build-sitemap.mjs';
+import { scopeOf, restoredScope, scopeSitemap } from './publication-scope.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const read = (rel) => (existsSync(join(ROOT, rel)) ? readFileSync(join(ROOT, rel), 'utf8') : null);
@@ -20,6 +21,12 @@ const SITEMAP = read('sitemap.xml');
 const ROBOTS = read('robots.txt');
 const STATE = JSON.parse(read('seo/sitemap-lastmod.json'));
 const { key: KEY, file: KEY_FILE } = readKey(ROOT);
+// The live publication (EN only since 2026-11-09) and the restored one (every enabled language public): the rules are
+// the same, only the set of public pages differs. Russian scenarios run on the restored scope.
+const LIVE = scopeOf();
+const RESTORED = restoredScope();
+const PUBLISHED = scopeSitemap(SITEMAP, LIVE);
+const isRuPage = (u) => { const p = new URL(u).pathname; return p.startsWith('/ru/') || RU_ROOT_DOCUMENTS.includes(p); };
 
 /* ---------------------------------------------------------------- key file */
 
@@ -52,21 +59,27 @@ test('readKey refuses a key file whose body differs from its name', async () => 
 
 /* ---------------------------------------------------------------- which URLs */
 
-test('a RU-segment URL is https://magicesim.store/ru/… (or a Russian document at the root), without query or fragment', () => {
+test('a public page URL: our host, the sitemap form, a page path — never a hidden language, a technical path or another host', () => {
   for (const p of prefixedSiteLocales()) assert.ok(FOREIGN_PREFIXES.includes(p.prefix), p.prefix);
   assert.ok(!FOREIGN_PREFIXES.includes('ru'));
-  for (const u of [`${ORIGIN}/ru/`, `${ORIGIN}/ru/esim/china/`, `${ORIGIN}/ru/iphone.html`, `${ORIGIN}/ru/esim/`, `${ORIGIN}/terms.html`, `${ORIGIN}/privacy.html`]) {
-    assert.equal(isRuSiteUrl(u), true, u);
+  // the live publication: the English pages at the root
+  for (const u of [`${ORIGIN}/`, `${ORIGIN}/destinations/china/`, `${ORIGIN}/destinations/`, `${ORIGIN}/guides/iphone/`]) assert.equal(isPublicSiteUrl(u, LIVE), true, u);
+  // hidden languages (RU, ES, DE, FR, ZH, KO), the Russian root documents and the kept Russian pages: never, live
+  for (const u of [`${ORIGIN}/ru/`, `${ORIGIN}/ru/esim/china/`, `${ORIGIN}/ru/iphone.html`, `${ORIGIN}/terms.html`, `${ORIGIN}/privacy.html`,
+    `${ORIGIN}/es/esim/turkey/`, `${ORIGIN}/de/`, `${ORIGIN}/zh/`, `${ORIGIN}/ko/esim/japan/`]) assert.equal(isPublicSiteUrl(u, LIVE), false, u);
+  // restored: the same rule lets the Russian (and Spanish) pages through again
+  for (const u of [`${ORIGIN}/ru/`, `${ORIGIN}/ru/esim/china/`, `${ORIGIN}/terms.html`, `${ORIGIN}/privacy.html`, `${ORIGIN}/es/esim/turkey/`]) assert.equal(isPublicSiteUrl(u, RESTORED), true, u);
+  // technical paths and non-pages, in any scope
+  for (const scope of [LIVE, RESTORED]) {
+    for (const x of NOT_PAGES) assert.equal(isPublicSiteUrl(`${ORIGIN}${x}`, scope), false, x);
+    for (const u of [`${ORIGIN}/app/`, `${ORIGIN}/pay/s/x/`, `${ORIGIN}/assets/site.css`, `${ORIGIN}/.well-known/bimi/magic-esim.svg`,
+      `${ORIGIN}/${KEY}.txt`, `${ORIGIN}/sitemap.xml`, `${ORIGIN}/robots.txt`, `${ORIGIN}/404.html`, `${ORIGIN}/payment-success.html`,
+      `${ORIGIN}/index.html`, `${ORIGIN}/iphone.html`,
+      'http://magicesim.store/destinations/china/', 'https://www.magicesim.store/destinations/china/', 'https://magicesim.store.evil.example/',
+      'https://evil.example/https://magicesim.store/', `${ORIGIN}/destinations/china/?x=1`, `${ORIGIN}/destinations/china/#plans`,
+      'https://user@magicesim.store/destinations/', 'https://MAGICESIM.store/destinations/', 'not a url', '']) assert.equal(isPublicSiteUrl(u, scope), false, u);
   }
-  // EN-root migration: «/» is the English home and is NEVER a RU URL; nor is anything else at the root or an old path.
-  for (const u of [`${ORIGIN}/`, `${ORIGIN}/destinations/china/`, `${ORIGIN}/guides/iphone/`, `${ORIGIN}/support/`, `${ORIGIN}/esim/china/`,
-    `${ORIGIN}/iphone.html`, `${ORIGIN}/index.html`, `${ORIGIN}/rux/`, `${ORIGIN}/payment-success.html`,
-    `${ORIGIN}/en/`, `${ORIGIN}/en/esim/china/`, `${ORIGIN}/es/esim/turkey/`, `${ORIGIN}/zh/`, `${ORIGIN}/ko/esim/japan/`,
-    'http://magicesim.store/ru/esim/china/', 'https://www.magicesim.store/ru/esim/china/', 'https://magicesim.store.evil.example/esim/',
-    'https://evil.example/https://magicesim.store/', `${ORIGIN}/ru/esim/china/?x=1`, `${ORIGIN}/ru/esim/china/#plans`,
-    'https://user@magicesim.store/ru/esim/', 'https://MAGICESIM.store/esim/', 'not a url', '']) assert.equal(isRuSiteUrl(u), false, u);
 });
-
 test('changedPages: a moved lastmod or hash, or a new URL — and nothing without a base', () => {
   const base = { pages: { a: { hash: '1', lastmod: '2026-11-01' }, b: { hash: '2', lastmod: '2026-11-01' }, c: { hash: '3', lastmod: '2026-11-01' } } };
   const head = { pages: { a: { hash: '1', lastmod: '2026-11-01' }, b: { hash: '9', lastmod: '2026-11-01' }, c: { hash: '3', lastmod: '2026-11-06' }, d: { hash: '4', lastmod: '2026-11-06' } } };
@@ -100,44 +113,49 @@ test('pageFacts and repoPath', () => {
   assert.equal(repoPath(`${ORIGIN}/ru/iphone.html`), 'ru/iphone.html');
 });
 
-test('every RU sitemap URL of this commit passes selection; no international, payment or app URL ever does', () => {
-  const all = selectUrls({ baseState: { pages: {} }, headState: STATE, sitemapXml: SITEMAP, robotsTxt: ROBOTS, read });
-  const ruLocs = sitemapLocs(SITEMAP).filter(isRuSiteUrl);
-  assert.ok(ruLocs.length > 150, `RU sitemap URLs: ${ruLocs.length}`);
-  assert.deepEqual(all.send, [...ruLocs].filter((u) => STATE.pages[u]).sort(), 'every RU page has a self canonical, no noindex, robots allows it');
-  assert.ok(all.send.every(isRuSiteUrl));
-  assert.ok(all.skipped.every((s) => !isRuSiteUrl(s.url) || !ruLocs.includes(s.url)), JSON.stringify(all.skipped.slice(0, 3)));
-  assert.ok(all.skipped.some((s) => s.url.startsWith(`${ORIGIN}/destinations/`)), 'the English pages are seen and skipped');
-  assert.ok(all.skipped.some((s) => s.url === `${ORIGIN}/`), 'the English home «/» is seen and skipped');
-  assert.ok(!all.send.includes(`${ORIGIN}/`), '«/» is never sent');
-  assert.ok(all.send.length <= MAX_URLS, 'the whole RU segment fits under the cap');
+test('every PUBLISHED sitemap URL of this commit passes selection; no hidden language, payment or app URL ever does', () => {
+  const pub = sitemapLocs(PUBLISHED);
+  assert.ok(pub.length >= 20 && pub.every((u) => isPublicSiteUrl(u, LIVE)), `published sitemap URLs: ${pub.length}`);
+  const all = selectUrls({ baseState: { pages: {} }, headState: STATE, sitemapXml: PUBLISHED, robotsTxt: ROBOTS, read });
+  assert.deepEqual(all.send, pub.filter((u) => STATE.pages[u]).sort(), 'every published page has a self canonical, no noindex, robots allows it');
+  assert.ok(all.send.includes(`${ORIGIN}/`) && all.send.includes(`${ORIGIN}/destinations/china/`), 'the English home and country pages go');
+  assert.ok(!all.send.some(isRuPage), 'no Russian page while Russian is hidden');
+  // even an UNSCOPED sitemap (every language) cannot send a hidden page: the URL rule checks the scope itself
+  const unscoped = selectUrls({ baseState: { pages: {} }, headState: STATE, sitemapXml: SITEMAP, robotsTxt: ROBOTS, read });
+  assert.deepEqual(unscoped.send, all.send);
+  assert.ok(unscoped.skipped.some((s) => s.url === `${ORIGIN}/ru/esim/china/` && /not a public page/.test(s.why)), 'a hidden page is seen and skipped');
+  assert.ok(unscoped.skipped.some((s) => s.url.startsWith(`${ORIGIN}/es/`) && /not a public page/.test(s.why)), 'a hidden Spanish page too');
+  assert.ok(all.send.length <= MAX_URLS);
+  // restored: the same selection sends the Russian pages again (every language public)
+  const ru = selectUrls({ baseState: { pages: {} }, headState: STATE, sitemapXml: SITEMAP, robotsTxt: ROBOTS, read, scope: RESTORED });
+  assert.ok(ru.send.filter(isRuPage).length > 150, 'the Russian pages go when Russian is public');
+  assert.ok(ru.send.length <= MAX_URLS, 'the whole restored site fits under the cap');
 });
-
-test('a real-looking deployment: only the changed RU page is sent; its English twin, a stray and a noindex page are skipped', () => {
+test('a real-looking deployment: only the changed public page is sent; its hidden Russian twin, a stray and a noindex page are skipped', () => {
   const head = structuredClone(STATE);
   const base = structuredClone(STATE);
   base.pages[`${ORIGIN}/ru/esim/china/`].lastmod = '2000-01-01';
   base.pages[`${ORIGIN}/destinations/china/`].lastmod = '2000-01-01';
   head.pages[`${ORIGIN}/payment-success.html`] = { hash: 'x', lastmod: '2026-11-06' };
-  head.pages[`${ORIGIN}/ru/esim/not-a-page/`] = { hash: 'x', lastmod: '2026-11-06' };
-  const r = selectUrls({ baseState: base, headState: head, sitemapXml: SITEMAP, robotsTxt: ROBOTS, read });
-  assert.deepEqual(r.send, [`${ORIGIN}/ru/esim/china/`]);
+  head.pages[`${ORIGIN}/destinations/not-a-page/`] = { hash: 'x', lastmod: '2026-11-06' };
+  const r = selectUrls({ baseState: base, headState: head, sitemapXml: PUBLISHED, robotsTxt: ROBOTS, read });
+  assert.deepEqual(r.send, [`${ORIGIN}/destinations/china/`]);
   const why = Object.fromEntries(r.skipped.map((s) => [s.url, s.why]));
-  assert.equal(why[`${ORIGIN}/destinations/china/`], 'not a RU-segment URL of the site');
-  assert.equal(why[`${ORIGIN}/ru/esim/not-a-page/`], 'not in sitemap.xml');
-  assert.equal(why[`${ORIGIN}/payment-success.html`], 'not a RU-segment URL of the site'); // a Russian root page outside RU_ROOT_DOCUMENTS
+  assert.match(why[`${ORIGIN}/ru/esim/china/`], /not a public page/);
+  assert.equal(why[`${ORIGIN}/destinations/not-a-page/`], 'not in sitemap.xml');
+  assert.match(why[`${ORIGIN}/payment-success.html`], /not a public page/);
   // a page whose committed canonical points elsewhere, or that says noindex, is not sent
-  const html = read('ru/esim/china/index.html');
-  const moved = selectUrls({ baseState: base, headState: head, sitemapXml: SITEMAP, robotsTxt: ROBOTS,
-    read: (rel) => (rel === 'ru/esim/china/index.html' ? html.replace(/rel="canonical" href="[^"]+"/, 'rel="canonical" href="https://magicesim.store/ru/esim/"') : read(rel)) });
+  const html = read('destinations/china/index.html');
+  assert.match(html, /<meta name="robots" content="[^"]*"/, 'the page states its robots meta');
+  const moved = selectUrls({ baseState: base, headState: head, sitemapXml: PUBLISHED, robotsTxt: ROBOTS,
+    read: (rel) => (rel === 'destinations/china/index.html' ? html.replace(/rel="canonical" href="[^"]+"/, 'rel="canonical" href="https://magicesim.store/destinations/"') : read(rel)) });
   assert.deepEqual(moved.send, []);
-  const hidden = selectUrls({ baseState: base, headState: head, sitemapXml: SITEMAP, robotsTxt: ROBOTS,
-    read: (rel) => (rel === 'ru/esim/china/index.html' ? html.replace(/content="index, follow"/, 'content="noindex, follow"') : read(rel)) });
-  assert.deepEqual(hidden.skipped.find((s) => s.url === `${ORIGIN}/ru/esim/china/`)?.why, 'noindex');
+  const hidden = selectUrls({ baseState: base, headState: head, sitemapXml: PUBLISHED, robotsTxt: ROBOTS,
+    read: (rel) => (rel === 'destinations/china/index.html' ? html.replace(/<meta name="robots" content="[^"]*"/, '<meta name="robots" content="noindex, follow"') : read(rel)) });
+  assert.equal(hidden.skipped.find((s) => s.url === `${ORIGIN}/destinations/china/`)?.why, 'noindex');
   // nothing moved → nothing sent
-  assert.deepEqual(selectUrls({ baseState: STATE, headState: STATE, sitemapXml: SITEMAP, robotsTxt: ROBOTS, read }).send, []);
+  assert.deepEqual(selectUrls({ baseState: STATE, headState: STATE, sitemapXml: PUBLISHED, robotsTxt: ROBOTS, read }).send, []);
 });
-
 test('a hash-rule migration sends nothing; a same-day edit still goes (P1-3)', () => {
   const U = `${ORIGIN}/ru/esim/turkey/`;
   const REL = 'ru/esim/turkey/index.html';
@@ -149,18 +167,18 @@ test('a hash-rule migration sends nothing; a same-day edit still goes (P1-3)', (
   base.pages[U] = { ...base.pages[U], hash: 'old-rule-hash' };
   const sameContent = (a, b) => contentHash(a) === contentHash(b);
   const readBase = (rel) => (rel === REL ? was : read(rel));
-  const r = selectUrls({ baseState: base, headState: STATE, sitemapXml: SITEMAP, robotsTxt: ROBOTS, read, readBase, sameContent });
+  const r = selectUrls({ baseState: base, headState: STATE, sitemapXml: SITEMAP, robotsTxt: ROBOTS, scope: RESTORED, read, readBase, sameContent });
   assert.deepEqual(r.send, [], 'the window is not the page: nothing to send');
   assert.deepEqual(r.rehashed, [U]);
   // The rule fires the other way too: an edit of the page's own text on the same day keeps the date, moves the hash — sent.
   const edited = (rel) => (rel === REL ? now.replace('Связь в Турции', 'Связь в Турции (правка)') : read(rel));
-  const e = selectUrls({ baseState: base, headState: STATE, sitemapXml: SITEMAP, robotsTxt: ROBOTS, read: edited, readBase: read, sameContent });
+  const e = selectUrls({ baseState: base, headState: STATE, sitemapXml: SITEMAP, robotsTxt: ROBOTS, scope: RESTORED, read: edited, readBase: read, sameContent });
   assert.deepEqual(e.send, [U]);
   assert.equal(e.reason[U], 'content');
   // A moved date is always sent, whatever the content; and without sameContent the old behaviour stays.
   const dated = structuredClone(base); dated.pages[U].lastmod = '2000-01-01';
-  assert.deepEqual(selectUrls({ baseState: dated, headState: STATE, sitemapXml: SITEMAP, robotsTxt: ROBOTS, read, readBase, sameContent }).send, [U]);
-  assert.deepEqual(selectUrls({ baseState: base, headState: STATE, sitemapXml: SITEMAP, robotsTxt: ROBOTS, read, readBase }).send, [U]);
+  assert.deepEqual(selectUrls({ baseState: dated, headState: STATE, sitemapXml: SITEMAP, robotsTxt: ROBOTS, scope: RESTORED, read, readBase, sameContent }).send, [U]);
+  assert.deepEqual(selectUrls({ baseState: base, headState: STATE, sitemapXml: SITEMAP, robotsTxt: ROBOTS, scope: RESTORED, read, readBase }).send, [U]);
   // The submit script wires it to the deployed rule.
   assert.match(read('scripts/indexnow-submit.mjs'), /sameContent: \(before, after\) => contentHash\(before\) === contentHash\(after\)/);
 });
@@ -176,39 +194,41 @@ test('internalLinks: <a href> inside the site, resolved, without the fragment; s
   assert.ok(internalLinks(real, `${ORIGIN}/ru/esim/turkey/`).includes('/ru/esim/'), 'the footer «Все направления» is seen');
 });
 
-test('a site-wide footer link change: every RU page carrying it is sent once (lastmod untouched), no international page, nothing else', () => {
+test('a site-wide footer link change (Russian public): every RU page carrying it is sent once (lastmod untouched), nothing else', () => {
   // the footer is chrome: its change moves no lastmod (seo/test-sitemap-lastmod.mjs R4) — so base and head states are equal
-  const ruLocs = sitemapLocs(SITEMAP).filter(isRuSiteUrl);
+  const ruLocs = sitemapLocs(SITEMAP).filter((u) => isRuPage(u) && isPublicSiteUrl(u, RESTORED));
   // a link no page carries yet (the real footer changes over time — Kazakhstan joined it in #219), so the rule is tested
   // on a change that is a change on every page
   const PROBE = '/ru/esim/indexnow-footer-probe/';
   const addLink = (h) => h.replace(/(<footer class="site-footer">[\s\S]*?<h2>Направления<\/h2>\s*<ul>)/, `$1\n          <li><a href="${PROBE}">Проба</a></li>`);
   const carriers = ruLocs.filter((u) => { const h = read(repoPath(u)); return h && addLink(h) !== h && !internalLinks(h, u).includes(PROBE); });
   assert.ok(carriers.length > 150, `RU pages carrying the footer: ${carriers.length}`);
-  const r = selectUrls({ baseState: STATE, headState: STATE, sitemapXml: SITEMAP, robotsTxt: ROBOTS,
+  const r = selectUrls({ baseState: STATE, headState: STATE, sitemapXml: SITEMAP, robotsTxt: ROBOTS, scope: RESTORED,
     readBase: read, read: (rel) => { const h = read(rel); return h && !rel.match(/^(en|es|de|fr|zh|ko)\//) ? addLink(h) : h; } });
   assert.deepEqual(r.send, [...carriers].sort());
   assert.ok(r.send.every((u) => r.reason[u] === 'links'));
-  assert.ok(r.send.every(isRuSiteUrl), 'no international URL');
+  assert.ok(r.send.every(isRuPage), 'only the pages that carry the changed Russian footer');
   assert.ok(r.send.length <= MAX_URLS, 'a site-wide link change fits under the cap');
   // the SAME change in the international footer only sends nothing: those URLs are never RU
-  const intl = selectUrls({ baseState: STATE, headState: STATE, sitemapXml: SITEMAP, robotsTxt: ROBOTS, readBase: read,
+  const intl = selectUrls({ baseState: STATE, headState: STATE, sitemapXml: SITEMAP, robotsTxt: ROBOTS, scope: RESTORED, readBase: read,
     read: (rel) => { const h = read(rel); return h && rel.startsWith('en/') ? h.replace('<footer class="site-footer">', `<footer class="site-footer"><a href="/en${PROBE}">probe</a>`) : h; } });
   assert.deepEqual(intl.send, []);
   // the next deployment compares with THIS one: nothing left to send — no repeats
-  const again = selectUrls({ baseState: STATE, headState: STATE, sitemapXml: SITEMAP, robotsTxt: ROBOTS, readBase: (rel) => { const h = read(rel); return h && !rel.match(/^(en|es|de|fr|zh|ko)\//) ? addLink(h) : h; }, read: (rel) => { const h = read(rel); return h && !rel.match(/^(en|es|de|fr|zh|ko)\//) ? addLink(h) : h; } });
+  const again = selectUrls({ baseState: STATE, headState: STATE, sitemapXml: SITEMAP, robotsTxt: ROBOTS, scope: RESTORED, readBase: (rel) => { const h = read(rel); return h && !rel.match(/^(en|es|de|fr|zh|ko)\//) ? addLink(h) : h; }, read: (rel) => { const h = read(rel); return h && !rel.match(/^(en|es|de|fr|zh|ko)\//) ? addLink(h) : h; } });
   assert.deepEqual(again.send, []);
 });
 
 test('only HTML that is not a link moves: asset stamps on every page send nothing; a content change stays «content»', () => {
   const stamp = (h) => (h ? h.replace(/\?v=[0-9a-f]{8}/g, '?v=ffffffff') : h);
-  const r = selectUrls({ baseState: STATE, headState: STATE, sitemapXml: SITEMAP, robotsTxt: ROBOTS, readBase: read, read: (rel) => stamp(read(rel)) });
-  assert.deepEqual(r.send, []);
-  const base = structuredClone(STATE);
-  base.pages[`${ORIGIN}/ru/esim/china/`].hash = 'old';
-  const c = selectUrls({ baseState: base, headState: STATE, sitemapXml: SITEMAP, robotsTxt: ROBOTS, readBase: read, read });
-  assert.deepEqual(c.send, [`${ORIGIN}/ru/esim/china/`]);
-  assert.equal(c.reason[`${ORIGIN}/ru/esim/china/`], 'content');
+  for (const [scope, U, map] of [[LIVE, `${ORIGIN}/destinations/china/`, PUBLISHED], [RESTORED, `${ORIGIN}/ru/esim/china/`, SITEMAP]]) {
+    const r = selectUrls({ baseState: STATE, headState: STATE, sitemapXml: map, robotsTxt: ROBOTS, readBase: read, read: (rel) => stamp(read(rel)), scope });
+    assert.deepEqual(r.send, []);
+    const base = structuredClone(STATE);
+    base.pages[U].hash = 'old';
+    const c = selectUrls({ baseState: base, headState: STATE, sitemapXml: map, robotsTxt: ROBOTS, readBase: read, read, scope });
+    assert.deepEqual(c.send, [U]);
+    assert.equal(c.reason[U], 'content');
+  }
 });
 
 test('the CLI hands the previous deployed commit to the link rule', () => {
@@ -235,7 +255,7 @@ test('liveCheck: 200 + self canonical passes; a redirect, an error, another cano
 
 /* ---------------------------------------------------------------- submission */
 
-const URLS = [`${ORIGIN}/ru/esim/china/`, `${ORIGIN}/ru/esim/turkey/`];
+const URLS = [`${ORIGIN}/destinations/china/`, `${ORIGIN}/destinations/turkey/`];
 
 function harness(answers) {
   const calls = [];
@@ -250,13 +270,15 @@ function harness(answers) {
   return { calls, sleeps, logs, opts: { fetchImpl, sleep: async (ms) => { sleeps.push(ms); }, log: (m) => logs.push(m) } };
 }
 
-test('buildBody: our host, the root key location, validated RU URLs only, never empty, never over one batch', () => {
+test('buildBody: our host, the root key location, validated public page URLs only, never empty, never over one batch', () => {
   const b = buildBody(KEY, URLS);
   assert.deepEqual(Object.keys(b), ['host', 'key', 'keyLocation', 'urlList']);
   assert.equal(b.host, 'magicesim.store');
   assert.equal(b.keyLocation, `${ORIGIN}/${KEY}.txt`);
-  assert.throws(() => buildBody(KEY, [...URLS, `${ORIGIN}/en/esim/china/`]), /outside the RU segment/);
-  assert.throws(() => buildBody(KEY, ['https://evil.example/']), /outside the RU segment/);
+  for (const bad of [`${ORIGIN}/ru/esim/china/`, `${ORIGIN}/es/esim/turkey/`, `${ORIGIN}/app/`, `${ORIGIN}/${KEY}.txt`, 'https://evil.example/']) {
+    assert.throws(() => buildBody(KEY, [...URLS, bad]), /not a public page/, bad);
+  }
+  assert.deepEqual(buildBody(KEY, [`${ORIGIN}/ru/esim/china/`], RESTORED).urlList, [`${ORIGIN}/ru/esim/china/`], 'restored: Russian is public again');
   assert.throws(() => buildBody(KEY, []), /nothing to send/);
   assert.throws(() => buildBody(KEY, Array.from({ length: BATCH_SIZE + 1 }, () => URLS[0])), /BATCH_SIZE/);
 });
@@ -307,7 +329,7 @@ test('submit: 429 / 5xx / network errors are retried a bounded number of times, 
 
 /* ---------------------------------------------------------------- batches */
 
-const many = (n) => Array.from({ length: n }, (_, i) => `${ORIGIN}/ru/esim/page-${String(i).padStart(3, '0')}/`);
+const many = (n) => Array.from({ length: n }, (_, i) => `${ORIGIN}/destinations/page-${String(i).padStart(3, '0')}/`);
 const bodies = (h) => h.calls.map((c) => JSON.parse(c.opts.body).urlList);
 
 test('batches: at most BATCH_SIZE (100) per POST, in order, nothing lost or repeated — 198, 250 and 300 URLs', () => {
@@ -319,7 +341,7 @@ test('batches: at most BATCH_SIZE (100) per POST, in order, nothing lost or repe
     assert.deepEqual(parts.flat(), urls, `${n}: order kept, nothing lost or repeated`);
   }
   assert.deepEqual(batches([]), []);
-  assert.ok(MAX_URLS >= 300 && MAX_URLS <= 10_000, 'a sanity ceiling well above the RU segment');
+  assert.ok(MAX_URLS >= 300 && MAX_URLS <= 10_000, 'a sanity ceiling well above the whole restored site');
   assert.throws(() => batches(many(MAX_URLS + 1)), /MAX_URLS/);
 });
 
@@ -372,10 +394,10 @@ test('submitBatches: the run\'s waiting is bounded — past WAIT_BUDGET_MS a ret
   assert.equal(t.calls.length, 1);
 });
 
-test('submitBatches: over MAX_URLS nothing is sent at all; international URLs are refused before any POST', async () => {
+test('submitBatches: over MAX_URLS nothing is sent at all; a hidden page is refused before any POST', async () => {
   const h = harness([{ status: 200 }]);
   await assert.rejects(submitBatches(KEY, many(MAX_URLS + 1), h.opts), /MAX_URLS/);
-  await assert.rejects(submitBatches(KEY, [...many(150), `${ORIGIN}/en/esim/china/`], h.opts), /outside the RU segment/);
+  await assert.rejects(submitBatches(KEY, [...many(150), `${ORIGIN}/ru/esim/china/`], h.opts), /not a public page/);
   assert.equal(h.calls.length, 0, 'every batch is validated before the first POST');
 });
 

@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /*
- * Sends the RU pages that changed between two DEPLOYED commits to IndexNow (Yandex). Rules: seo/indexnow.mjs.
+ * Sends the PUBLISHED pages that changed between two DEPLOYED commits to IndexNow (Yandex). Rules: seo/indexnow.mjs.
  *
  *   node scripts/indexnow-submit.mjs --base <sha> --head <sha> [--dry-run] [--offline]
  *
@@ -90,7 +90,7 @@ console.log(`IndexNow: ${base.slice(0, 9)}..${head.slice(0, 9)} — ${picked.sen
 for (const s of picked.skipped) console.log(`  skip ${s.url} — ${s.why}`);
 if (picked.rehashed.length) console.log(`IndexNow: ${picked.rehashed.length} page(s) not sent — hash rule changed, date and content did not (--rehash-keep-dates)`);
 
-if (picked.send.length > MAX_URLS) fail(`IndexNow: ${picked.send.length} changed RU URLs is more than MAX_URLS (${MAX_URLS}) — nothing sent; check the base commit`);
+if (picked.send.length > MAX_URLS) fail(`IndexNow: ${picked.send.length} changed public URLs is more than MAX_URLS (${MAX_URLS}) — nothing sent; check the base commit`);
 
 let send = picked.send;
 if (!offline && send.length) {
@@ -115,7 +115,7 @@ if (!offline && send.length) {
 
 if (send.length === 0) {
   console.log('IndexNow: nothing to send');
-  summary(['### IndexNow', `${base.slice(0, 9)}..${head.slice(0, 9)}: no changed RU page`]);
+  summary(['### IndexNow', `${base.slice(0, 9)}..${head.slice(0, 9)}: no changed public page`]);
   process.exit(0);
 }
 
