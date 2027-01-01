@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T17:17:18.742Z",
+  "generated_at": "2027-01-01T12:01:57.877Z",
   "source": "production-public-api",
   "package_count": 2434,
   "packages": [
@@ -13573,10 +13573,11 @@
       "coverage_flags": "🇯🇲",
       "data_gb": 10,
       "validity_days": 30,
-      "price": 7100,
+      "price": 5650,
       "networks": [],
       "network_technologies": [
-        "4G"
+        "4G",
+        "5G"
       ],
       "speed": "",
       "speed_note": "Full data speeds - no daily limits, no throttling",
@@ -22187,6 +22188,38 @@
       ]
     },
     {
+      "package_id": "27dee7b8-a99b-40d8-bc5d-4fdd37018b27",
+      "name": "Jamaica 2 GB",
+      "country_code": "JM",
+      "region": "JM",
+      "coverage_country_codes": [
+        "JM"
+      ],
+      "coverage_flags": "🇯🇲",
+      "data_gb": 2,
+      "validity_days": 14,
+      "price": 1600,
+      "networks": [],
+      "network_technologies": [
+        "4G",
+        "5G"
+      ],
+      "speed": "",
+      "speed_note": "Full data speeds - no daily limits, no throttling",
+      "fup_policy": "",
+      "hotspot_supported": true,
+      "activation_policy": "first_data_usage",
+      "topup_available": true,
+      "ip_export": [],
+      "plan_type": "FIXED_VOLUME",
+      "daily_gb": null,
+      "daily_term_mode": null,
+      "daily_throttle_label": null,
+      "daily_throttle_continues": false,
+      "daily_reset_confirmed": false,
+      "sellable_days": []
+    },
+    {
       "package_id": "27e1ab97-7e46-4a8a-bfd2-0a2e39ddbddb",
       "name": "Oceania (8 areas) 3GB/Day FUP1Mbps",
       "country_code": "OCE-8",
@@ -22713,10 +22746,11 @@
       "coverage_flags": "🇯🇲",
       "data_gb": 5,
       "validity_days": 30,
-      "price": 3700,
+      "price": 3000,
       "networks": [],
       "network_technologies": [
-        "4G"
+        "4G",
+        "5G"
       ],
       "speed": "",
       "speed_note": "Full data speeds - no daily limits, no throttling",
@@ -84937,10 +84971,11 @@
       "coverage_flags": "🇯🇲",
       "data_gb": 1,
       "validity_days": 14,
-      "price": 1100,
+      "price": 950,
       "networks": [],
       "network_technologies": [
-        "4G"
+        "4G",
+        "5G"
       ],
       "speed": "",
       "speed_note": "Full data speeds - no daily limits, no throttling",
@@ -103730,10 +103765,11 @@
       "coverage_flags": "🇯🇲",
       "data_gb": 3,
       "validity_days": 30,
-      "price": 2700,
+      "price": 2350,
       "networks": [],
       "network_technologies": [
-        "4G"
+        "4G",
+        "5G"
       ],
       "speed": "",
       "speed_note": "Full data speeds - no daily limits, no throttling",
@@ -115768,42 +115804,6 @@
           "price": 7400
         }
       ]
-    },
-    {
-      "package_id": "d880b73f-8939-425f-83b1-83ea4e8d0aa0",
-      "name": "Jamaica 1GB 7Days",
-      "country_code": "JM",
-      "region": "JM",
-      "coverage_country_codes": [
-        "JM"
-      ],
-      "coverage_flags": "🇯🇲",
-      "data_gb": 1,
-      "validity_days": 7,
-      "price": 950,
-      "networks": [
-        {
-          "operator": "FLOW",
-          "type": "4G"
-        }
-      ],
-      "network_technologies": [
-        "4G"
-      ],
-      "speed": "4G",
-      "speed_note": "",
-      "fup_policy": "",
-      "hotspot_supported": null,
-      "activation_policy": "unknown",
-      "topup_available": true,
-      "ip_export": [],
-      "plan_type": "FIXED_VOLUME",
-      "daily_gb": null,
-      "daily_term_mode": null,
-      "daily_throttle_label": null,
-      "daily_throttle_continues": false,
-      "daily_reset_confirmed": false,
-      "sellable_days": []
     },
     {
       "package_id": "d8b87a4b-8429-490b-b899-bdc1d3d640fc",
@@ -139512,8 +139512,8 @@
       },
       "JM": {
         "local": [
-          "d880b73f-8939-425f-83b1-83ea4e8d0aa0",
           "a0bb5326-29d0-4288-8346-3d0a85351e32",
+          "27dee7b8-a99b-40d8-bc5d-4fdd37018b27",
           "fbbbae9a-2ff9-43dc-851e-34f3a548272e",
           "4029d22e-90e1-4fe3-8024-90e5bb091bc9",
           "c41366db-13f5-49fb-a81a-a7af68f0cab0",
