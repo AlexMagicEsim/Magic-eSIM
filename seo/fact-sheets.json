@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-30T09:01:58.280Z",
+  "fetched_at": "2026-12-31T17:17:18.742Z",
   "source": "assets/catalog.json",
   "countries": 200,
   "sheets": {
@@ -192,9 +192,9 @@
       "name_ru": "ОАЭ",
       "strategy": "LOCAL",
       "local_count": 8,
-      "regional_count": 7,
+      "regional_count": 5,
       "daily_count": 6,
-      "total_count": 21,
+      "total_count": 19,
       "min_price_rub": 400,
       "max_price_rub": 8750,
       "validity_days_min": 0,
@@ -210,7 +210,7 @@
         50
       ],
       "has_unlimited": false,
-      "regional_reach_max": 13,
+      "regional_reach_max": 172,
       "offers": [
         {
           "data_gb": 0,
@@ -269,14 +269,12 @@
         950,
         1000,
         1050,
-        1100,
         1250,
-        1350,
         1400,
+        1450,
         1500,
         1600,
         1750,
-        1850,
         1950,
         2150,
         2250,
@@ -284,7 +282,6 @@
         2600,
         2650,
         2950,
-        3000,
         3050,
         3500,
         3550,
@@ -292,7 +289,7 @@
         4250,
         4300,
         4900,
-        5200,
+        5600,
         5900,
         6150,
         6500,
@@ -370,7 +367,7 @@
         ]
       },
       "networks_rows": 15,
-      "rows_total": 21,
+      "rows_total": 19,
       "fup_policies": [
         "500 Kbps",
         "512 Kbps"
@@ -385,7 +382,7 @@
         "с первого использования интернета",
         "с первого подключения к сети"
       ],
-      "topup_yes": 20,
+      "topup_yes": 18,
       "topup_no": 1,
       "daily_reset_confirmed": false,
       "daily_reset_partial": false,
@@ -19142,7 +19139,7 @@
         20
       ],
       "has_unlimited": false,
-      "regional_reach_max": 13,
+      "regional_reach_max": 12,
       "offers": [
         {
           "data_gb": 0,
@@ -36789,7 +36786,7 @@
         20
       ],
       "has_unlimited": true,
-      "regional_reach_max": 13,
+      "regional_reach_max": 12,
       "offers": [
         {
           "data_gb": 0,
@@ -37279,25 +37276,21 @@
         "5G"
       ],
       "networks": [
-        "Avea/Türk Telekom",
-        "Vodafone"
+        "Avea/Türk Telekom"
       ],
       "networks_by_block": {
         "local": [
-          "Avea/Türk Telekom",
-          "Vodafone"
+          "Avea/Türk Telekom"
         ],
         "regional": [],
         "daily": [
-          "Avea/Türk Telekom",
-          "Vodafone"
+          "Avea/Türk Telekom"
         ]
       },
       "networks_rows": 15,
       "rows_total": 23,
       "fup_policies": [
         "1 Mbps",
-        "500 Kbps",
         "512 Kbps"
       ],
       "activation_policies": [
