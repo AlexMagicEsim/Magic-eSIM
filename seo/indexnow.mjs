@@ -1,5 +1,8 @@
 /*
- * IndexNow for magicesim.store — tells Yandex which RU pages CHANGED in a deployment.
+ * IndexNow for magicesim.store — tells Yandex (and, through IndexNow, the other participating engines) which PUBLISHED
+ * pages CHANGED in a deployment. Until 2027-01-01 only the RU segment could be sent; since the EN-only publication
+ * (2026-11-09) that segment is hidden, so nothing was sent at all while the English pages moved. Now any page of the
+ * published site may go — the public English SEO pages today — and never a hidden language, a 404 or a technical URL.
  *
  * Why: the Yandex Webmaster recrawl API answers 504 since the October 2026 data-centre outage
  * (MAGIC_ESIM_YANDEX_CRAWL_DIAGNOSIS_2026-11-06.md); IndexNow is Yandex's own second channel
@@ -13,11 +16,13 @@
  *     PLUS (2026-11-06) a page whose set of links inside the site (<a href>) differs between the two deployed commits:
  *     the footer is chrome and moves no lastmod, but a new site-wide link is a real change of every page that carries
  *     it. Asset stamps, CSS, scripts never count; lastmod is not touched by this rule.
- *   * WHICH URLs may be sent: only https://magicesim.store/… URLs that are <loc>s of sitemap.xml at this commit, outside
- *     under /ru/ or one of the two Russian documents at the root (RU_ROOT_DOCUMENTS; «/» is the English home since the
- *     EN-root migration of 2026-11-07 and is never sent), without query or fragment, allowed
- *     by robots.txt for Yandex, and — on the live site — answering 200 with a self canonical and no noindex. Nothing a
- *     caller passes in can add a URL: the list is derived, never supplied.
+ *   * WHICH URLs may be sent: only https://magicesim.store/… URLs that are <loc>s of the PUBLISHED sitemap at this commit
+ *     (scripts/indexnow-submit.mjs passes it through seo/publication-scope.mjs scopeSitemap), that are PUBLIC pages
+ *     (isPublicSiteUrl: not of a hidden language — checked again here, independently of the sitemap —, not a technical
+ *     path, a page path ending in «/» or one of the Russian root documents), without query or fragment, allowed by
+ *     robots.txt for Yandex, with a self canonical and no noindex at this commit, and — on the live site — answering 200
+ *     without a redirect, with a self canonical and no noindex. Nothing a caller passes in can add a URL: the list is
+ *     derived, never supplied.
  *   * HOW MUCH: the URLs go in batches of at most BATCH_SIZE, one POST per batch, one after another with BATCH_PAUSE_MS
  *     between them (Yandex takes up to 10 000 URLs per POST but answers 429 to a stream of requests from one IP). At
  *     most MAX_URLS per run (the RU sitemap holds 210 URLs on 2026-11-06): more means something is wrong (a lost base,
@@ -33,6 +38,7 @@
 import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { LOCALES, RU_CODE } from './locales.mjs';
+import { scopeOf, isHiddenLanguageUrl } from './publication-scope.mjs';
 
 export const ORIGIN = 'https://magicesim.store';
 export const HOST = 'magicesim.store';
@@ -56,11 +62,12 @@ export const KEY_FILE_RE = /^([0-9a-f]{32})\.txt$/;
 /** Every language prefix the registry knows (published or not) other than Russian's. */
 export const FOREIGN_PREFIXES = Object.freeze([...new Set(LOCALES.filter((l) => l.code !== RU_CODE).map((l) => l.prefix).filter(Boolean))]);
 
-/** The RU segment since the EN-root migration (2026-11-07): everything under the Russian home, named explicitly — the
- *  site root «/» and every other root path is ENGLISH now and is never sent by this automation. */
-export const RU_HOME_PATH = LOCALES.find((l) => l.code === RU_CODE).paths.home;
-/** The Russian documents that kept their root addresses (seo/url-migration.mjs STAYS) and are in the sitemap. */
+/** The Russian documents that kept their root addresses (seo/url-migration.mjs STAYS): the only pages that are files,
+ *  not «…/» paths. Public only while Russian is (seo/publication-scope.mjs hides them with it). */
 export const RU_ROOT_DOCUMENTS = Object.freeze(['/terms.html', '/privacy.html']);
+/** Paths that are never a page to index, whatever a sitemap says: the Mini App, private payment links, assets, the
+ *  well-known folder. (robots.txt blocks /app/ and the payment pages too; this does not depend on it.) */
+export const NOT_PAGES = Object.freeze(['/app/', '/pay/', '/assets/', '/.well-known/']);
 
 /** Finds the single valid key file in `root`. Throws on none, on two, or on a file whose content is not its name. */
 export function readKey(root) {
@@ -78,14 +85,18 @@ export function sitemapLocs(xml) {
   return [...String(xml).matchAll(/<loc>\s*([^<\s]+)\s*<\/loc>/g)].map((m) => m[1]);
 }
 
-/** True for a URL of the RU segment of this site: https, our host, no query/fragment, and a path under /ru/ or one of
- *  RU_ROOT_DOCUMENTS. «/» (the English home) and every other root path are not RU. */
-export function isRuSiteUrl(u) {
+/** True for a URL of a PUBLISHED page of this site: https, our host, the exact sitemap form (no query, fragment or
+ *  credentials), not a page of a hidden language (seo/publication-scope.mjs — `scope` defaults to the live
+ *  publication), not under NOT_PAGES, and a page path: ending in «/», or one of RU_ROOT_DOCUMENTS. */
+export function isPublicSiteUrl(u, scope = scopeOf()) {
   let url;
   try { url = new URL(u); } catch { return false; }
   if (url.protocol !== 'https:' || url.host !== HOST || url.search || url.hash || url.username || url.password) return false;
   if (u !== url.href) return false; // no normalisation surprises: the sitemap form is the only accepted form
-  return url.pathname.startsWith(RU_HOME_PATH) || RU_ROOT_DOCUMENTS.includes(url.pathname);
+  const p = url.pathname;
+  if (isHiddenLanguageUrl(u, scope)) return false;
+  if (NOT_PAGES.some((x) => p.startsWith(x))) return false;
+  return p.endsWith('/') || RU_ROOT_DOCUMENTS.includes(p);
 }
 
 /** URLs whose lastmod/hash moved between two seo/sitemap-lastmod.json states (or that are new). */
@@ -201,7 +212,7 @@ export function internalLinks(html, pageUrl) {
 // seo/build-sitemap.mjs, i.e. the DEPLOYED rule) decides it per page: same date, both files present and equal under the
 // current rule → not sent, listed in `rehashed`. A same-day edit keeps its date too, but its files differ under the
 // rule, so it is still sent. Without `sameContent` or `readBase` nothing changes.
-export function selectUrls({ baseState, headState, sitemapXml, robotsTxt, read, readBase, sameContent }) {
+export function selectUrls({ baseState, headState, sitemapXml, robotsTxt, read, readBase, sameContent, scope = scopeOf() }) {
   const locs = sitemapLocs(sitemapXml);
   const inSitemap = new Set(locs);
   const rules = robotsRules(robotsTxt);
@@ -218,7 +229,7 @@ export function selectUrls({ baseState, headState, sitemapXml, robotsTxt, read, 
   }
   if (typeof readBase === 'function') {
     for (const u of locs) {
-      if (!isRuSiteUrl(u)) continue;
+      if (!isPublicSiteUrl(u, scope)) continue;
       const before = readBase(repoPath(u));
       const after = read(repoPath(u));
       if (before == null || after == null) continue; // a new or removed page is the lastmod rule's business
@@ -229,7 +240,7 @@ export function selectUrls({ baseState, headState, sitemapXml, robotsTxt, read, 
   const skipped = [];
   for (const u of Object.keys(reason).sort()) {
     let why = null;
-    if (!isRuSiteUrl(u)) why = 'not a RU-segment URL of the site';
+    if (!isPublicSiteUrl(u, scope)) why = 'not a public page of the site (hidden language, technical or not a page path)';
     else if (!inSitemap.has(u)) why = 'not in sitemap.xml';
     else if (!robotsAllows(rules, u)) why = 'disallowed by robots.txt';
     else {
@@ -267,8 +278,8 @@ export async function liveCheck(u, { fetchImpl = fetch } = {}) {
  * ------------------------------------------------------------------------ */
 const TRANSIENT = (s) => s === 429 || (s >= 500 && s <= 599);
 
-export function buildBody(key, urls) {
-  for (const u of urls) if (!isRuSiteUrl(u)) throw new Error(`IndexNow: refusing a URL outside the RU segment: ${u}`);
+export function buildBody(key, urls, scope = scopeOf()) {
+  for (const u of urls) if (!isPublicSiteUrl(u, scope)) throw new Error(`IndexNow: refusing a URL that is not a public page: ${u}`);
   if (urls.length === 0) throw new Error('IndexNow: nothing to send');
   if (urls.length > BATCH_SIZE) throw new Error(`IndexNow: ${urls.length} URLs is more than BATCH_SIZE (${BATCH_SIZE}) in one POST`);
   return { host: HOST, key, keyLocation: `${ORIGIN}/${key}.txt`, urlList: urls };
@@ -286,8 +297,8 @@ export function batches(urls, size = BATCH_SIZE) {
  * POSTs one batch, retrying only 429/5xx/network errors, never sleeping past `maxWaitMs`. Resolves to
  *   { outcome: 'accepted' | 'pending_key' | 'rejected' | 'gave_up', status, attempts, waitedMs }.
  */
-export async function submit(key, urls, { fetchImpl = fetch, sleep = (ms) => new Promise((r) => setTimeout(r, ms)), log = console.log, maxWaitMs = Infinity } = {}) {
-  const body = JSON.stringify(buildBody(key, urls));
+export async function submit(key, urls, { fetchImpl = fetch, sleep = (ms) => new Promise((r) => setTimeout(r, ms)), log = console.log, maxWaitMs = Infinity, scope = scopeOf() } = {}) {
+  const body = JSON.stringify(buildBody(key, urls, scope));
   let attempts = 0;
   let waitedMs = 0;
   let last = null;
@@ -332,9 +343,9 @@ export async function submit(key, urls, { fetchImpl = fetch, sleep = (ms) => new
  * Resolves to { batches: [{ n, urls, outcome, status, attempts }], sent, failed, notSent } where `outcome` is a submit()
  * outcome or 'not_sent' (the wait budget ran out before the batch started).
  */
-export async function submitBatches(key, urls, { fetchImpl = fetch, sleep = (ms) => new Promise((r) => setTimeout(r, ms)), log = console.log, waitBudgetMs = WAIT_BUDGET_MS, size = BATCH_SIZE } = {}) {
+export async function submitBatches(key, urls, { fetchImpl = fetch, sleep = (ms) => new Promise((r) => setTimeout(r, ms)), log = console.log, waitBudgetMs = WAIT_BUDGET_MS, size = BATCH_SIZE, scope = scopeOf() } = {}) {
   const parts = batches(urls, size);
-  for (const p of parts) buildBody(key, p); // every batch is valid before the first POST: nothing half-sent on our error
+  for (const p of parts) buildBody(key, p, scope); // every batch is valid before the first POST: nothing half-sent on our error
   let left = waitBudgetMs;
   const out = [];
   for (let i = 0; i < parts.length; i += 1) {
@@ -349,7 +360,7 @@ export async function submitBatches(key, urls, { fetchImpl = fetch, sleep = (ms)
       left -= BATCH_PAUSE_MS;
     }
     log(`IndexNow: batch ${n} of ${parts.length} — ${parts[i].length} URL(s)`);
-    const r = await submit(key, parts[i], { fetchImpl, sleep, log, maxWaitMs: left });
+    const r = await submit(key, parts[i], { fetchImpl, sleep, log, maxWaitMs: left, scope });
     left -= r.waitedMs;
     out.push({ n, urls: parts[i], outcome: r.outcome, status: r.status, attempts: r.attempts });
   }

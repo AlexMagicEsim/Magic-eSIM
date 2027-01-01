@@ -1,6 +1,7 @@
 name: IndexNow
 
-# Tells Yandex (IndexNow, https://yandex.com/indexnow) which RU pages CHANGED in a deployment, after «Deploy Pages»
+# Tells Yandex (IndexNow, https://yandex.com/indexnow) which PUBLISHED pages CHANGED in a deployment (the public English
+# pages since 2027-01-01; never a hidden language, a 404 or a technical URL), after «Deploy Pages»
 # has actually published it. Why a second channel: the Webmaster recrawl API answers 504 since the October 2026 Yandex
 # data-centre outage (MAGIC_ESIM_YANDEX_CRAWL_DIAGNOSIS_2026-11-06.md). Rules (what is sent, retries, limits): seo/indexnow.mjs.
 #
@@ -42,7 +43,7 @@ concurrency:
 
 jobs:
   notify:
-    name: notify IndexNow of changed RU pages
+    name: notify IndexNow of changed public pages
     if: >-
       (github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success' &&
        github.event.workflow_run.head_branch == 'main' && github.event.workflow_run.event != 'pull_request') ||
@@ -135,7 +136,7 @@ jobs:
             if [ "$age" -lt 600 ]; then echo "Previous submission ${age}s ago — waiting $((600 - age))s"; sleep $((600 - age)); fi
           fi
 
-      - name: Send the changed RU pages
+      - name: Send the changed public pages
         if: steps.range.outputs.skip == '0'
         env:
           BASE: ${{ steps.range.outputs.base }}
