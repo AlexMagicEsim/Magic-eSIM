@@ -34,7 +34,7 @@
       "id": "which-plan",
       "h2": "Which plans fit a Maldives trip",
       "paragraphs": [
-        "Local plans cover the Maldives and suit a stay at one resort or a hop between a few islands. Daily plans give you an allowance for each day, which suits a holiday where you send roughly the same number of messages and photos each day. No plan on this page covers another country as well, so a stopover on the way needs a plan of its own."
+        "Local plans cover the Maldives and suit a stay at one resort or a hop between a few islands. Daily plans give you an allowance for each day, which suits a holiday where you send roughly the same number of messages and photos each day. If you stop over somewhere on the way, check a plan's card before you buy: a plan works only in the countries it covers, and if the card does not name your stopover country, do not count on that plan there."
       ]
     }
   ],
@@ -57,7 +57,7 @@
     },
     {
       "q": "Is there one plan for the Maldives and the country of my stopover?",
-      "a": "Not on this page. No plan here covers the Maldives together with another country, so the place where you stop over needs a plan of its own."
+      "a": "That depends on whether the plan covers both. A plan's card says how many countries it works in and names some of them; if your stopover country is not named, plan on buying a separate plan for it."
     }
   ],
   "related": [
@@ -74,14 +74,6 @@
     {
       "quote": "Daily plans give you an allowance for each day, which suits a holiday where you send roughly the same number of messages and photos each day.",
       "kind": "daily"
-    },
-    {
-      "quote": "No plan on this page covers another country as well, so a stopover on the way needs a plan of its own.",
-      "kind": "no_regional"
-    },
-    {
-      "quote": "No plan here covers the Maldives together with another country, so the place where you stop over needs a plan of its own.",
-      "kind": "no_regional"
     }
   ],
   "sources": [
