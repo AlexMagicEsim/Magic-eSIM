@@ -412,7 +412,8 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          TITLE='chore(seo): refresh pages after catalogue update'
+          # A held authored sentence is named in the title too (seo/held-claims.mjs): the body's one line was missed.
+          TITLE="chore(seo): refresh pages after catalogue update$(node seo/held-claims.mjs --title-suffix)"
 
           # Asked BEFORE the body is written, because on a no-op the body must not
           # be rewritten either: an edit plus a «обновлено» comment six times a day
@@ -455,6 +456,16 @@ jobs:
             fi
           fi
 
+      # Held authored sentences (seo/global-plan-facts.json → held, seo/held-claims.mjs) are false on a published page
+      # until rewritten. Reported on EVERY run — with or without changes, PR or not, green or red — as a run-summary
+      # section and one annotation per sentence. Reporting only: the script always exits 0.
+      - name: Удержанные предложения
+        id: held
+        if: always()
+        run: |
+          node seo/held-claims.mjs --annotations
+          node seo/held-claims.mjs --report >> "$GITHUB_STEP_SUMMARY"
+
       # ЕДИНСТВЕННЫЙ ШАГ, КОТОРЫЙ ГОВОРИТ, КОГДА ГОВОРИТЬ БОЛЬШЕ НЕЧЕМ.
       #
       # Любая остановка выше означает: ветки нет, PR нет, «Сводка изменений» не
@@ -485,6 +496,7 @@ jobs:
           O_SHADOW: ${{ steps.shadow.outcome }}
           O_BRANCH: ${{ steps.branch.outcome }}
           O_PR: ${{ steps.pr.outcome }}
+          O_HELD: ${{ steps.held.outcome }}
         # `set +e` ПЕРВОЙ СТРОКОЙ, и это не украшение. Actions запускает `run:`
         # как `bash -e {0}` (runner: ScriptHandlerHelpers, ["sh"] = "-e {0}"),
         # поэтому `set -uo pipefail` флаг НЕ снимает. Первая же версия этого шага
@@ -512,6 +524,7 @@ jobs:
             "Тень — автопубликация (только запись)|$O_SHADOW" \
             "Ветка|$O_BRANCH" \
             "Pull request|$O_PR" \
+            "Удержанные предложения|$O_HELD" \
             | awk -F'|' '$2 == "failure" { print $1; exit }')
 
           # The browser tier runs in the shard jobs, so a shard that died installing (npm ci, the image) shows up here

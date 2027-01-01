@@ -23,6 +23,7 @@
  * A language whose content lives elsewhere (one shared module for several languages, say) adds its entry in
  * contentValidators() — nothing else in this file or in the update script needs to know.
  */
+import { claimsFor } from './held-claims.mjs';
 import { existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
@@ -113,8 +114,10 @@ export async function checkFactsAgainstContent(previous, next, { validators } = 
 /**
  * Hold per country, not the whole snapshot: the next facts for every country, except that each country whose authored
  * page the next facts contradict keeps its PREVIOUS entry (or stays absent if it had none). `held` records
- * { ISO: { since } } — `since` carried over from the previous file while the hold lasts, so the record changes only
- * when the held SET changes and a held state causes no daily commit.
+ * { ISO: { since, claims } } — `since` carried over from the previous file while the hold lasts; `claims` the
+ * contradicted sentences ({ file, quote, problem }, seo/held-claims.mjs), so the SEO refresh PR and run summary can
+ * show WHAT is false on which page (2027-01-01: MV and AE sat held for days as two bare ISO codes). The record changes
+ * only when the held set or its sentences change, so a held state causes no daily commit.
  */
 export function holdConflicting(previous, next, conflicts, today) {
   const isos = [...new Set(conflicts.map((c) => c.iso).filter((x) => typeof x === 'string'))].sort();
@@ -126,7 +129,7 @@ export function holdConflicting(previous, next, conflicts, today) {
     if (iso in prevCountries) countries[iso] = prevCountries[iso];
     else delete countries[iso];
     const since = prevHeld[iso] && typeof prevHeld[iso].since === 'string' ? prevHeld[iso].since : today;
-    held[iso] = { since };
+    held[iso] = { since, claims: claimsFor(conflicts, iso) };
   }
   const sorted = Object.fromEntries(Object.keys(countries).sort().map((k) => [k, countries[k]]));
   return { doc: { ...next, countries: sorted, ...(isos.length ? { held } : {}) }, isos };

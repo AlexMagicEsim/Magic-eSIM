@@ -89,7 +89,6 @@ const summary = classify({
   lastmodAfter: readJson(join(ROOT, 'seo/sitemap-lastmod.json')),
 });
 
-const risk = riskOf(summary);
 
 // The file list goes in the body because the two can legitimately disagree: a
 // rebuild may move `fetched_at` and a bookkeeping field like `networks_rows`,
@@ -112,6 +111,9 @@ const meta = {
   // the authored sentences the generator left out (seo/page-claims.mjs), shown in the body
   suppressed: (() => { try { return readJson(join(ROOT, 'seo/suppressed-claims.json'))?.entries || null; } catch { return null; } })(),
 };
+
+// After meta: a held sentence raises the risk (seo/held-claims.mjs).
+const risk = riskOf(summary, meta);
 
 mkdirSync(OUT, { recursive: true });
 writeFileSync(join(OUT, 'summary.json'), `${JSON.stringify({ risk, meta, summary }, null, 2)}\n`);
