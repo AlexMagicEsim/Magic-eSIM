@@ -88,13 +88,25 @@
     "IQ",
     "KW",
     "QA",
-    "EG",
-    "IL",
-    "JO",
-    "MA",
-    "OM",
-    "TN",
-    "TR"
+    "AD",
+    "AG",
+    "AI",
+    "AL",
+    "AR",
+    "AT",
+    "AU",
+    "AW",
+    "AZ",
+    "BA",
+    "BB",
+    "BE",
+    "BG",
+    "BJ",
+    "BL",
+    "BM",
+    "BN",
+    "BO",
+    "BQ"
    ],
    "daily": {
     "gb_per_day": [
@@ -7327,7 +7339,11 @@
      30
     ]
    },
-   "also": [],
+   "also": [
+    "CN",
+    "MY",
+    "SG"
+   ],
    "daily": {
     "gb_per_day": [
      1,
@@ -12183,58 +12199,6 @@
       "VG",
       "XK"
      ]
-    }
-   ]
-  }
- },
- "held": {
-  "AE": {
-   "since": "2026-12-31",
-   "claims": [
-    {
-     "file": "seo/content-en/uae.json",
-     "quote": "Some regional plans that include the UAE also cover Oman, which suits a road trip out of Dubai or Al Ain.",
-     "problem": "plan_claims[1]: OM is not among the destinations AE's regional plans also cover"
-    },
-    {
-     "file": "seo/content-en/uae.json",
-     "quote": "Can I use the same plan in the UAE and Oman?",
-     "problem": "plan_claims[5]: OM is not among the destinations AE's regional plans also cover"
-    },
-    {
-     "file": "seo/content-en/uae.json",
-     "quote": "Some regional plans that include the UAE also cover Oman.",
-     "problem": "plan_claims[6]: OM is not among the destinations AE's regional plans also cover"
-    }
-   ]
-  },
-  "MV": {
-   "since": "2026-12-24",
-   "claims": [
-    {
-     "file": "seo/content-en/maldives.json",
-     "quote": "No plan on this page covers another country as well, so a stopover on the way needs a plan of its own.",
-     "problem": "plan_claims[2]: MV's regional plans DO cover other destinations"
-    },
-    {
-     "file": "seo/content-en/maldives.json",
-     "quote": "No plan here covers the Maldives together with another country, so the place where you stop over needs a plan of its own.",
-     "problem": "plan_claims[3]: MV's regional plans DO cover other destinations"
-    },
-    {
-     "file": "seo/content-es/maldives.json",
-     "quote": "Ningún plan de esta página cubre además otro país, así que una escala en el camino necesita su propio plan.",
-     "problem": "plan_claims[3]: MV's regional plans DO cover other destinations"
-    },
-    {
-     "file": "seo/content-es/maldives.json",
-     "quote": "¿Hay un plan que cubra Maldivas y el país de mi escala?",
-     "problem": "plan_claims[4]: MV's regional plans DO cover other destinations"
-    },
-    {
-     "file": "seo/content-es/maldives.json",
-     "quote": "Ningún plan de aquí cubre Maldivas junto con otro país, así que el lugar de tu escala necesita un plan propio.",
-     "problem": "plan_claims[5]: MV's regional plans DO cover other destinations"
     }
    ]
   }
