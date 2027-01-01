@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-31T17:17:18.742Z",
+  "fetched_at": "2027-01-01T12:01:57.877Z",
   "source": "assets/catalog.json",
   "countries": 200,
   "sheets": {
@@ -18963,13 +18963,13 @@
         {
           "data_gb": 1,
           "price_rub": 950,
-          "validity_days": 7,
+          "validity_days": 14,
           "kind": "local"
         },
         {
           "data_gb": 2,
-          "price_rub": 1650,
-          "validity_days": 15,
+          "price_rub": 1600,
+          "validity_days": 14,
           "kind": "local"
         },
         {
@@ -18980,9 +18980,9 @@
         },
         {
           "data_gb": 5,
-          "price_rub": 3450,
+          "price_rub": 3000,
           "validity_days": 30,
-          "kind": "regional"
+          "kind": "local"
         },
         {
           "data_gb": 10,
@@ -19000,26 +19000,26 @@
       "all_purchasable_prices": [
         950,
         1050,
-        1100,
         1150,
         1450,
+        1600,
         1650,
         1700,
         1850,
         2050,
         2200,
         2250,
+        2350,
         2550,
-        2700,
         2850,
+        3000,
         3150,
         3450,
-        3700,
         4400,
         4700,
         5600,
+        5650,
         6100,
-        7100,
         8650,
         9100,
         11250,
@@ -19096,7 +19096,7 @@
           "movistar"
         ]
       },
-      "networks_rows": 7,
+      "networks_rows": 6,
       "rows_total": 18,
       "fup_policies": [
         "512 Kbps"
