@@ -49,6 +49,17 @@ const STATE = join(ROOT, 'seo/sitemap-lastmod.json');
 const COUNTRIES = () => JSON.parse(readFileSync(join(ROOT, 'seo/catalogue-countries.json'), 'utf8')).countries;
 const URL_COUNT = sitemapUrls(COUNTRIES()).length;
 
+// The date the generator is told «today» is while a test edits a page. It must be
+// a date NO real page can carry, because the tests count how many URLs wear it.
+// It used to be the literal 2027-01-01 — a time bomb: on 2027-01-01 the SEO
+// refresh rebuilt pages with the real date (33 of them), test 5 counted 34, R4 (c)
+// 33, and the refresh stayed red all day. Test 0b forbids any lastmod in the
+// future, so a date far ahead is free for as long as that test holds; test 0d
+// proves it is free on the tree being tested before anything relies on it.
+const PROBE_DATE = '2999-12-31';
+const PROBE_ENV = () => ({ ...process.env, SITEMAP_DATE: PROBE_DATE });
+const probeCount = (xml) => xml.split(`<lastmod>${PROBE_DATE}</lastmod>`).length - 1;
+
 // Every .html a generator or the stamping pass could rewrite. Snapshotting the
 // list of sitemap URLs is not enough: stamp-assets.mjs walks the whole checkout.
 function allHtml(dir = ROOT, out = []) {
@@ -113,6 +124,13 @@ test('0b. every lastmod is a real date, and none is in the future', () => {
     assert.match(d, /^\d{4}-\d{2}-\d{2}$/, `дата «${d}» не в формате YYYY-MM-DD`);
     assert.ok(d <= today, `дата ${d} в будущем`);
   }
+});
+
+test('0d. the probe date is free: later than today and worn by no URL of this tree', () => {
+  const today = new Date().toISOString().slice(0, 10);
+  assert.ok(PROBE_DATE > today, `пробная дата ${PROBE_DATE} не позже сегодняшней (${today}) — выбери новую, тесты 5 и R4 (c) считают её`);
+  assert.equal(probeCount(readFileSync(SITEMAP, 'utf8')), 0, `пробная дата ${PROBE_DATE} уже стоит в sitemap.xml`);
+  assert.ok(!readFileSync(STATE, 'utf8').includes(PROBE_DATE), `пробная дата ${PROBE_DATE} уже стоит в seo/sitemap-lastmod.json`);
 });
 
 test('0c. every URL maps to a file that exists', () => {
@@ -210,7 +228,7 @@ test('4b. giving a real Russian page its hreflang pair moves no date', () => {
       + '<link rel="alternate" hreflang="x-default" href="https://magicesim.store/ru/esim/serbia/" />\n';
     writeFileSync(page, snap.files.get(page).replace('</head>', `${tags}</head>`));
     const out = execFileSync('node', ['seo/build-sitemap.mjs'], {
-      cwd: ROOT, encoding: 'utf8', env: { ...process.env, SITEMAP_DATE: '2027-01-01' },
+      cwd: ROOT, encoding: 'utf8', env: PROBE_ENV(),
     });
     assert.match(out, /lastmod сдвинут у 0/, `hreflang не правка страницы, вывод: ${out.trim()}`);
     assert.equal(readFileSync(SITEMAP, 'utf8'), snap.sitemap, 'sitemap обязан остаться прежним');
@@ -224,7 +242,7 @@ test('4. regenerating every page is not a mass edit', () => {
     execFileSync('node', ['seo/build-hub.mjs'], { cwd: ROOT, stdio: 'pipe' });
     execFileSync('node', ['seo/stamp-assets.mjs'], { cwd: ROOT, stdio: 'pipe' });
     const out = execFileSync('node', ['seo/build-sitemap.mjs'], {
-      cwd: ROOT, encoding: 'utf8', env: { ...process.env, SITEMAP_DATE: '2027-01-01' },
+      cwd: ROOT, encoding: 'utf8', env: PROBE_ENV(),
     });
     assert.match(out, /lastmod сдвинут у 0/, `полная перегенерация не должна двигать даты, вывод: ${out.trim()}`);
     assert.equal(readFileSync(SITEMAP, 'utf8'), snap.sitemap, 'sitemap обязан остаться прежним');
@@ -238,12 +256,12 @@ test('5. a real edit to a real page moves exactly one date', () => {
   try {
     writeFileSync(page, snap.files.get(page).replace('</body>', '<!-- проверочная правка -->\n</body>'));
     const out = execFileSync('node', ['seo/build-sitemap.mjs'], {
-      cwd: ROOT, encoding: 'utf8', env: { ...process.env, SITEMAP_DATE: '2027-01-01' },
+      cwd: ROOT, encoding: 'utf8', env: PROBE_ENV(),
     });
     assert.match(out, /lastmod сдвинут у 1/, `ожидался ровно один сдвиг, вывод: ${out.trim()}`);
     const xml = readFileSync(SITEMAP, 'utf8');
-    assert.equal((xml.match(/<lastmod>2027-01-01<\/lastmod>/g) || []).length, 1, 'дата правки стоит ровно у одного URL');
-    assert.match(xml.split('<url>').find((b) => b.includes('/ru/esim/serbia/')), /2027-01-01/, 'и это именно изменённая страница');
+    assert.equal(probeCount(xml), 1, 'дата правки стоит ровно у одного URL');
+    assert.match(xml.split('<url>').find((b) => b.includes('/ru/esim/serbia/')), new RegExp(PROBE_DATE), 'и это именно изменённая страница');
   } finally { restore(snap); }
 });
 
@@ -456,7 +474,7 @@ test('R4 migration: --rehash-keep-dates keeps every date, takes the new hash, re
 
 // The three properties on the REAL tree, through the real CLI (snapshot + restore as the tests above).
 function buildOut() {
-  return execFileSync('node', ['seo/build-sitemap.mjs'], { cwd: ROOT, encoding: 'utf8', env: { ...process.env, SITEMAP_DATE: '2027-01-01' } });
+  return execFileSync('node', ['seo/build-sitemap.mjs'], { cwd: ROOT, encoding: 'utf8', env: PROBE_ENV() });
 }
 const SITEMAP_FILES = () => sitemapUrls(COUNTRIES()).map((u) => join(ROOT, fileFor(u.loc)));
 
@@ -503,8 +521,8 @@ test('R4 (c) on the real tree: one sentence changed inside one page\'s <main> mo
     const out = buildOut();
     assert.match(out, /lastmod сдвинут у 1/, out.trim());
     const xml = readFileSync(SITEMAP, 'utf8');
-    assert.equal((xml.match(/<lastmod>2027-01-01<\/lastmod>/g) || []).length, 1);
-    assert.match(xml.split('<url>').find((b) => b.includes('<loc>https://magicesim.store/destinations/france/</loc>')), /2027-01-01/);
+    assert.equal(probeCount(xml), 1);
+    assert.match(xml.split('<url>').find((b) => b.includes('<loc>https://magicesim.store/destinations/france/</loc>')), new RegExp(PROBE_DATE));
   } finally { restore(snap); }
 });
 
