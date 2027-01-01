@@ -34,7 +34,7 @@
       "id": "que-plan",
       "h2": "Qué planes encajan con un viaje a Maldivas",
       "paragraphs": [
-        "Los planes locales cubren Maldivas y sirven para una estancia en un solo resort o para saltar entre unas pocas islas. Los planes diarios te dan una cantidad para cada día, ideal para unas vacaciones en las que envías más o menos los mismos mensajes y fotos a diario. Ningún plan de esta página cubre además otro país, así que una escala en el camino necesita su propio plan."
+        "Los planes locales cubren Maldivas y sirven para una estancia en un solo resort o para saltar entre unas pocas islas. Los planes diarios te dan una cantidad para cada día, ideal para unas vacaciones en las que envías más o menos los mismos mensajes y fotos a diario. Si haces escala, revisa antes la tarjeta: el plan solo funciona en los países que cubre, y si no nombra tu escala, no cuentes con él allí."
       ]
     }
   ],
@@ -56,8 +56,8 @@
       "a": "Visit Maldives indica que en el aeropuerto se venden tarjetas SIM prepago de dos compañías de telefonía móvil, para llamadas y datos. La eSIM es una alternativa que puedes configurar antes de salir de casa."
     },
     {
-      "q": "¿Hay un plan que cubra Maldivas y el país de mi escala?",
-      "a": "En esta página, no. Ningún plan de aquí cubre Maldivas junto con otro país, así que el lugar de tu escala necesita un plan propio."
+      "q": "¿Puedo usar un solo plan en Maldivas y en el país de mi escala?",
+      "a": "Solo si el plan cubre los dos. La tarjeta indica en cuántos países funciona y nombra algunos; si tu país de escala no aparece, cuenta con comprar un plan aparte para él."
     }
   ],
   "related": [
@@ -78,18 +78,6 @@
     {
       "quote": "Los planes diarios te dan una cantidad para cada día, ideal para unas vacaciones en las que envías más o menos los mismos mensajes y fotos a diario.",
       "kind": "daily"
-    },
-    {
-      "quote": "Ningún plan de esta página cubre además otro país, así que una escala en el camino necesita su propio plan.",
-      "kind": "no_regional"
-    },
-    {
-      "quote": "¿Hay un plan que cubra Maldivas y el país de mi escala?",
-      "kind": "no_regional"
-    },
-    {
-      "quote": "Ningún plan de aquí cubre Maldivas junto con otro país, así que el lugar de tu escala necesita un plan propio.",
-      "kind": "no_regional"
     }
   ],
   "sources": [
