@@ -3673,9 +3673,9 @@
       "nameRu": "ОАЭ",
       "flagEmoji": "🇦🇪",
       "local_count": 8,
-      "regional_count": 7,
+      "regional_count": 5,
       "daily_count": 6,
-      "total_count": 21,
+      "total_count": 19,
       "min_price_rub": 400,
       "volumes": [
         1,
@@ -5785,6 +5785,6 @@
     }
   ],
   "unnamed": [],
-  "fetched_at": "2026-12-30T09:01:58.280Z",
+  "fetched_at": "2026-12-31T17:17:18.742Z",
   "source": "assets/catalog.json"
 }
