@@ -78,6 +78,23 @@ function sandbox() {
   return { dir, file, summary, before: readFileSync(file, 'utf8'), done: () => rmSync(dir, { recursive: true, force: true }) };
 }
 
+
+/* Since 2027-01-01 a hold records the contradicted sentences (seo/held-claims.mjs): the TH fixture move takes Malaysia
+ * out of Thailand's regional plans, so every TH sentence naming Malaysia is listed — in English and in Spanish. */
+function assertHeldTH(held, since) {
+  assert.deepEqual(Object.keys(held), ['TH']);
+  assert.equal(held.TH.since, since);
+  assert.ok(Array.isArray(held.TH.claims) && held.TH.claims.length >= 2, 'the contradicted sentences are recorded');
+  for (const c of held.TH.claims) {
+    assert.deepEqual(Object.keys(c).sort(), ['file', 'problem', 'quote']);
+    assert.match(c.file, /^seo\/content-(en|es)\/thailand\.json$/);
+    assert.match(c.problem, /MY is not among the destinations TH's regional plans also cover/);
+    assert.match(c.quote, /Malaysia|Malasia/);
+  }
+  assert.ok(held.TH.claims.some((c) => c.file === 'seo/content-en/thailand.json'), 'English listed');
+  assert.ok(held.TH.claims.some((c) => c.file === 'seo/content-es/thailand.json'), 'Spanish listed');
+}
+
 test('the fixture answer reproduces the committed facts exactly (so the tests below change one fact and nothing else)', () => {
   assert.deepEqual(buildFacts(answerFrom(FACTS)).countries, FACTS.countries);
   assert.ok(TH_CLAIM, 'thailand.json names Malaysia in a regional_also claim — the fixture needs one');
@@ -108,7 +125,7 @@ test('per country: the contradicted country is HELD at its previous entry, every
     const written = JSON.parse(readFileSync(s.file, 'utf8'));
     assert.deepEqual(written.countries.TH, FACTS.countries.TH, 'TH keeps its previous entry (Malaysia still listed)');
     assert.ok(written.countries.JP.local.gb.includes(777), 'JP publishes its new facts');
-    assert.deepEqual(written.held, { TH: { since: '2026-10-28' } });
+    assertHeldTH(written.held, '2026-10-28');
     assert.equal(written.updated, '2026-10-28');
     assert.deepEqual(validateFacts(written), [], 'the merged file is a valid snapshot');
     assert.deepEqual(await checkFactsAgainstContent(FACTS, written), [], 'and no authored sentence contradicts it');
@@ -151,7 +168,8 @@ test('a held country is flagged on EVERY run while the conflict lasts — and th
     // --check (run right after the update on every bot run) repeats the held list, and never fails on it
     const { result: checked, out: checkOut } = await capture(() => runCheck(s.file));
     assert.equal(checked, 0);
-    assert.match(checkOut, /::warning::global-plan-facts: facts held for TH since 2026-10-28/);
+    assert.match(checkOut, /::warning file=seo\/content-en\/thailand\.json::SEO: TH удержан с 2026-10-28 — «[^»\n]*Malaysia[^»\n]*»/);
+    assert.match(checkOut, /::warning file=seo\/content-es\/thailand\.json::SEO: TH удержан с 2026-10-28 — «[^»\n]*Malasia[^»\n]*»/);
     // the provider moves back: the hold ends by itself, the file loses `held`
     await capture(() => runUpdate({ fetchImpl: serve(FACTS), today: '2026-11-06', file: s.file, summaryFile: s.summary }));
     const back = JSON.parse(readFileSync(s.file, 'utf8'));
@@ -163,7 +181,12 @@ test('a held country is flagged on EVERY run while the conflict lasts — and th
 test('validateFacts: a well-formed `held` passes, a malformed one is refused', () => {
   const ok = { ...clone(FACTS), held: { TH: { since: '2026-10-28' } } };
   assert.deepEqual(validateFacts(ok), []);
-  for (const held of [[], { TH: {} }, { TH: { since: 'yesterday' } }, { RU: { since: '2026-10-28' } }, { TH: { since: '2026-10-28', price: 1 } }]) {
+  const claim = { file: 'seo/content-en/thailand.json', quote: 'A sentence.', problem: 'plan_claims[0]: …' };
+  assert.deepEqual(validateFacts({ ...clone(FACTS), held: { TH: { since: '2026-10-28', claims: [claim, { ...claim, quote: null }] } } }), [], 'claims recorded');
+  for (const held of [[], { TH: {} }, { TH: { since: 'yesterday' } }, { RU: { since: '2026-10-28' } }, { TH: { since: '2026-10-28', price: 1 } },
+    { TH: { since: '2026-10-28', claims: {} } }, { TH: { since: '2026-10-28', claims: [{ ...claim, file: 'seo/x.json' }] } },
+    { TH: { since: '2026-10-28', claims: [{ ...claim, extra: 1 }] } }, { TH: { since: '2026-10-28', claims: [{ ...claim, problem: '' }] } },
+    { TH: { since: '2026-10-28', claims: Array(21).fill(claim) } }]) {
     assert.notDeepEqual(validateFacts({ ...clone(FACTS), held }), [], JSON.stringify(held));
   }
 });
@@ -197,7 +220,7 @@ test('throw paths never exit non-zero: a malformed previous entry, non-string pr
     assert.equal(result, 0);
     const written = JSON.parse(readFileSync(s.file, 'utf8'));
     assert.deepEqual(written.countries.DE, FACTS.countries.DE, 'the new (valid) DE replaces the malformed one');
-    assert.deepEqual(written.held, { TH: { since: '2026-10-28' } });
+    assertHeldTH(written.held, '2026-10-28');
     assert.deepEqual(factsDiff({ countries: { DE: {}, XX: null } }, FACTS).DE.also.added.length > 0, true);
   } finally { s.done(); }
   // (b) a validator returning a number and an object whose toString throws, on a country that cannot be held cleanly
@@ -232,17 +255,33 @@ test('a missing English validator is reported loudly (the facts still publish �
   } finally { s.done(); }
 });
 
-test('the SEO refresh PR body names the held countries (read-only, from the committed facts file)', () => {
+test('the SEO refresh PR body shows every held sentence above the numbers, risk HIGH (2027-01-01: MV sat held a week as one line)', () => {
   const s = classify({ cacheBefore: { countries: [] }, cacheAfter: { countries: [] }, sheetsBefore: { sheets: {} }, sheetsAfter: { sheets: {} },
     catalogueBefore: [], catalogueAfter: [], urlsBefore: [], urlsAfter: [], lastmodBefore: null, lastmodAfter: null });
-  const md = renderMarkdown(s, { facts_held: { TH: { since: '2026-10-28' }, '<x>': { since: 'bad' } } });
-  assert.match(md, /Факты USD удержаны.*TH с 2026-10-28\./);
+  const held = {
+    TH: { since: '2026-10-28', claims: [
+      { file: 'seo/content-en/thailand.json', quote: 'Regional plans that include Thailand also cover Malaysia.', problem: "plan_claims[5]: MY is not among the destinations TH's regional plans also cover" },
+      { file: 'seo/content-es/thailand.json', quote: 'Los planes regionales también cubren Malasia.', problem: 'plan_claims[5]: MY …' }] },
+    MV: { since: '2026-10-20' },
+    '<x>': { since: 'bad' },
+  };
+  const md = renderMarkdown(s, { facts_held: held });
+  assert.match(md, /## ⛔ Удержано проверкой каталога: 2/);
+  assert.match(md, /### TH — удержано с 2026-10-28/);
+  assert.match(md, /«Regional plans that include Thailand also cover Malaysia\.»/, 'the sentence itself');
+  assert.match(md, /`seo\/content-en\/thailand\.json` → \/destinations\/thailand\/ \(опубликована\)/, 'the file and the published page');
+  assert.match(md, /`seo\/content-es\/thailand\.json` → \/es\/esim\/thailand\/ \(скрыта\)/, 'a hidden language says so');
+  assert.match(md, /### MV — удержано с 2026-10-20[\s\S]*предложения не записаны/, 'an older hold without sentences is still shown');
   assert.doesNotMatch(md, /<x>/, 'only ISO codes reach the body');
-  assert.doesNotMatch(renderMarkdown(s, {}), /удержаны/);
-  assert.ok(md.indexOf('удержаны') < md.indexOf('### Страны'), 'near the top, with the risk block');
+  assert.ok(md.indexOf('Удержано проверкой каталога') < md.indexOf('## CATALOGUE SEO REFRESH'), 'above the numbers');
+  assert.match(md, /RISK: HIGH/);
+  assert.match(md, /удержаны предложения, противоречащие каталогу: MV, TH/);
+  const none = renderMarkdown(s, {});
+  assert.doesNotMatch(none, /Удержано/);
+  assert.doesNotMatch(none, /RISK: HIGH/, 'nothing held, nothing else moved → not HIGH');
   assert.match(read('scripts/seo-refresh-summary.mjs'), /facts_held: \(\(\) => \{ try \{ return readJson\(join\(ROOT, 'seo\/global-plan-facts\.json'\)\)\?\.held \|\| null; \} catch \{ return null; \} \}\)\(\)/);
+  assert.match(read('scripts/seo-refresh-summary.mjs'), /const risk = riskOf\(summary, meta\);/, 'the printed risk level sees the hold too');
 });
-
 test('a snapshot that contradicts nothing is written as before', async () => {
   const s = sandbox();
   try {

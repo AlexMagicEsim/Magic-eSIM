@@ -1,3 +1,4 @@
+import { heldList, renderHeldSection } from './held-claims.mjs';
 // What changed, stated so a person can decide in a minute whether to merge.
 //
 // THIS FILE INVENTS NOTHING. Every number below is a difference between two
@@ -249,8 +250,11 @@ export function classify({
  * that moved a number is MEDIUM. LOW is reserved for a rebuild that moved
  * nothing a reader would see.
  */
-export function riskOf(summary) {
+export function riskOf(summary, meta = {}) {
   const why = [];
+  // A held authored sentence is false on a published page (its cards load the live catalogue): never below HIGH.
+  const held = heldList(meta && meta.facts_held != null ? { held: meta.facts_held } : null);
+  if (held.length) why.push(`удержаны предложения, противоречащие каталогу: ${held.map((h) => h.iso).join(', ')}`);
 
   if (summary.urls.removed?.length) why.push(`удалён адрес: ${summary.urls.removed.length}`);
   if (summary.urls.removed === null) why.push('состав адресов сравнить не с чем — «до» неизвестно');
@@ -338,11 +342,14 @@ const nCountries = (n) => `${n} ${plural(n, 'страны', 'стран', 'ст�
 
 /** The pull request body. Decision first, evidence under it. */
 export function renderMarkdown(summary, meta = {}) {
-  const r = riskOf(summary);
+  const r = riskOf(summary, meta);
   const t = summary.totals;
   const n = (v) => (v === null ? 'не определено' : String(v));
   const L = [];
 
+  // Held sentences first — above the numbers: they are false on a page now (seo/held-claims.mjs).
+  const heldSection = renderHeldSection(heldList(meta.facts_held != null ? { held: meta.facts_held } : null));
+  if (heldSection) L.push(heldSection, '');
   L.push('## CATALOGUE SEO REFRESH', '');
   L.push('```');
   L.push(`Affected countries:      ${t.countries_affected}`);
@@ -359,17 +366,8 @@ export function renderMarkdown(summary, meta = {}) {
   for (const w of r.why) L.push(`- ${w}`);
   L.push('');
 
-  // USD plan facts HELD by «Refresh static catalog cache» (scripts/update-global-plan-facts.mjs): an authored sentence
-  // contradicts the live catalogue, so those countries keep their previous facts. A green bot job's ::warning:: reaches
-  // nobody; this body is where a person looks. Read-only, bounded, never a reason to fail.
-  const held = meta.facts_held && typeof meta.facts_held === 'object' && !Array.isArray(meta.facts_held)
-    ? Object.entries(meta.facts_held).filter(([iso]) => /^[A-Z]{2}$/.test(iso)) : [];
-  if (held.length) {
-    const list = held.slice(0, 40).map(([iso, h]) => `${iso} с ${/^\d{4}-\d{2}-\d{2}$/.test(String(h && h.since)) ? h.since : '?'}`).join(', ');
-    L.push(`> ⚠️ **Факты USD удержаны** (\`seo/global-plan-facts.json\` → \`held\`): ${list}${held.length > 40 ? ' …' : ''}.`,
-      '> Авторский текст этих стран противоречит новому каталогу; их страницы показывают прежние факты, пока предложение',
-      '> не переписано так, чтобы оно было верно и при старых, и при новых фактах. Подробности — сводка задания «Refresh static catalog cache».', '');
-  }
+  // USD plan facts HELD by «Refresh static catalog cache»: reported in full at the TOP of this body
+  // (renderHeldSection, seo/held-claims.mjs) and in the risk — the one line that used to sit here was missed for a week.
 
   // Authored sentences the generator left out because the catalogue no longer bears them out (seo/page-claims.mjs,
   // seo/suppressed-claims.json). Nothing false is published; a person rewrites them. Bounded, never a reason to fail.

@@ -53,6 +53,7 @@ const BY_STEP = Object.freeze({
   'Проверки — установка браузера': { kind: KIND.AUTOMATION, why: 'окружение прогона: npm ci или установка Chromium' },
   'Ветка':                         { kind: KIND.AUTOMATION, why: 'ветка: чужой коммит, лиза или push' },
   'Pull request':                  { kind: KIND.AUTOMATION, why: 'создание или обновление pull request' },
+  'Удержанные предложения':        { kind: KIND.AUTOMATION, why: 'отчёт об удержанных предложениях (seo/held-claims.mjs) — сам по себе не падает' },
   'Сводка изменений':              { kind: KIND.CODE,       why: 'сборка сводки' },
   // Exits 0 on anything (shadow mode), so it is never the failed step; named so the table stays whole.
   'Тень — автопубликация (только запись)': { kind: KIND.CODE, why: 'тень автопубликации (не публикует)' },

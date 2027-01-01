@@ -38,6 +38,7 @@ import { fileURLToPath } from 'node:url';
 import { execFileSync } from 'node:child_process';
 import { parsePorcelain, unexpectedPaths } from '../seo/refresh-allowlist.mjs';
 import { stripAssetStamps } from '../seo/build-sitemap.mjs';
+import { heldList } from '../seo/held-claims.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -136,6 +137,13 @@ export function classify(x) {
     const added = [...b].filter((k) => !a.has(k)); const removed = [...a].filter((k) => !b.has(k));
     if (added.length || removed.length) add('suppressed_claims_changed', { added: added.slice(0, 20), removed: removed.slice(0, 20), now: b.size });
   }
+
+  // 4b. held authored sentences (seo/held-claims.mjs): false on a published page until a person rewrites them —
+  // never a run that could have been published without one.
+  let factsAfter = null;
+  try { factsAfter = JSON.parse(x.after('seo/global-plan-facts.json')); } catch (_) { /* absent: nothing held */ }
+  const held = heldList(factsAfter);
+  if (held.length) add('facts_held', held.map((h) => h.iso));
 
   // 5. text, page by page
   const pages = changed.filter((p) => p.endsWith('.html'));

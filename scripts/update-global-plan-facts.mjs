@@ -38,6 +38,7 @@ import { readFileSync, writeFileSync, renameSync, existsSync, unlinkSync, append
 import { join, dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { REGION_SLUGS, regionOf, nearLine } from '../seo/regions.mjs';
+import { heldEntryProblems, heldList, annotations } from '../seo/held-claims.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 export const OUT = join(ROOT, 'seo', 'global-plan-facts.json');
@@ -182,8 +183,8 @@ export function validateFacts(doc, { previousCountries = null } = {}) {
   if (doc && doc.held != null) {
     if (typeof doc.held !== 'object' || Array.isArray(doc.held)) out.push('held is not an object');
     else for (const [iso, h] of Object.entries(doc.held)) {
-      if (!ISO.test(iso) || LEFT_OUT.includes(iso) || !h || typeof h !== 'object' || Object.keys(h).join() !== 'since'
-        || !/^\d{4}-\d{2}-\d{2}$/.test(h.since)) out.push(`held.${iso}: { since: YYYY-MM-DD }`);
+      if (!ISO.test(iso) || LEFT_OUT.includes(iso)) out.push(`held.${iso}: not a listed code`);
+      else out.push(...heldEntryProblems(iso, h));
     }
   }
   // The region pages' sets: every region present; each set ISO codes (sorted, none left out), the region's own rule
@@ -320,8 +321,9 @@ export function runCheck(file = OUT) {
   const errors = validateFacts(doc);
   if (errors.length) { console.error(`✗ невалиден: ${errors.slice(0, 10).join('; ')}`); return 1; }
   console.log(`✓ global-plan-facts: ${Object.keys(doc.countries).length} стран, обновлено ${doc.updated}`);
-  // A held country is visible on every run (the SEO refresh PR body says it too — scripts/seo-refresh-summary.mjs).
-  for (const [iso, h] of Object.entries(doc.held || {})) console.log(`::warning::global-plan-facts: facts held for ${iso} since ${h.since} — an authored sentence contradicts the live catalogue`);
+  // A held country is visible on every run, with its sentences (the SEO refresh PR body and run summary say it too —
+  // seo/held-claims.mjs).
+  for (const line of annotations(heldList(doc))) console.log(line);
   return 0;
 }
 
