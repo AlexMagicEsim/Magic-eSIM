@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T17:31:12.687Z",
+  "generated_at": "2027-01-02T09:02:00.820Z",
   "source": "production-public-api",
   "package_count": 2434,
   "packages": [
@@ -5674,7 +5674,7 @@
           "type": "5G"
         },
         {
-          "operator": "Movistar",
+          "operator": "CNT Mobile",
           "type": "4G"
         },
         {
@@ -25057,7 +25057,7 @@
           "type": "5G"
         },
         {
-          "operator": "Movistar",
+          "operator": "CNT Mobile",
           "type": "4G"
         },
         {
@@ -29850,7 +29850,7 @@
           "type": "5G"
         },
         {
-          "operator": "Movistar",
+          "operator": "CNT Mobile",
           "type": "4G"
         },
         {
@@ -43528,7 +43528,7 @@
           "type": "5G"
         },
         {
-          "operator": "Movistar",
+          "operator": "CNT Mobile",
           "type": "4G"
         },
         {
@@ -72409,7 +72409,7 @@
           "type": "5G"
         },
         {
-          "operator": "Movistar",
+          "operator": "CNT Mobile",
           "type": "4G"
         },
         {
@@ -86816,7 +86816,7 @@
           "type": "5G"
         },
         {
-          "operator": "Movistar",
+          "operator": "CNT Mobile",
           "type": "4G"
         },
         {
@@ -106164,7 +106164,7 @@
           "type": "5G"
         },
         {
-          "operator": "Movistar",
+          "operator": "CNT Mobile",
           "type": "4G"
         },
         {
