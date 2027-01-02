@@ -22,9 +22,10 @@ function repo() {
   for (const d of ['assets', 'seo']) mkdirSync(join(dir, d));
   const put = (f, v) => writeFileSync(join(dir, f), typeof v === 'string' ? v : JSON.stringify(v, null, 2));
   const catalogue = (at, n) => { put('assets/catalog.json', { schema_version: 1, generated_at: at, package_count: n, packages: [] }); put('seo/global-plan-facts.json', { updated: at.slice(0, 10), n }); };
+  const facts = (v) => put('seo/global-plan-facts.json', v);
   const pages = (at) => { put('seo/catalogue-countries.json', { fetched_at: at, countries: [] }); put('seo/fact-sheets.json', { fetched_at: at, sheets: {} }); put('esim.html', `<p>${at}</p>`); };
   const commit = (who, msg) => { git('add', '-A'); git(...who, 'commit', '-q', '-m', msg); return git('rev-parse', 'HEAD').trim(); };
-  return { dir, git, put, catalogue, pages, commit, done: () => rmSync(dir, { recursive: true, force: true }) };
+  return { dir, git, put, catalogue, facts, pages, commit, done: () => rmSync(dir, { recursive: true, force: true }) };
 }
 const A = '2026-10-31T05:55:31.430Z';
 const B = '2026-11-02T16:07:45.098Z';
@@ -49,8 +50,9 @@ test('the bot moved the catalogue twice: the pages\' snapshot is found and put b
     assert.equal(got.consistent, false);
     assert.equal(got.commit, built);
     assert.equal(got.current, C);
+    assert.equal(got.source, built, 'no facts-only commit: the facts come from the same commit');
     assert.equal(got.behind.length, 2);
-    restore(r.dir, got.commit);
+    restore(r.dir, got.source);
     assert.equal(JSON.parse(readFileSync(join(r.dir, 'assets/catalog.json'), 'utf8')).generated_at, A);
     assert.equal(JSON.parse(readFileSync(join(r.dir, 'seo/global-plan-facts.json'), 'utf8')).n, 1, 'the global facts of the same commit');
     assert.deepEqual(locate(r.dir), { consistent: true, at: A }, 'after the restore the tree is a pair');
@@ -93,6 +95,126 @@ test('generated files that disagree on their catalogue, or a snapshot the histor
     assert.throws(() => pagesProvenance(r.dir), /disagree/);
     r.pages(B); r.catalogue(C, 3); r.commit(HUMAN, 'pages built from a catalogue never committed');
     assert.throws(() => locate(r.dir), /no commit in this history wrote the pages' catalogue/);
+  } finally { r.done(); }
+});
+
+// ------------------------------------------- facts committed without the catalogue
+// 2027-01-01: 6af00bb77 wrote the 12:01 catalogue with AE and MV held; 9259874b2
+// lifted both holds on the SAME catalogue; the SEO refresh built the pages with
+// 9259874b2's facts; after the next catalogue the script restored 6af00bb77's facts
+// and 21 page tests failed on every PR. The facts must be the pages' own.
+
+const REFRESH = 'chore: refresh static catalog cache (1 packages)';
+const factsOf = (r) => JSON.parse(readFileSync(join(r.dir, 'seo/global-plan-facts.json'), 'utf8'));
+const HELD = { updated: A.slice(0, 10), n: 1, held: { AE: { since: A.slice(0, 10) } } };
+const FREE = { updated: A.slice(0, 10), n: 1 };
+
+test('a hold lifted on the same catalogue BEFORE the pages were built: the lifted facts are restored, not the writer\'s held ones', () => {
+  const r = repo();
+  try {
+    r.catalogue(A, 1); r.facts(HELD); const writer = r.commit(BOT, REFRESH);
+    r.facts(FREE); const lifted = r.commit(BOT, REFRESH);
+    r.pages(A); r.commit(HUMAN, 'chore(seo): refresh pages after catalogue update (#1)');
+    assert.deepEqual(locate(r.dir), { consistent: true, at: A }, 'catalogue and facts on HEAD are the pages\' own');
+    r.catalogue(B, 2); r.commit(BOT, 'chore: refresh static catalog cache (2 packages)');
+    const got = locate(r.dir);
+    assert.equal(got.consistent, false);
+    assert.equal(got.commit, writer, 'the writer of the catalogue is still named');
+    assert.equal(got.source, lifted, 'the facts the pages were built with');
+    assert.notEqual(got.source, writer);
+    assert.equal(got.behind.length, 1);
+    restore(r.dir, got.source);
+    assert.equal(JSON.parse(readFileSync(join(r.dir, 'assets/catalog.json'), 'utf8')).generated_at, A);
+    assert.deepEqual(factsOf(r), FREE, 'no hold: the pages were built after it lifted');
+    assert.deepEqual(locate(r.dir), { consistent: true, at: A });
+    assert.match(report(got), new RegExp(`факты страниц на этом же каталоге — ${lifted.slice(0, 9)}`));
+  } finally { r.done(); }
+});
+
+test('a hold lifted on the same catalogue AFTER the pages landed: the pages\' (held) facts are restored, with or without a newer catalogue', () => {
+  const r = repo();
+  try {
+    r.catalogue(A, 1); r.facts(HELD); const writer = r.commit(BOT, REFRESH);
+    r.pages(A); r.commit(HUMAN, 'chore(seo): refresh pages after catalogue update (#1)');
+    r.facts(FREE); r.commit(BOT, REFRESH);
+    const same = locate(r.dir);
+    assert.equal(same.consistent, false, 'same catalogue, other facts: not a pair');
+    assert.equal(same.factsOnly, true);
+    assert.equal(same.source, writer);
+    assert.match(report(same), /новее фактов страниц/);
+    r.catalogue(B, 2); r.commit(BOT, 'chore: refresh static catalog cache (2 packages)');
+    const got = locate(r.dir);
+    assert.equal(got.factsOnly, false);
+    assert.equal(got.source, writer);
+    restore(r.dir, got.source);
+    assert.deepEqual(factsOf(r), HELD);
+  } finally { r.done(); }
+});
+
+test('a NEW hold on the same catalogue after the pages landed: the pages\' facts (no hold) are restored', () => {
+  const r = repo();
+  try {
+    r.catalogue(A, 1); r.facts(FREE); const writer = r.commit(BOT, REFRESH);
+    r.pages(A); r.commit(HUMAN, 'chore(seo): refresh pages after catalogue update (#1)');
+    r.facts(HELD); r.commit(BOT, REFRESH);
+    const same = locate(r.dir);
+    assert.equal(same.factsOnly, true);
+    assert.equal(same.source, writer);
+    restore(r.dir, same.source);
+    assert.deepEqual(factsOf(r), FREE);
+    assert.deepEqual(locate(r.dir), { consistent: true, at: A });
+  } finally { r.done(); }
+});
+
+test('a NEW hold on the same catalogue before the pages were built: the held facts are restored', () => {
+  const r = repo();
+  try {
+    r.catalogue(A, 1); r.facts(FREE); r.commit(BOT, REFRESH);
+    r.facts(HELD); const held = r.commit(BOT, REFRESH);
+    r.pages(A); r.commit(HUMAN, 'chore(seo): refresh pages after catalogue update (#1)');
+    r.catalogue(B, 2); r.commit(BOT, 'chore: refresh static catalog cache (2 packages)');
+    const got = locate(r.dir);
+    assert.equal(got.source, held);
+    restore(r.dir, got.source);
+    assert.deepEqual(factsOf(r), HELD);
+  } finally { r.done(); }
+});
+
+test('the pages merged after a newer catalogue: the facts come from the newest commit still on the pages\' catalogue', () => {
+  const r = repo();
+  try {
+    r.catalogue(A, 1); r.facts(HELD); r.commit(BOT, REFRESH);
+    r.facts(FREE); const lifted = r.commit(BOT, REFRESH);
+    r.catalogue(B, 2); r.commit(BOT, 'chore: refresh static catalog cache (2 packages)');
+    r.pages(A); r.commit(HUMAN, 'chore(seo): refresh pages after catalogue update (#1)');
+    const got = locate(r.dir);
+    assert.equal(got.source, lifted);
+    restore(r.dir, got.source);
+    assert.equal(JSON.parse(readFileSync(join(r.dir, 'assets/catalog.json'), 'utf8')).generated_at, A, 'never B\'s catalogue with A\'s facts');
+    assert.deepEqual(factsOf(r), FREE);
+  } finally { r.done(); }
+});
+
+test('facts and catalogue are never mixed: a commit whose catalogue claims the same generated_at but differs is refused', () => {
+  const r = repo();
+  try {
+    r.catalogue(A, 1); r.commit(BOT, REFRESH);
+    r.put('assets/catalog.json', { schema_version: 1, generated_at: A, package_count: 99, packages: [] }); r.facts(FREE); r.commit(BOT, REFRESH);
+    r.pages(A); r.commit(HUMAN, 'chore(seo): refresh pages after catalogue update (#1)');
+    r.catalogue(B, 2); r.commit(BOT, 'chore: refresh static catalog cache (2 packages)');
+    assert.throws(() => locate(r.dir), /refusing to pair its facts/);
+  } finally { r.done(); }
+});
+
+test('a person\'s facts-only commit after the pages is refused, with or without a newer catalogue', () => {
+  const r = repo();
+  try {
+    r.catalogue(A, 1); r.facts(FREE); r.commit(BOT, REFRESH);
+    r.pages(A); r.commit(HUMAN, 'chore(seo): refresh pages after catalogue update (#1)');
+    r.facts(HELD); r.commit(HUMAN, REFRESH);
+    assert.throws(() => locate(r.dir), /is not the catalogue bot's refresh/);
+    r.catalogue(B, 2); r.commit(BOT, 'chore: refresh static catalog cache (2 packages)');
+    assert.throws(() => locate(r.dir), /is not the catalogue bot's refresh/);
   } finally { r.done(); }
 });
 
